@@ -1,10 +1,10 @@
 {
   "created_by": "Chirag Mirani",
-  "generated_at_et": "Tuesday, December 01, 2026 02:37 AM ET",
-  "generated_at_iso": "2026-12-01T02:37:22.302324-05:00",
-  "current_day": "Tuesday",
-  "current_date": "December 01, 2026",
-  "current_time": "02:37 AM ET",
+  "generated_at_et": "Wednesday, December 02, 2026 03:46 AM ET",
+  "generated_at_iso": "2026-12-02T03:46:36.012028-05:00",
+  "current_day": "Wednesday",
+  "current_date": "December 02, 2026",
+  "current_time": "03:46 AM ET",
   "next_event": {
     "key": "adp",
     "label": "ADP",
@@ -14,7 +14,7 @@
     "release_date": "December 02, 2026",
     "release_time": "8:15 AM ET",
     "release_iso": "2026-12-02T08:15:00-05:00",
-    "hours_until_release": 29,
+    "hours_until_release": 4,
     "schedule_source": "seeded_official_schedule",
     "house_forecast": "87k",
     "kalshi_consensus": "no live Kalshi market found",
@@ -37,7 +37,7 @@
       "release_date": "December 02, 2026",
       "release_time": "8:15 AM ET",
       "release_iso": "2026-12-02T08:15:00-05:00",
-      "hours_until_release": 29,
+      "hours_until_release": 4,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "87k",
       "kalshi_consensus": "no live Kalshi market found",
@@ -59,10 +59,10 @@
       "release_date": "December 03, 2026",
       "release_time": "8:30 AM ET",
       "release_iso": "2026-12-03T08:30:00-05:00",
-      "hours_until_release": 53,
+      "hours_until_release": 28,
       "schedule_source": "weekly_rule",
       "house_forecast": "202,072",
-      "kalshi_consensus": "184,550",
+      "kalshi_consensus": "184,200",
       "last_release": "Week ending Oct 31, 2026: 189,000",
       "risk": "elevated surprise risk",
       "status": "review",
@@ -72,13 +72,13 @@
       "release_source_url": "https://www.dol.gov/ui/data.pdf",
       "consensus_review": {
         "required": true,
-        "gap_value": 17521.67816279267,
-        "gap_display": "+17,522",
+        "gap_value": 17871.67816279267,
+        "gap_display": "+17,872",
         "threshold": 10000.0,
         "threshold_display": "10,000",
         "house_side": "above Kalshi",
         "label": "Review required",
-        "message": "Weekly Claims house forecast is +17,522 above Kalshi; threshold is 10,000. Check official guidance and news before using the forecast.",
+        "message": "Weekly Claims house forecast is +17,872 above Kalshi; threshold is 10,000. Check official guidance and news before using the forecast.",
         "news_query": "Week ending November 28, 2026 jobless claims forecast seasonal adjustment",
         "news_search_url": "https://news.google.com/search?q=Week+ending+November+28%2C+2026+jobless+claims+forecast+seasonal+adjustment",
         "official_guidance": [
@@ -92,24 +92,24 @@
         "guidance_hit_count": 0,
         "news_headlines": [
           {
-            "title": "US weekly jobless claims fall more than expected - Dewitt Daily News",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVnNQU3NJY0pEMk1MRU1FeXN3UTdJN1I4djdNXzlGMGVRVlpTWUVYelZubDdzbjB2VEF3Y2xNa1V3b2JOalRGMGhmMzBlckNCNnR6N1UtbHEwaWEyRmZ2RTRIRnhHbHNaMVZqdDJNcnBTTkNhSVktZHBocXFsMFl6SllvemdncGhv?oc=5",
-            "published": "Wed, 25 Nov 2026 12:46:38 GMT"
+            "title": "US labor market resilient; existing home sales hit more than 16-year low in October - 93.3 The Drive",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNUtwUEd1WVN1ZWtXQVFVMExydnE4MW5fMlBqaDd6SllVcGhpNlZjMnl3RTN6MUhRZzlCNlBidEVob3hYRFUxdXZ5R0Z6VDdFU2I3LUZpRXY4aUFNVGg1ZG0yUUZHZWpFLWZDU2RlZlBKY1luMTdlUGNIaWIxNW9TT0N5NFUwb1AwUmhUTVNFaDdabzIwTXkwaVpyRHZRUFU?oc=5",
+            "published": "Thu, 12 Nov 2026 08:00:00 GMT"
           },
           {
-            "title": "US weekly jobless claims edge up, but labor market remains resilient - Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSDRmSE1YQ2MxTXhZTWNaSWZSOTBiVFlxV3lhZXZ3TFpyTVpWRlZGSGhtaGVXdUFZZFlRZE1UQlNfY3ZxeGhDdlNuNWxYY0N4UUJoSWl0Z2lRMkl0UnlhazBQc3FoQ1h6Z2lXSkJKODUxbkVnYV9wSnVpWTU3allhUGhUeElEZGhzcElYQlVCQ1VINDNmbFdmRk9VMDZGVTA?oc=5",
+            "title": "US jobless claims edge up to 203,000 as Philadelphia-area factories report the highest input-cost readings since April - CEO Economy",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jQ2V4Vzk3NFpkbUk5SUhvbEVIZGdZM0dLN0pZSGFFdmJGSEFFQWlJRGk5N1l4amJnSnB4cUVybWxaUDNsdkFhMlRXSlFMLTVsRlhQVV8wMndQQWJsOTRLLWlqR19ndXhDVG9UZGkycUtWclZOWXpvRWdR?oc=5",
             "published": "Thu, 19 Nov 2026 08:00:00 GMT"
+          },
+          {
+            "title": "189K: United States weekly Initial Jobless Claims fall, below 200K forecast - www.tmgm.com",
+            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOajItN2ZDdW5sek9mX1B5X2gtdklmX2YyekRUX20zeHlHN3lBZC1fNGJsRnlLMlVESjhDcUx2Unp5cUYzX3NKUGxVYklBa0ZtemdqdWJ5ZnJTUmtIZ3JTY2FXWGlxQjE1My1fWEZFT0JBZ0NZTE4xOUpvR1pGaFd4aGZhblhUbW9FeG1JNGNSSEJ2bUhqODdIZ1hWWklwMDVpelFPQXktUGxwc0RhMDM2QTd0dDBTX0Fob0pwaWxFYU1FV2FhSzNIN2M5bkx3ak9mZTFjQXVJck5pUlU?oc=5",
+            "published": "Wed, 25 Nov 2026 17:14:59 GMT"
           },
           {
             "title": "US labor market on solid footing; rising mortgages pressuring housing sector - Reuters",
             "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZl9MV2lRQVlhSGNPcS1Db0RCY05rTnJtS3VENVN2RjNvLUp4eW8yMWxVbFN2T003WUFITzZsVWJMa054RXVNSUxfdnBmRmdOWUg5dF8xWlViQWJGY2pVSjBKNV84RF9rRGRSWXRtZWt2NmJsX0xYek5SaTlBdEFSRk5WQ3l3bGJPTllKM0dlMmQ?oc=5",
             "published": "Thu, 17 Sep 2026 07:00:00 GMT"
-          },
-          {
-            "title": "US weekly jobless claims increase, but labor market firming - Taylorville Daily News",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeHFVc0szckZlOHZvajZTNlI3alJOVUhyMmxtN1BNX3E5cHZKLXlDVlduZWJEa2J0Q3FhOXpQYjNCZzdjeW04VjR0LTU2UTUyY19xZHZ4eDJvdmJXVGd6S2JRMWZEa3pWcTFOZmRfa1AzSzZhb0xPOHBpMnhIc2tEbGpjVGNQa3BBQ3cxSXMzQW45WXgtdk44ampDd00?oc=5",
-            "published": "Thu, 12 Nov 2026 08:00:00 GMT"
           }
         ]
       }
@@ -123,7 +123,7 @@
       "release_date": "December 04, 2026",
       "release_time": "8:30 AM ET",
       "release_iso": "2026-12-04T08:30:00-05:00",
-      "hours_until_release": 77,
+      "hours_until_release": 52,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "103k",
       "kalshi_consensus": "92k",
@@ -136,7 +136,7 @@
       "release_source_url": "https://www.bls.gov/news.release/empsit.toc.htm",
       "consensus_review": {
         "required": false,
-        "gap_value": 10.542938232421875,
+        "gap_value": 10.792938232421875,
         "gap_display": "+11k",
         "threshold": 40.0,
         "threshold_display": "40k",
@@ -152,7 +152,7 @@
       "release_date": "December 04, 2026",
       "release_time": "8:30 AM ET",
       "release_iso": "2026-12-04T08:30:00-05:00",
-      "hours_until_release": 77,
+      "hours_until_release": 52,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "4.10%",
       "kalshi_consensus": "no live Kalshi market found",
@@ -174,10 +174,10 @@
       "release_date": "December 10, 2026",
       "release_time": "8:30 AM ET",
       "release_iso": "2026-12-10T08:30:00-05:00",
-      "hours_until_release": 221,
+      "hours_until_release": 196,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "0.236% m/m | 2.92% y/y",
-      "kalshi_consensus": "2.85% y/y",
+      "kalshi_consensus": "2.87% y/y",
       "last_release": "October 2026: 0.296% m/m",
       "risk": "elevated surprise risk",
       "status": "live",
@@ -196,7 +196,7 @@
       "release_date": "December 23, 2026",
       "release_time": "8:30 AM ET",
       "release_iso": "2026-12-23T08:30:00-05:00",
-      "hours_until_release": 533,
+      "hours_until_release": 508,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "0.282% m/m | 3.25% y/y",
       "kalshi_consensus": "no live Kalshi market found",
@@ -11120,7 +11120,7 @@
     "period": "October 2026",
     "data_month": "2026-10-01",
     "generated_at": "2026-11-25T18:18:13",
-    "updated_display": "Tuesday, December 01, 2026 02:37 AM ET",
+    "updated_display": "Wednesday, December 02, 2026 03:46 AM ET",
     "source_path": "macro_forecasting/output/core_pce_bridge_latest.json",
     "model_source": "macro_forecasting/cpi_to_pce_bridge.py",
     "core_cpi_mom": 0.2963,
