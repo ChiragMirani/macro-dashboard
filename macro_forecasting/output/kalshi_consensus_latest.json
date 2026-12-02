@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-02T08:46:35.638641+00:00",
+  "generated_at_utc": "2026-12-02T14:22:40.556326+00:00",
   "events": {
     "weekly_claims": {
       "key": "weekly_claims",
       "event_ticker": "KXJOBLESSCLAIMS-26DEC03",
       "kind": "threshold",
       "market_count": 11,
-      "implied_value": 184200.0,
-      "consensus_label": "184,200",
+      "implied_value": 184175.0,
+      "consensus_label": "184,175",
       "kalshi_url": "https://kalshi.com/markets/kxjoblessclaims-26dec03",
       "title": "Initial jobless claims for the week ending November 28, 2026"
     },
@@ -36,8 +36,8 @@
       "event_ticker": "KXCPICOREYOY-26DEC",
       "kind": "threshold",
       "market_count": 15,
-      "implied_value": 2.8655,
-      "consensus_label": "2.87% y/y",
+      "implied_value": 2.8515,
+      "consensus_label": "2.85% y/y",
       "kalshi_url": "https://kalshi.com/markets/kxcpicoreyoy-26dec",
       "title": "Core CPI YoY in December"
     },
