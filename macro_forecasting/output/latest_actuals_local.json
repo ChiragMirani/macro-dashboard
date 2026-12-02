@@ -1,13 +1,13 @@
 {
-  "fetched_at_utc": "2026-12-01T23:01:11.611056+00:00",
+  "fetched_at_utc": "2026-12-02T23:01:38.706812+00:00",
   "weekly_claims": {
     "period_end": "2026-11-21",
     "value": 189000.0,
     "display": "Week ending Nov 21, 2026: 189,000"
   },
   "adp": {
-    "period_end": "2026-10-01",
-    "value_k": 86.0,
-    "display": "October 2026: 86k"
+    "period_end": "2026-11-01",
+    "value_k": 76.0,
+    "display": "November 2026: 76k"
   }
 }

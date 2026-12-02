@@ -1,24 +1,27 @@
 {
-  "generated_at_utc": "2026-11-07T10:48:45.699814+00:00",
-  "latest_actual_month": "2026-09-01",
-  "next_target_month": "2026-10-01",
-  "release_target_month": "2026-11-01",
+  "generated_at_utc": "2026-12-02T23:00:42.623661+00:00",
+  "latest_actual_month": "2026-10-01",
+  "next_target_month": "2026-11-01",
+  "release_target_month": "2026-12-01",
   "imputed_features": [],
-  "release_imputed_features": [],
-  "one_step_upgraded_k": 71.23666347489733,
-  "one_step_ensemble_k": 77.61148187460947,
-  "one_step_linear_k": 111.87172756644699,
-  "one_step_tree_k": 52.00819087379562,
-  "release_upgraded_k": 87.4842074739532,
-  "release_ensemble_k": 111.82736966538451,
-  "release_linear_k": 114.08433337118856,
-  "release_tree_k": 110.14070054287603,
+  "release_imputed_features": [
+    "payems_prev",
+    "mfg_prev"
+  ],
+  "one_step_upgraded_k": 65.93761807639225,
+  "one_step_ensemble_k": 73.87658867426464,
+  "one_step_linear_k": 80.62427045884876,
+  "one_step_tree_k": 68.61531440156688,
+  "release_upgraded_k": 87.49272397689084,
+  "release_ensemble_k": 95.85741482135558,
+  "release_linear_k": 119.679281090877,
+  "release_tree_k": 77.28312869870251,
   "weights": {
-    "linear": 0.427694259566806,
-    "tree": 0.5723057404331939,
-    "ensemble": 0.361560302850708,
-    "naive": 0.25524916701078526,
-    "ma3_seas": 0.12453409043982355,
-    "ma3": 0.2586564396986831
+    "linear": 0.43811254263916466,
+    "tree": 0.5618874573608353,
+    "ensemble": 0.37300702251345325,
+    "naive": 0.2457770742496207,
+    "ma3_seas": 0.12319532159848662,
+    "ma3": 0.2580205816384395
   }
 }
