@@ -1,55 +1,40 @@
 {
   "created_by": "Chirag Mirani",
-  "generated_at_et": "Thursday, December 03, 2026 08:15 AM ET",
-  "generated_at_iso": "2026-12-03T08:15:13.291691-05:00",
+  "generated_at_et": "Thursday, December 03, 2026 01:43 PM ET",
+  "generated_at_iso": "2026-12-03T13:43:02.397463-05:00",
   "current_day": "Thursday",
   "current_date": "December 03, 2026",
-  "current_time": "08:15 AM ET",
+  "current_time": "01:43 PM ET",
   "next_event": {
-    "key": "weekly_claims",
-    "label": "Weekly Claims",
+    "key": "nfp",
+    "label": "NFP",
     "group": "Labor",
-    "reporting_period": "Week ending November 28, 2026",
-    "release_day": "Thursday",
-    "release_date": "December 03, 2026",
+    "reporting_period": "November 2026",
+    "release_day": "Friday",
+    "release_date": "December 04, 2026",
     "release_time": "8:30 AM ET",
-    "release_iso": "2026-12-03T08:30:00-05:00",
-    "hours_until_release": 0,
-    "schedule_source": "weekly_rule",
-    "house_forecast": "202,072",
-    "kalshi_consensus": "no live Kalshi market found",
-    "last_release": "Week ending Oct 31, 2026: 189,000",
+    "release_iso": "2026-12-04T08:30:00-05:00",
+    "hours_until_release": 18,
+    "schedule_source": "seeded_official_schedule",
+    "house_forecast": "103k",
+    "kalshi_consensus": "89k",
+    "last_release": "October 2026: 165k",
     "risk": "elevated surprise risk",
     "status": "live",
-    "notes": "Weekly model output with surprise-risk overlay.",
-    "model_source": "macro_forecasting/output/weekly_claims_forecast_latest.json",
-    "kalshi_url": "https://kalshi.com/markets/kxjoblessclaims-26dec04",
-    "release_source_url": "https://www.dol.gov/ui/data.pdf",
-    "consensus_review": null
+    "notes": "Latest BLS actual: October 2026: 165k. NFP surprise model already uses weekly claims features, so the forecast can refresh as claims move.",
+    "model_source": "macro_forecasting/output/nfp_surprise_latest.json",
+    "kalshi_url": "https://kalshi.com/markets/kxpayrolls-26dec",
+    "release_source_url": "https://www.bls.gov/news.release/empsit.toc.htm",
+    "consensus_review": {
+      "required": false,
+      "gap_value": 13.66793823242186,
+      "gap_display": "+14k",
+      "threshold": 40.0,
+      "threshold_display": "40k",
+      "house_side": "above Kalshi"
+    }
   },
   "events": [
-    {
-      "key": "weekly_claims",
-      "label": "Weekly Claims",
-      "group": "Labor",
-      "reporting_period": "Week ending November 28, 2026",
-      "release_day": "Thursday",
-      "release_date": "December 03, 2026",
-      "release_time": "8:30 AM ET",
-      "release_iso": "2026-12-03T08:30:00-05:00",
-      "hours_until_release": 0,
-      "schedule_source": "weekly_rule",
-      "house_forecast": "202,072",
-      "kalshi_consensus": "no live Kalshi market found",
-      "last_release": "Week ending Oct 31, 2026: 189,000",
-      "risk": "elevated surprise risk",
-      "status": "live",
-      "notes": "Weekly model output with surprise-risk overlay.",
-      "model_source": "macro_forecasting/output/weekly_claims_forecast_latest.json",
-      "kalshi_url": "https://kalshi.com/markets/kxjoblessclaims-26dec04",
-      "release_source_url": "https://www.dol.gov/ui/data.pdf",
-      "consensus_review": null
-    },
     {
       "key": "nfp",
       "label": "NFP",
@@ -59,10 +44,10 @@
       "release_date": "December 04, 2026",
       "release_time": "8:30 AM ET",
       "release_iso": "2026-12-04T08:30:00-05:00",
-      "hours_until_release": 24,
+      "hours_until_release": 18,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "103k",
-      "kalshi_consensus": "93k",
+      "kalshi_consensus": "89k",
       "last_release": "October 2026: 165k",
       "risk": "elevated surprise risk",
       "status": "live",
@@ -72,8 +57,8 @@
       "release_source_url": "https://www.bls.gov/news.release/empsit.toc.htm",
       "consensus_review": {
         "required": false,
-        "gap_value": 9.792938232421875,
-        "gap_display": "+10k",
+        "gap_value": 13.66793823242186,
+        "gap_display": "+14k",
         "threshold": 40.0,
         "threshold_display": "40k",
         "house_side": "above Kalshi"
@@ -88,7 +73,7 @@
       "release_date": "December 04, 2026",
       "release_time": "8:30 AM ET",
       "release_iso": "2026-12-04T08:30:00-05:00",
-      "hours_until_release": 24,
+      "hours_until_release": 18,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "4.10%",
       "kalshi_consensus": "no live Kalshi market found",
@@ -110,10 +95,10 @@
       "release_date": "December 10, 2026",
       "release_time": "8:30 AM ET",
       "release_iso": "2026-12-10T08:30:00-05:00",
-      "hours_until_release": 168,
+      "hours_until_release": 162,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "0.236% m/m | 2.92% y/y",
-      "kalshi_consensus": "2.92% y/y",
+      "kalshi_consensus": "2.88% y/y",
       "last_release": "October 2026: 0.296% m/m",
       "risk": "elevated surprise risk",
       "status": "live",
@@ -124,6 +109,70 @@
       "consensus_review": null
     },
     {
+      "key": "weekly_claims",
+      "label": "Weekly Claims",
+      "group": "Labor",
+      "reporting_period": "Week ending December 05, 2026",
+      "release_day": "Thursday",
+      "release_date": "December 10, 2026",
+      "release_time": "8:30 AM ET",
+      "release_iso": "2026-12-10T08:30:00-05:00",
+      "hours_until_release": 162,
+      "schedule_source": "weekly_rule",
+      "house_forecast": "202,072",
+      "kalshi_consensus": "192,050",
+      "last_release": "Week ending Oct 31, 2026: 189,000",
+      "risk": "elevated surprise risk",
+      "status": "review",
+      "notes": "Weekly model output with surprise-risk overlay.",
+      "model_source": "macro_forecasting/output/weekly_claims_forecast_latest.json",
+      "kalshi_url": "https://kalshi.com/markets/kxjoblessclaims-26dec10",
+      "release_source_url": "https://www.dol.gov/ui/data.pdf",
+      "consensus_review": {
+        "required": true,
+        "gap_value": 10021.678162792668,
+        "gap_display": "+10,022",
+        "threshold": 10000.0,
+        "threshold_display": "10,000",
+        "house_side": "above Kalshi",
+        "label": "Review required",
+        "message": "Weekly Claims house forecast is +10,022 above Kalshi; threshold is 10,000. Check official guidance and news before using the forecast.",
+        "news_query": "Week ending December 05, 2026 jobless claims forecast seasonal adjustment",
+        "news_search_url": "https://news.google.com/search?q=Week+ending+December+05%2C+2026+jobless+claims+forecast+seasonal+adjustment",
+        "official_guidance": [
+          {
+            "label": "DOL weekly claims release",
+            "url": "https://www.dol.gov/ui/data.pdf",
+            "status": "unavailable",
+            "hits": []
+          }
+        ],
+        "guidance_hit_count": 0,
+        "news_headlines": [
+          {
+            "title": "US weekly jobless claims drop to more than 57-year low - Rock Hill Herald",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaFZ0TURIRGtfdnpuald5V09TS3hmd1NFZFV5Y3U5c011dUJ2MnQzV1Y3dDVWSHkteTVpa0JjcVZUMEQ0MDBtbUktNVoyQmh0RDhLUUY3Z0FyQ2lCdVNxYjQ0WEY5bXpWaHJSZmViMV92eExBT1czRy1YWEdndjh0d0ZPZw?oc=5",
+            "published": "Thu, 03 Dec 2026 13:55:00 GMT"
+          },
+          {
+            "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFBXQlJUeDhRUnViVjZPbUVENnhJZHljNmR6SnI0Z0VsTkg5TE4tQWU1dzhmUDFyREpob2pVblBnQnQtdFVFRWxkUGpQdlFIdG94eDhuTkVSOXhBZ2czTUFmRU51RGVydWsxX1dTNVRfZHFvQlVjZ09jZjZjbVJpSU04emU5LTYzOFJUenh3?oc=5",
+            "published": "Thu, 03 Dec 2026 17:16:37 GMT"
+          },
+          {
+            "title": "US jobless claims fall to 181,000, a 57-year low, a week before the Fed's December 9 meeting - Startup Fortune",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjVIQ05Ha0xfSTZBVlFvMGI5WTFwZ3JsT1lUZkpDRWphdXBKWWNGcFBONWxiRTZKNExoSmhYaGtjcTdobWdHY1ZqVFVhMW11b2JneWhXQzlkU0M1NFcxRDRuVW1RaHY2b0J4YkFpRW14TnNMNXY2eDhwNnBxTy0yWWpkS3ZDRjAxMkROUVRuUTZEeVRIYTZwNGZOU2pQblBRVUM4YmdWMzA5SkQ5WDJuSmJXLWtDWnM?oc=5",
+            "published": "Thu, 03 Dec 2026 18:32:02 GMT"
+          },
+          {
+            "title": "US weekly jobless claims near 57-year lows; price reductions boost new home sales - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbkFjbktqV0kzSmJtNEZPU2p1MWRCWTdKLWVySDEtTnJMbUdVR1p4VGZ1YnVlM0tkcEsxSFlsdTY4b1RodjlqVDQ5V0hoT3FubnE1N1c5U0RZOTgyZ0JsQnFWQmJQTGx2QUNTZmJROHN4dmN3VnNXNXRnTVBsQlFIZzVqb0JjMzl1MlVEeDFUNUFJQm53RVU5WkFGd3VhNjhXbHlGVUFnYWZ0VGM?oc=5",
+            "published": "Thu, 24 Sep 2026 07:00:00 GMT"
+          }
+        ]
+      }
+    },
+    {
       "key": "core_pce",
       "label": "Core PCE",
       "group": "Inflation",
@@ -132,7 +181,7 @@
       "release_date": "December 23, 2026",
       "release_time": "8:30 AM ET",
       "release_iso": "2026-12-23T08:30:00-05:00",
-      "hours_until_release": 480,
+      "hours_until_release": 474,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "0.282% m/m | 3.25% y/y",
       "kalshi_consensus": "no live Kalshi market found",
@@ -154,7 +203,7 @@
       "release_date": "January 06, 2027",
       "release_time": "8:15 AM ET",
       "release_iso": "2027-01-06T08:15:00-05:00",
-      "hours_until_release": 815,
+      "hours_until_release": 810,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "87k",
       "kalshi_consensus": "67k",
@@ -11085,7 +11134,7 @@
     "period": "October 2026",
     "data_month": "2026-10-01",
     "generated_at": "2026-11-25T18:18:13",
-    "updated_display": "Thursday, December 03, 2026 08:15 AM ET",
+    "updated_display": "Thursday, December 03, 2026 01:43 PM ET",
     "source_path": "macro_forecasting/output/core_pce_bridge_latest.json",
     "model_source": "macro_forecasting/cpi_to_pce_bridge.py",
     "core_cpi_mom": 0.2963,
@@ -11990,8 +12039,8 @@
   },
   "summary": {
     "event_count": 6,
-    "live_count": 6,
+    "live_count": 5,
     "partial_count": 0,
-    "review_count": 0
+    "review_count": 1
   }
 }
