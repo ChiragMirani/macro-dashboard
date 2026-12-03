@@ -1,25 +1,25 @@
 {
-  "generated_at_utc": "2026-12-02T14:22:40.556326+00:00",
+  "generated_at_utc": "2026-12-03T13:15:12.702454+00:00",
   "events": {
     "weekly_claims": {
       "key": "weekly_claims",
-      "event_ticker": "KXJOBLESSCLAIMS-26DEC03",
+      "event_ticker": "KXJOBLESSCLAIMS-26DEC04",
       "kind": "threshold",
-      "market_count": 11,
-      "implied_value": 184175.0,
-      "consensus_label": "184,175",
-      "kalshi_url": "https://kalshi.com/markets/kxjoblessclaims-26dec03",
-      "title": "Initial jobless claims for the week ending November 28, 2026"
+      "market_count": 0,
+      "implied_value": null,
+      "consensus_label": null,
+      "kalshi_url": "https://kalshi.com/markets/kxjoblessclaims-26dec04",
+      "title": null
     },
     "adp": {
       "key": "adp",
       "event_ticker": "KXADP-26DEC",
       "kind": "threshold",
-      "market_count": 0,
-      "implied_value": null,
-      "consensus_label": null,
+      "market_count": 7,
+      "implied_value": 67.25,
+      "consensus_label": "67k",
       "kalshi_url": "https://kalshi.com/markets/kxadp-26dec",
-      "title": null
+      "title": "ADP employment change in Dec 2026?"
     },
     "core_cpi": {
       "key": "core_cpi",
@@ -36,8 +36,8 @@
       "event_ticker": "KXCPICOREYOY-26DEC",
       "kind": "threshold",
       "market_count": 15,
-      "implied_value": 2.8515,
-      "consensus_label": "2.85% y/y",
+      "implied_value": 2.9235,
+      "consensus_label": "2.92% y/y",
       "kalshi_url": "https://kalshi.com/markets/kxcpicoreyoy-26dec",
       "title": "Core CPI YoY in December"
     },
@@ -46,8 +46,8 @@
       "event_ticker": "KXPAYROLLS-26DEC",
       "kind": "threshold",
       "market_count": 13,
-      "implied_value": 91.875,
-      "consensus_label": "92k",
+      "implied_value": 92.875,
+      "consensus_label": "93k",
       "kalshi_url": "https://kalshi.com/markets/kxpayrolls-26dec",
       "title": "Jobs numbers in Dec 2026?"
     },
