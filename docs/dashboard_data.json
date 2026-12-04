@@ -1,91 +1,33 @@
 {
   "created_by": "Chirag Mirani",
-  "generated_at_et": "Thursday, December 03, 2026 01:43 PM ET",
-  "generated_at_iso": "2026-12-03T13:43:02.397463-05:00",
-  "current_day": "Thursday",
-  "current_date": "December 03, 2026",
-  "current_time": "01:43 PM ET",
+  "generated_at_et": "Friday, December 04, 2026 02:40 PM ET",
+  "generated_at_iso": "2026-12-04T14:40:26.963876-05:00",
+  "current_day": "Friday",
+  "current_date": "December 04, 2026",
+  "current_time": "02:40 PM ET",
   "next_event": {
-    "key": "nfp",
-    "label": "NFP",
-    "group": "Labor",
+    "key": "core_cpi",
+    "label": "Core CPI",
+    "group": "Inflation",
     "reporting_period": "November 2026",
-    "release_day": "Friday",
-    "release_date": "December 04, 2026",
+    "release_day": "Thursday",
+    "release_date": "December 10, 2026",
     "release_time": "8:30 AM ET",
-    "release_iso": "2026-12-04T08:30:00-05:00",
-    "hours_until_release": 18,
+    "release_iso": "2026-12-10T08:30:00-05:00",
+    "hours_until_release": 137,
     "schedule_source": "seeded_official_schedule",
-    "house_forecast": "103k",
-    "kalshi_consensus": "89k",
-    "last_release": "October 2026: 165k",
+    "house_forecast": "0.236% m/m | 2.92% y/y",
+    "kalshi_consensus": "2.87% y/y",
+    "last_release": "October 2026: 0.296% m/m",
     "risk": "elevated surprise risk",
     "status": "live",
-    "notes": "Latest BLS actual: October 2026: 165k. NFP surprise model already uses weekly claims features, so the forecast can refresh as claims move.",
-    "model_source": "macro_forecasting/output/nfp_surprise_latest.json",
-    "kalshi_url": "https://kalshi.com/markets/kxpayrolls-26dec",
-    "release_source_url": "https://www.bls.gov/news.release/empsit.toc.htm",
-    "consensus_review": {
-      "required": false,
-      "gap_value": 13.66793823242186,
-      "gap_display": "+14k",
-      "threshold": 40.0,
-      "threshold_display": "40k",
-      "house_side": "above Kalshi"
-    }
+    "notes": "Model output from core CPI workflow and surprise model.",
+    "model_source": "macro_forecasting/output/core_cpi_forecast_latest.json",
+    "kalshi_url": "https://kalshi.com/markets/kxeconstatcpicore-26dec",
+    "release_source_url": "https://www.bls.gov/news.release/cpi.toc.htm",
+    "consensus_review": null
   },
   "events": [
-    {
-      "key": "nfp",
-      "label": "NFP",
-      "group": "Labor",
-      "reporting_period": "November 2026",
-      "release_day": "Friday",
-      "release_date": "December 04, 2026",
-      "release_time": "8:30 AM ET",
-      "release_iso": "2026-12-04T08:30:00-05:00",
-      "hours_until_release": 18,
-      "schedule_source": "seeded_official_schedule",
-      "house_forecast": "103k",
-      "kalshi_consensus": "89k",
-      "last_release": "October 2026: 165k",
-      "risk": "elevated surprise risk",
-      "status": "live",
-      "notes": "Latest BLS actual: October 2026: 165k. NFP surprise model already uses weekly claims features, so the forecast can refresh as claims move.",
-      "model_source": "macro_forecasting/output/nfp_surprise_latest.json",
-      "kalshi_url": "https://kalshi.com/markets/kxpayrolls-26dec",
-      "release_source_url": "https://www.bls.gov/news.release/empsit.toc.htm",
-      "consensus_review": {
-        "required": false,
-        "gap_value": 13.66793823242186,
-        "gap_display": "+14k",
-        "threshold": 40.0,
-        "threshold_display": "40k",
-        "house_side": "above Kalshi"
-      }
-    },
-    {
-      "key": "ur",
-      "label": "Unemployment Rate",
-      "group": "Labor",
-      "reporting_period": "November 2026",
-      "release_day": "Friday",
-      "release_date": "December 04, 2026",
-      "release_time": "8:30 AM ET",
-      "release_iso": "2026-12-04T08:30:00-05:00",
-      "hours_until_release": 18,
-      "schedule_source": "seeded_official_schedule",
-      "house_forecast": "4.10%",
-      "kalshi_consensus": "no live Kalshi market found",
-      "last_release": "October 2026: 4.10%",
-      "risk": "normal surprise risk",
-      "status": "live",
-      "notes": "Latest BLS actual: October 2026: 4.10%. Rounded to the market print convention; live model also stores unrounded UR.",
-      "model_source": "macro_forecasting/output/ur_surprise_latest.json",
-      "kalshi_url": "https://kalshi.com/markets/kxeconstatu3-26dec",
-      "release_source_url": "https://www.bls.gov/news.release/empsit.toc.htm",
-      "consensus_review": null
-    },
     {
       "key": "core_cpi",
       "label": "Core CPI",
@@ -95,10 +37,10 @@
       "release_date": "December 10, 2026",
       "release_time": "8:30 AM ET",
       "release_iso": "2026-12-10T08:30:00-05:00",
-      "hours_until_release": 162,
+      "hours_until_release": 137,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "0.236% m/m | 2.92% y/y",
-      "kalshi_consensus": "2.88% y/y",
+      "kalshi_consensus": "2.87% y/y",
       "last_release": "October 2026: 0.296% m/m",
       "risk": "elevated surprise risk",
       "status": "live",
@@ -117,59 +59,24 @@
       "release_date": "December 10, 2026",
       "release_time": "8:30 AM ET",
       "release_iso": "2026-12-10T08:30:00-05:00",
-      "hours_until_release": 162,
+      "hours_until_release": 137,
       "schedule_source": "weekly_rule",
-      "house_forecast": "202,072",
-      "kalshi_consensus": "192,050",
+      "house_forecast": "201,905",
+      "kalshi_consensus": "192,225",
       "last_release": "Week ending Oct 31, 2026: 189,000",
-      "risk": "elevated surprise risk",
-      "status": "review",
+      "risk": "normal surprise risk",
+      "status": "live",
       "notes": "Weekly model output with surprise-risk overlay.",
       "model_source": "macro_forecasting/output/weekly_claims_forecast_latest.json",
       "kalshi_url": "https://kalshi.com/markets/kxjoblessclaims-26dec10",
       "release_source_url": "https://www.dol.gov/ui/data.pdf",
       "consensus_review": {
-        "required": true,
-        "gap_value": 10021.678162792668,
-        "gap_display": "+10,022",
+        "required": false,
+        "gap_value": 9680.018248943845,
+        "gap_display": "+9,680",
         "threshold": 10000.0,
         "threshold_display": "10,000",
-        "house_side": "above Kalshi",
-        "label": "Review required",
-        "message": "Weekly Claims house forecast is +10,022 above Kalshi; threshold is 10,000. Check official guidance and news before using the forecast.",
-        "news_query": "Week ending December 05, 2026 jobless claims forecast seasonal adjustment",
-        "news_search_url": "https://news.google.com/search?q=Week+ending+December+05%2C+2026+jobless+claims+forecast+seasonal+adjustment",
-        "official_guidance": [
-          {
-            "label": "DOL weekly claims release",
-            "url": "https://www.dol.gov/ui/data.pdf",
-            "status": "unavailable",
-            "hits": []
-          }
-        ],
-        "guidance_hit_count": 0,
-        "news_headlines": [
-          {
-            "title": "US weekly jobless claims drop to more than 57-year low - Rock Hill Herald",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaFZ0TURIRGtfdnpuald5V09TS3hmd1NFZFV5Y3U5c011dUJ2MnQzV1Y3dDVWSHkteTVpa0JjcVZUMEQ0MDBtbUktNVoyQmh0RDhLUUY3Z0FyQ2lCdVNxYjQ0WEY5bXpWaHJSZmViMV92eExBT1czRy1YWEdndjh0d0ZPZw?oc=5",
-            "published": "Thu, 03 Dec 2026 13:55:00 GMT"
-          },
-          {
-            "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low - Reuters",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFBXQlJUeDhRUnViVjZPbUVENnhJZHljNmR6SnI0Z0VsTkg5TE4tQWU1dzhmUDFyREpob2pVblBnQnQtdFVFRWxkUGpQdlFIdG94eDhuTkVSOXhBZ2czTUFmRU51RGVydWsxX1dTNVRfZHFvQlVjZ09jZjZjbVJpSU04emU5LTYzOFJUenh3?oc=5",
-            "published": "Thu, 03 Dec 2026 17:16:37 GMT"
-          },
-          {
-            "title": "US jobless claims fall to 181,000, a 57-year low, a week before the Fed's December 9 meeting - Startup Fortune",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjVIQ05Ha0xfSTZBVlFvMGI5WTFwZ3JsT1lUZkpDRWphdXBKWWNGcFBONWxiRTZKNExoSmhYaGtjcTdobWdHY1ZqVFVhMW11b2JneWhXQzlkU0M1NFcxRDRuVW1RaHY2b0J4YkFpRW14TnNMNXY2eDhwNnBxTy0yWWpkS3ZDRjAxMkROUVRuUTZEeVRIYTZwNGZOU2pQblBRVUM4YmdWMzA5SkQ5WDJuSmJXLWtDWnM?oc=5",
-            "published": "Thu, 03 Dec 2026 18:32:02 GMT"
-          },
-          {
-            "title": "US weekly jobless claims near 57-year lows; price reductions boost new home sales - Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbkFjbktqV0kzSmJtNEZPU2p1MWRCWTdKLWVySDEtTnJMbUdVR1p4VGZ1YnVlM0tkcEsxSFlsdTY4b1RodjlqVDQ5V0hoT3FubnE1N1c5U0RZOTgyZ0JsQnFWQmJQTGx2QUNTZmJROHN4dmN3VnNXNXRnTVBsQlFIZzVqb0JjMzl1MlVEeDFUNUFJQm53RVU5WkFGd3VhNjhXbHlGVUFnYWZ0VGM?oc=5",
-            "published": "Thu, 24 Sep 2026 07:00:00 GMT"
-          }
-        ]
+        "house_side": "above Kalshi"
       }
     },
     {
@@ -181,7 +88,7 @@
       "release_date": "December 23, 2026",
       "release_time": "8:30 AM ET",
       "release_iso": "2026-12-23T08:30:00-05:00",
-      "hours_until_release": 474,
+      "hours_until_release": 449,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "0.282% m/m | 3.25% y/y",
       "kalshi_consensus": "no live Kalshi market found",
@@ -203,10 +110,10 @@
       "release_date": "January 06, 2027",
       "release_time": "8:15 AM ET",
       "release_iso": "2027-01-06T08:15:00-05:00",
-      "hours_until_release": 810,
+      "hours_until_release": 785,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "87k",
-      "kalshi_consensus": "67k",
+      "kalshi_consensus": "70k",
       "last_release": "October 2026: 86k",
       "risk": null,
       "status": "live",
@@ -216,12 +123,63 @@
       "release_source_url": "https://adpemploymentreport.com/",
       "consensus_review": {
         "required": false,
-        "gap_value": 20.242723976890844,
-        "gap_display": "+20k",
+        "gap_value": 17.617723976890844,
+        "gap_display": "+18k",
         "threshold": 35.0,
         "threshold_display": "35k",
         "house_side": "above Kalshi"
       }
+    },
+    {
+      "key": "nfp",
+      "label": "NFP",
+      "group": "Labor",
+      "reporting_period": "December 2026",
+      "release_day": "Friday",
+      "release_date": "January 08, 2027",
+      "release_time": "8:30 AM ET",
+      "release_iso": "2027-01-08T08:30:00-05:00",
+      "hours_until_release": 833,
+      "schedule_source": "seeded_official_schedule",
+      "house_forecast": "103k",
+      "kalshi_consensus": "68k",
+      "last_release": "November 2026: -6k",
+      "risk": "elevated surprise risk",
+      "status": "live",
+      "notes": "Latest BLS actual: November 2026: -6k. NFP surprise model already uses weekly claims features, so the forecast can refresh as claims move.",
+      "model_source": "macro_forecasting/output/nfp_surprise_latest.json",
+      "kalshi_url": "https://kalshi.com/markets/kxpayrolls-26dec",
+      "release_source_url": "https://www.bls.gov/news.release/empsit.toc.htm",
+      "consensus_review": {
+        "required": false,
+        "gap_value": 34.542938232421875,
+        "gap_display": "+35k",
+        "threshold": 40.0,
+        "threshold_display": "40k",
+        "house_side": "above Kalshi"
+      }
+    },
+    {
+      "key": "ur",
+      "label": "Unemployment Rate",
+      "group": "Labor",
+      "reporting_period": "December 2026",
+      "release_day": "Friday",
+      "release_date": "January 08, 2027",
+      "release_time": "8:30 AM ET",
+      "release_iso": "2027-01-08T08:30:00-05:00",
+      "hours_until_release": 833,
+      "schedule_source": "seeded_official_schedule",
+      "house_forecast": "4.10%",
+      "kalshi_consensus": "no live Kalshi market found",
+      "last_release": "November 2026: 4.00%",
+      "risk": "normal surprise risk",
+      "status": "live",
+      "notes": "Latest BLS actual: November 2026: 4.00%. Rounded to the market print convention; live model also stores unrounded UR.",
+      "model_source": "macro_forecasting/output/ur_surprise_latest.json",
+      "kalshi_url": "https://kalshi.com/markets/kxeconstatu3-26dec",
+      "release_source_url": "https://www.bls.gov/news.release/empsit.toc.htm",
+      "consensus_review": null
     }
   ],
   "unique_data_sources": [
@@ -235,56 +193,62 @@
     "Client-specific datasets where available"
   ],
   "nfp_breakdown": {
-    "period": "October 2026",
+    "period": "November 2026",
     "source": "SQLite store populated from BLS CES establishment survey and CPS household survey component series; U-3 and LFPR exact rows are calculated from components and separated from official rounded published rates",
     "database": "macro_site/nfp_survey_data.db",
     "headline": {
       "series_id": "CES0000000001",
       "label": "Total nonfarm",
       "group": "Headline",
-      "level_value": 159293.0,
-      "level": "159.3m",
-      "latest_date": "October 2026",
+      "level_value": 159209.0,
+      "level": "159.2m",
+      "latest_date": "November 2026",
       "is_headline": true,
       "is_major": false,
       "is_metric": false,
       "windows": [
         {
           "label": "1M",
-          "value": 165.0,
-          "display": "+165k",
-          "tone": "positive"
+          "value": -6.0,
+          "display": "-6.0k",
+          "tone": "negative"
         },
         {
           "label": "3M",
-          "value": 411.0,
-          "display": "+411k",
+          "value": 141.0,
+          "display": "+141k",
           "tone": "positive"
         },
         {
           "label": "6M",
-          "value": 495.0,
-          "display": "+495k",
+          "value": 348.0,
+          "display": "+348k",
           "tone": "positive"
         },
         {
           "label": "12M",
-          "value": 885.0,
-          "display": "+885k",
+          "value": 760.0,
+          "display": "+760k",
           "tone": "positive"
         }
       ],
       "history": [
         {
+          "label": "Nov-26",
+          "value": -6.0,
+          "display": "-6.0k",
+          "tone": "negative"
+        },
+        {
           "label": "Oct-26",
-          "value": 165.0,
-          "display": "+165k",
+          "value": 144.0,
+          "display": "+144k",
           "tone": "positive"
         },
         {
           "label": "Sep-26",
-          "value": 60.0,
-          "display": "+60.0k",
+          "value": 3.0,
+          "display": "+3.0k",
           "tone": "positive"
         },
         {
@@ -340,193 +304,193 @@
           "value": -17.0,
           "display": "-17.0k",
           "tone": "negative"
-        },
-        {
-          "label": "Nov-25",
-          "value": 41.0,
-          "display": "+41.0k",
-          "tone": "positive"
         }
       ],
-      "change_1m_value": 165.0,
-      "change_1m": "+165k",
-      "change_3m": "+411k",
-      "change_6m": "+495k",
-      "change_12m": "+885k",
-      "tone_1m": "positive",
-      "bar_pct": 100.0
+      "change_1m_value": -6.0,
+      "change_1m": "-6.0k",
+      "change_3m": "+141k",
+      "change_6m": "+348k",
+      "change_12m": "+760k",
+      "tone_1m": "negative",
+      "bar_pct": 19.4
     },
     "breadth": {
-      "positive": 9,
+      "positive": 5,
       "total": 14,
-      "display": "9/14"
+      "display": "5/14"
     },
     "biggest_gain": {
-      "series_id": "CES6000000001",
-      "label": "Professional and business services",
+      "series_id": "CES6500000001",
+      "label": "Private education and health services",
       "group": "Major sector",
-      "level_value": 22604.0,
-      "level": "22.6m",
-      "latest_date": "October 2026",
+      "level_value": 28071.0,
+      "level": "28.1m",
+      "latest_date": "November 2026",
       "is_headline": false,
       "is_major": true,
       "is_metric": false,
       "windows": [
         {
           "label": "1M",
-          "value": 70.0,
-          "display": "+70.0k",
+          "value": 24.0,
+          "display": "+24.0k",
           "tone": "positive"
         },
         {
           "label": "3M",
-          "value": 108.0,
-          "display": "+108k",
+          "value": 87.0,
+          "display": "+87.0k",
           "tone": "positive"
         },
         {
           "label": "6M",
-          "value": 144.0,
-          "display": "+144k",
+          "value": 188.0,
+          "display": "+188k",
           "tone": "positive"
         },
         {
           "label": "12M",
-          "value": 269.0,
-          "display": "+269k",
+          "value": 482.0,
+          "display": "+482k",
           "tone": "positive"
         }
       ],
       "history": [
         {
+          "label": "Nov-26",
+          "value": 24.0,
+          "display": "+24.0k",
+          "tone": "positive"
+        },
+        {
           "label": "Oct-26",
-          "value": 70.0,
-          "display": "+70.0k",
+          "value": 52.0,
+          "display": "+52.0k",
           "tone": "positive"
         },
         {
           "label": "Sep-26",
-          "value": 8.0,
-          "display": "+8.0k",
+          "value": 11.0,
+          "display": "+11.0k",
           "tone": "positive"
         },
         {
           "label": "Aug-26",
-          "value": 30.0,
-          "display": "+30.0k",
+          "value": 37.0,
+          "display": "+37.0k",
           "tone": "positive"
         },
         {
           "label": "Jul-26",
-          "value": -6.0,
-          "display": "-6.0k",
-          "tone": "negative"
+          "value": 14.0,
+          "display": "+14.0k",
+          "tone": "positive"
         },
         {
           "label": "Jun-26",
-          "value": 36.0,
-          "display": "+36.0k",
+          "value": 50.0,
+          "display": "+50.0k",
           "tone": "positive"
         },
         {
           "label": "May-26",
-          "value": 6.0,
-          "display": "+6.0k",
+          "value": 24.0,
+          "display": "+24.0k",
           "tone": "positive"
         },
         {
           "label": "Apr-26",
-          "value": 20.0,
-          "display": "+20.0k",
+          "value": 67.0,
+          "display": "+67.0k",
           "tone": "positive"
         },
         {
           "label": "Mar-26",
-          "value": 28.0,
-          "display": "+28.0k",
+          "value": 95.0,
+          "display": "+95.0k",
           "tone": "positive"
         },
         {
           "label": "Feb-26",
-          "value": 4.0,
-          "display": "+4.0k",
-          "tone": "positive"
+          "value": -49.0,
+          "display": "-49.0k",
+          "tone": "negative"
         },
         {
           "label": "Jan-26",
-          "value": 36.0,
-          "display": "+36.0k",
+          "value": 119.0,
+          "display": "+119k",
           "tone": "positive"
         },
         {
           "label": "Dec-25",
-          "value": -19.0,
-          "display": "-19.0k",
-          "tone": "negative"
-        },
-        {
-          "label": "Nov-25",
-          "value": 56.0,
-          "display": "+56.0k",
+          "value": 38.0,
+          "display": "+38.0k",
           "tone": "positive"
         }
       ],
-      "change_1m_value": 70.0,
-      "change_1m": "+70.0k",
-      "change_3m": "+108k",
-      "change_6m": "+144k",
-      "change_12m": "+269k",
+      "change_1m_value": 24.0,
+      "change_1m": "+24.0k",
+      "change_3m": "+87.0k",
+      "change_6m": "+188k",
+      "change_12m": "+482k",
       "tone_1m": "positive",
-      "bar_pct": 42.4
+      "bar_pct": 77.4
     },
     "biggest_drag": {
       "series_id": "CES7000000001",
       "label": "Leisure and hospitality",
       "group": "Major sector",
-      "level_value": 16964.0,
-      "level": "17.0m",
-      "latest_date": "October 2026",
+      "level_value": 16922.0,
+      "level": "16.9m",
+      "latest_date": "November 2026",
       "is_headline": false,
       "is_major": true,
       "is_metric": false,
       "windows": [
         {
           "label": "1M",
-          "value": -13.0,
-          "display": "-13.0k",
+          "value": -31.0,
+          "display": "-31.0k",
           "tone": "negative"
         },
         {
           "label": "3M",
-          "value": 42.0,
-          "display": "+42.0k",
-          "tone": "positive"
+          "value": -42.0,
+          "display": "-42.0k",
+          "tone": "negative"
         },
         {
           "label": "6M",
-          "value": -8.0,
-          "display": "-8.0k",
+          "value": -92.0,
+          "display": "-92.0k",
           "tone": "negative"
         },
         {
           "label": "12M",
-          "value": 16.0,
-          "display": "+16.0k",
-          "tone": "positive"
+          "value": -14.0,
+          "display": "-14.0k",
+          "tone": "negative"
         }
       ],
       "history": [
         {
+          "label": "Nov-26",
+          "value": -31.0,
+          "display": "-31.0k",
+          "tone": "negative"
+        },
+        {
           "label": "Oct-26",
-          "value": -13.0,
-          "display": "-13.0k",
+          "value": -11.0,
+          "display": "-11.0k",
           "tone": "negative"
         },
         {
           "label": "Sep-26",
-          "value": 13.0,
-          "display": "+13.0k",
-          "tone": "positive"
+          "value": 0.0,
+          "display": "+0.0k",
+          "tone": "flat"
         },
         {
           "label": "Aug-26",
@@ -581,65 +545,59 @@
           "value": 25.0,
           "display": "+25.0k",
           "tone": "positive"
-        },
-        {
-          "label": "Nov-25",
-          "value": -12.0,
-          "display": "-12.0k",
-          "tone": "negative"
         }
       ],
-      "change_1m_value": -13.0,
-      "change_1m": "-13.0k",
-      "change_3m": "+42.0k",
-      "change_6m": "-8.0k",
-      "change_12m": "+16.0k",
+      "change_1m_value": -31.0,
+      "change_1m": "-31.0k",
+      "change_3m": "-42.0k",
+      "change_6m": "-92.0k",
+      "change_12m": "-14.0k",
       "tone_1m": "negative",
-      "bar_pct": 7.9
+      "bar_pct": 100.0
     },
     "household_rounding": [
       {
         "label": "U-3 unemployment rate",
-        "exact": "4.141%",
-        "official": "4.1%",
+        "exact": "4.028%",
+        "official": "4.0%",
         "formula": "100 * unemployed persons / civilian labor force",
         "rounding": {
-          "exact_value": 4.141009942407855,
-          "exact_display": "4.141%",
-          "rounded_value": 4.1,
-          "rounded_display": "4.1%",
-          "lower_print": "4.0%",
-          "higher_print": "4.2%",
-          "lower_cutoff": "4.05%",
-          "upper_cutoff": "4.15%",
-          "down_buffer_bps_value": 9.100994240785543,
-          "up_buffer_bps_value": 0.8990057592144218,
-          "down_buffer_bps": "9.10 bps",
-          "up_buffer_bps": "0.90 bps",
+          "exact_value": 4.028034368493593,
+          "exact_display": "4.028%",
+          "rounded_value": 4.0,
+          "rounded_display": "4.0%",
+          "lower_print": "3.9%",
+          "higher_print": "4.1%",
+          "lower_cutoff": "3.95%",
+          "upper_cutoff": "4.05%",
+          "down_buffer_bps_value": 7.803436849359269,
+          "up_buffer_bps_value": 2.1965631506406957,
+          "down_buffer_bps": "7.80 bps",
+          "up_buffer_bps": "2.20 bps",
           "closest_side": "higher",
-          "summary": "9.10 bps above 4.0% cutoff; 0.90 bps below 4.2% cutoff"
+          "summary": "7.80 bps above 3.9% cutoff; 2.20 bps below 4.1% cutoff"
         }
       },
       {
         "label": "Labor force participation rate",
-        "exact": "61.913%",
-        "official": "61.9%",
+        "exact": "61.822%",
+        "official": "61.8%",
         "formula": "100 * civilian labor force / civilian noninstitutional population",
         "rounding": {
-          "exact_value": 61.91300121154083,
-          "exact_display": "61.913%",
-          "rounded_value": 61.9,
-          "rounded_display": "61.9%",
-          "lower_print": "61.8%",
-          "higher_print": "62.0%",
-          "lower_cutoff": "61.85%",
-          "upper_cutoff": "61.95%",
-          "down_buffer_bps_value": 6.300121154082916,
-          "up_buffer_bps_value": 3.6998788459165155,
-          "down_buffer_bps": "6.30 bps",
-          "up_buffer_bps": "3.70 bps",
+          "exact_value": 61.822196599697605,
+          "exact_display": "61.822%",
+          "rounded_value": 61.8,
+          "rounded_display": "61.8%",
+          "lower_print": "61.7%",
+          "higher_print": "61.9%",
+          "lower_cutoff": "61.75%",
+          "upper_cutoff": "61.85%",
+          "down_buffer_bps_value": 7.219659969760528,
+          "up_buffer_bps_value": 2.7803400302389036,
+          "down_buffer_bps": "7.22 bps",
+          "up_buffer_bps": "2.78 bps",
           "closest_side": "higher",
-          "summary": "6.30 bps above 61.8% cutoff; 3.70 bps below 62.0% cutoff"
+          "summary": "7.22 bps above 61.7% cutoff; 2.78 bps below 61.9% cutoff"
         }
       }
     ],
@@ -652,6 +610,12 @@
         "formula": "100 * unemployed persons / civilian labor force",
         "history": [
           {
+            "label": "Nov-26",
+            "value": 4.028034368493593,
+            "display": "4.028%",
+            "tone": "positive"
+          },
+          {
             "label": "Oct-26",
             "value": 4.141009942407855,
             "display": "4.141%",
@@ -716,31 +680,25 @@
             "value": 4.375054666316802,
             "display": "4.375%",
             "tone": "positive"
-          },
-          {
-            "label": "Nov-25",
-            "value": 4.535941844806781,
-            "display": "4.536%",
-            "tone": "flat"
           }
         ],
-        "latest_value": 4.141009942407855,
-        "latest": "4.141%",
+        "latest_value": 4.028034368493593,
+        "latest": "4.028%",
         "rounding": {
-          "exact_value": 4.141009942407855,
-          "exact_display": "4.141%",
-          "rounded_value": 4.1,
-          "rounded_display": "4.1%",
-          "lower_print": "4.0%",
-          "higher_print": "4.2%",
-          "lower_cutoff": "4.05%",
-          "upper_cutoff": "4.15%",
-          "down_buffer_bps_value": 9.100994240785543,
-          "up_buffer_bps_value": 0.8990057592144218,
-          "down_buffer_bps": "9.10 bps",
-          "up_buffer_bps": "0.90 bps",
+          "exact_value": 4.028034368493593,
+          "exact_display": "4.028%",
+          "rounded_value": 4.0,
+          "rounded_display": "4.0%",
+          "lower_print": "3.9%",
+          "higher_print": "4.1%",
+          "lower_cutoff": "3.95%",
+          "upper_cutoff": "4.05%",
+          "down_buffer_bps_value": 7.803436849359269,
+          "up_buffer_bps_value": 2.1965631506406957,
+          "down_buffer_bps": "7.80 bps",
+          "up_buffer_bps": "2.20 bps",
           "closest_side": "higher",
-          "summary": "9.10 bps above 4.0% cutoff; 0.90 bps below 4.2% cutoff"
+          "summary": "7.80 bps above 3.9% cutoff; 2.20 bps below 4.1% cutoff"
         }
       },
       {
@@ -750,6 +708,12 @@
         "is_metric": true,
         "formula": null,
         "history": [
+          {
+            "label": "Nov-26",
+            "value": 4.0,
+            "display": "4.0%",
+            "tone": "positive"
+          },
           {
             "label": "Oct-26",
             "value": 4.1,
@@ -815,16 +779,10 @@
             "value": 4.4,
             "display": "4.4%",
             "tone": "positive"
-          },
-          {
-            "label": "Nov-25",
-            "value": 4.5,
-            "display": "4.5%",
-            "tone": "flat"
           }
         ],
-        "latest_value": 4.1,
-        "latest": "4.1%"
+        "latest_value": 4.0,
+        "latest": "4.0%"
       },
       {
         "series_id": "LNS11000000/LNU00000000",
@@ -833,6 +791,12 @@
         "is_metric": true,
         "formula": "100 * civilian labor force / civilian noninstitutional population",
         "history": [
+          {
+            "label": "Nov-26",
+            "value": 61.822196599697605,
+            "display": "61.822%",
+            "tone": "negative"
+          },
           {
             "label": "Oct-26",
             "value": 61.91300121154083,
@@ -898,31 +862,25 @@
             "value": 62.4035718444341,
             "display": "62.404%",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": 62.46190370421617,
-            "display": "62.462%",
-            "tone": "flat"
           }
         ],
-        "latest_value": 61.91300121154083,
-        "latest": "61.913%",
+        "latest_value": 61.822196599697605,
+        "latest": "61.822%",
         "rounding": {
-          "exact_value": 61.91300121154083,
-          "exact_display": "61.913%",
-          "rounded_value": 61.9,
-          "rounded_display": "61.9%",
-          "lower_print": "61.8%",
-          "higher_print": "62.0%",
-          "lower_cutoff": "61.85%",
-          "upper_cutoff": "61.95%",
-          "down_buffer_bps_value": 6.300121154082916,
-          "up_buffer_bps_value": 3.6998788459165155,
-          "down_buffer_bps": "6.30 bps",
-          "up_buffer_bps": "3.70 bps",
+          "exact_value": 61.822196599697605,
+          "exact_display": "61.822%",
+          "rounded_value": 61.8,
+          "rounded_display": "61.8%",
+          "lower_print": "61.7%",
+          "higher_print": "61.9%",
+          "lower_cutoff": "61.75%",
+          "upper_cutoff": "61.85%",
+          "down_buffer_bps_value": 7.219659969760528,
+          "up_buffer_bps_value": 2.7803400302389036,
+          "down_buffer_bps": "7.22 bps",
+          "up_buffer_bps": "2.78 bps",
           "closest_side": "higher",
-          "summary": "6.30 bps above 61.8% cutoff; 3.70 bps below 62.0% cutoff"
+          "summary": "7.22 bps above 61.7% cutoff; 2.78 bps below 61.9% cutoff"
         }
       },
       {
@@ -932,6 +890,12 @@
         "is_metric": true,
         "formula": null,
         "history": [
+          {
+            "label": "Nov-26",
+            "value": 61.8,
+            "display": "61.8%",
+            "tone": "negative"
+          },
           {
             "label": "Oct-26",
             "value": 61.9,
@@ -997,16 +961,10 @@
             "value": 62.4,
             "display": "62.4%",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": 62.5,
-            "display": "62.5%",
-            "tone": "flat"
           }
         ],
-        "latest_value": 61.9,
-        "latest": "61.9%"
+        "latest_value": 61.8,
+        "latest": "61.8%"
       },
       {
         "series_id": "",
@@ -1015,15 +973,21 @@
         "is_metric": true,
         "history": [
           {
+            "label": "Nov-26",
+            "value": 0.2104155707522315,
+            "display": "0.210%",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": 0.3697834125726329,
+            "value": 0.36958817317847004,
             "display": "0.370%",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 0.26483050847458944,
-            "display": "0.265%",
+            "value": 0.31779661016950733,
+            "display": "0.318%",
             "tone": "negative"
           },
           {
@@ -1079,16 +1043,10 @@
             "value": 0.0540540540540535,
             "display": "0.0541%",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": 0.407055630936215,
-            "display": "0.407%",
-            "tone": "negative"
           }
         ],
-        "latest_value": 0.3697834125726329,
-        "latest": "0.370%"
+        "latest_value": 0.2104155707522315,
+        "latest": "0.210%"
       },
       {
         "series_id": "",
@@ -1097,15 +1055,21 @@
         "is_metric": true,
         "history": [
           {
+            "label": "Nov-26",
+            "value": 2.972972972972987,
+            "display": "2.97%",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": 3.1207598371777445,
-            "display": "3.12%",
+            "value": 3.1750339213025836,
+            "display": "3.18%",
             "tone": "negative"
           },
           {
             "label": "Sep-26",
-            "value": 3.1607629427792716,
-            "display": "3.16%",
+            "value": 3.215258855585823,
+            "display": "3.22%",
             "tone": "positive"
           },
           {
@@ -1161,16 +1125,10 @@
             "value": 3.7265340431493543,
             "display": "3.73%",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": 3.93258426966292,
-            "display": "3.93%",
-            "tone": "positive"
           }
         ],
-        "latest_value": 3.1207598371777445,
-        "latest": "3.12%"
+        "latest_value": 2.972972972972987,
+        "latest": "2.97%"
       }
     ],
     "history_rows": [
@@ -1182,6 +1140,12 @@
         "formula": "100 * unemployed persons / civilian labor force",
         "history": [
           {
+            "label": "Nov-26",
+            "value": 4.028034368493593,
+            "display": "4.028%",
+            "tone": "positive"
+          },
+          {
             "label": "Oct-26",
             "value": 4.141009942407855,
             "display": "4.141%",
@@ -1246,31 +1210,25 @@
             "value": 4.375054666316802,
             "display": "4.375%",
             "tone": "positive"
-          },
-          {
-            "label": "Nov-25",
-            "value": 4.535941844806781,
-            "display": "4.536%",
-            "tone": "flat"
           }
         ],
-        "latest_value": 4.141009942407855,
-        "latest": "4.141%",
+        "latest_value": 4.028034368493593,
+        "latest": "4.028%",
         "rounding": {
-          "exact_value": 4.141009942407855,
-          "exact_display": "4.141%",
-          "rounded_value": 4.1,
-          "rounded_display": "4.1%",
-          "lower_print": "4.0%",
-          "higher_print": "4.2%",
-          "lower_cutoff": "4.05%",
-          "upper_cutoff": "4.15%",
-          "down_buffer_bps_value": 9.100994240785543,
-          "up_buffer_bps_value": 0.8990057592144218,
-          "down_buffer_bps": "9.10 bps",
-          "up_buffer_bps": "0.90 bps",
+          "exact_value": 4.028034368493593,
+          "exact_display": "4.028%",
+          "rounded_value": 4.0,
+          "rounded_display": "4.0%",
+          "lower_print": "3.9%",
+          "higher_print": "4.1%",
+          "lower_cutoff": "3.95%",
+          "upper_cutoff": "4.05%",
+          "down_buffer_bps_value": 7.803436849359269,
+          "up_buffer_bps_value": 2.1965631506406957,
+          "down_buffer_bps": "7.80 bps",
+          "up_buffer_bps": "2.20 bps",
           "closest_side": "higher",
-          "summary": "9.10 bps above 4.0% cutoff; 0.90 bps below 4.2% cutoff"
+          "summary": "7.80 bps above 3.9% cutoff; 2.20 bps below 4.1% cutoff"
         }
       },
       {
@@ -1280,6 +1238,12 @@
         "is_metric": true,
         "formula": null,
         "history": [
+          {
+            "label": "Nov-26",
+            "value": 4.0,
+            "display": "4.0%",
+            "tone": "positive"
+          },
           {
             "label": "Oct-26",
             "value": 4.1,
@@ -1345,16 +1309,10 @@
             "value": 4.4,
             "display": "4.4%",
             "tone": "positive"
-          },
-          {
-            "label": "Nov-25",
-            "value": 4.5,
-            "display": "4.5%",
-            "tone": "flat"
           }
         ],
-        "latest_value": 4.1,
-        "latest": "4.1%"
+        "latest_value": 4.0,
+        "latest": "4.0%"
       },
       {
         "series_id": "LNS11000000/LNU00000000",
@@ -1363,6 +1321,12 @@
         "is_metric": true,
         "formula": "100 * civilian labor force / civilian noninstitutional population",
         "history": [
+          {
+            "label": "Nov-26",
+            "value": 61.822196599697605,
+            "display": "61.822%",
+            "tone": "negative"
+          },
           {
             "label": "Oct-26",
             "value": 61.91300121154083,
@@ -1428,31 +1392,25 @@
             "value": 62.4035718444341,
             "display": "62.404%",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": 62.46190370421617,
-            "display": "62.462%",
-            "tone": "flat"
           }
         ],
-        "latest_value": 61.91300121154083,
-        "latest": "61.913%",
+        "latest_value": 61.822196599697605,
+        "latest": "61.822%",
         "rounding": {
-          "exact_value": 61.91300121154083,
-          "exact_display": "61.913%",
-          "rounded_value": 61.9,
-          "rounded_display": "61.9%",
-          "lower_print": "61.8%",
-          "higher_print": "62.0%",
-          "lower_cutoff": "61.85%",
-          "upper_cutoff": "61.95%",
-          "down_buffer_bps_value": 6.300121154082916,
-          "up_buffer_bps_value": 3.6998788459165155,
-          "down_buffer_bps": "6.30 bps",
-          "up_buffer_bps": "3.70 bps",
+          "exact_value": 61.822196599697605,
+          "exact_display": "61.822%",
+          "rounded_value": 61.8,
+          "rounded_display": "61.8%",
+          "lower_print": "61.7%",
+          "higher_print": "61.9%",
+          "lower_cutoff": "61.75%",
+          "upper_cutoff": "61.85%",
+          "down_buffer_bps_value": 7.219659969760528,
+          "up_buffer_bps_value": 2.7803400302389036,
+          "down_buffer_bps": "7.22 bps",
+          "up_buffer_bps": "2.78 bps",
           "closest_side": "higher",
-          "summary": "6.30 bps above 61.8% cutoff; 3.70 bps below 62.0% cutoff"
+          "summary": "7.22 bps above 61.7% cutoff; 2.78 bps below 61.9% cutoff"
         }
       },
       {
@@ -1462,6 +1420,12 @@
         "is_metric": true,
         "formula": null,
         "history": [
+          {
+            "label": "Nov-26",
+            "value": 61.8,
+            "display": "61.8%",
+            "tone": "negative"
+          },
           {
             "label": "Oct-26",
             "value": 61.9,
@@ -1527,16 +1491,10 @@
             "value": 62.4,
             "display": "62.4%",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": 62.5,
-            "display": "62.5%",
-            "tone": "flat"
           }
         ],
-        "latest_value": 61.9,
-        "latest": "61.9%"
+        "latest_value": 61.8,
+        "latest": "61.8%"
       },
       {
         "series_id": "",
@@ -1545,15 +1503,21 @@
         "is_metric": true,
         "history": [
           {
+            "label": "Nov-26",
+            "value": 0.2104155707522315,
+            "display": "0.210%",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": 0.3697834125726329,
+            "value": 0.36958817317847004,
             "display": "0.370%",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 0.26483050847458944,
-            "display": "0.265%",
+            "value": 0.31779661016950733,
+            "display": "0.318%",
             "tone": "negative"
           },
           {
@@ -1609,16 +1573,10 @@
             "value": 0.0540540540540535,
             "display": "0.0541%",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": 0.407055630936215,
-            "display": "0.407%",
-            "tone": "negative"
           }
         ],
-        "latest_value": 0.3697834125726329,
-        "latest": "0.370%"
+        "latest_value": 0.2104155707522315,
+        "latest": "0.210%"
       },
       {
         "series_id": "",
@@ -1627,15 +1585,21 @@
         "is_metric": true,
         "history": [
           {
+            "label": "Nov-26",
+            "value": 2.972972972972987,
+            "display": "2.97%",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": 3.1207598371777445,
-            "display": "3.12%",
+            "value": 3.1750339213025836,
+            "display": "3.18%",
             "tone": "negative"
           },
           {
             "label": "Sep-26",
-            "value": 3.1607629427792716,
-            "display": "3.16%",
+            "value": 3.215258855585823,
+            "display": "3.22%",
             "tone": "positive"
           },
           {
@@ -1691,64 +1655,64 @@
             "value": 3.7265340431493543,
             "display": "3.73%",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": 3.93258426966292,
-            "display": "3.93%",
-            "tone": "positive"
           }
         ],
-        "latest_value": 3.1207598371777445,
-        "latest": "3.12%"
+        "latest_value": 2.972972972972987,
+        "latest": "2.97%"
       },
       {
         "series_id": "CES0000000001",
         "label": "Total nonfarm",
         "group": "Headline",
-        "level_value": 159293.0,
-        "level": "159.3m",
-        "latest_date": "October 2026",
+        "level_value": 159209.0,
+        "level": "159.2m",
+        "latest_date": "November 2026",
         "is_headline": true,
         "is_major": false,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 165.0,
-            "display": "+165k",
-            "tone": "positive"
+            "value": -6.0,
+            "display": "-6.0k",
+            "tone": "negative"
           },
           {
             "label": "3M",
-            "value": 411.0,
-            "display": "+411k",
+            "value": 141.0,
+            "display": "+141k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 495.0,
-            "display": "+495k",
+            "value": 348.0,
+            "display": "+348k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 885.0,
-            "display": "+885k",
+            "value": 760.0,
+            "display": "+760k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -6.0,
+            "display": "-6.0k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": 165.0,
-            "display": "+165k",
+            "value": 144.0,
+            "display": "+144k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 60.0,
-            "display": "+60.0k",
+            "value": 3.0,
+            "display": "+3.0k",
             "tone": "positive"
           },
           {
@@ -1804,69 +1768,69 @@
             "value": -17.0,
             "display": "-17.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": 41.0,
-            "display": "+41.0k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 165.0,
-        "change_1m": "+165k",
-        "change_3m": "+411k",
-        "change_6m": "+495k",
-        "change_12m": "+885k",
-        "tone_1m": "positive",
-        "bar_pct": 100.0
+        "change_1m_value": -6.0,
+        "change_1m": "-6.0k",
+        "change_3m": "+141k",
+        "change_6m": "+348k",
+        "change_12m": "+760k",
+        "tone_1m": "negative",
+        "bar_pct": 19.4
       },
       {
         "series_id": "CES0500000001",
         "label": "Total private",
         "group": "Aggregate",
-        "level_value": 135961.0,
-        "level": "136.0m",
-        "latest_date": "October 2026",
+        "level_value": 135892.0,
+        "level": "135.9m",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": false,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 159.0,
-            "display": "+159k",
+            "value": 6.0,
+            "display": "+6.0k",
             "tone": "positive"
           },
           {
             "label": "3M",
-            "value": 379.0,
-            "display": "+379k",
+            "value": 168.0,
+            "display": "+168k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 494.0,
-            "display": "+494k",
+            "value": 364.0,
+            "display": "+364k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 943.0,
-            "display": "+943k",
+            "value": 802.0,
+            "display": "+802k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 6.0,
+            "display": "+6.0k",
+            "tone": "positive"
+          },
+          {
             "label": "Oct-26",
-            "value": 159.0,
-            "display": "+159k",
+            "value": 141.0,
+            "display": "+141k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 78.0,
-            "display": "+78.0k",
+            "value": 21.0,
+            "display": "+21.0k",
             "tone": "positive"
           },
           {
@@ -1922,63 +1886,63 @@
             "value": -7.0,
             "display": "-7.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": 72.0,
-            "display": "+72.0k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 159.0,
-        "change_1m": "+159k",
-        "change_3m": "+379k",
-        "change_6m": "+494k",
-        "change_12m": "+943k",
+        "change_1m_value": 6.0,
+        "change_1m": "+6.0k",
+        "change_3m": "+168k",
+        "change_6m": "+364k",
+        "change_12m": "+802k",
         "tone_1m": "positive",
-        "bar_pct": 96.4
+        "bar_pct": 19.4
       },
       {
         "series_id": "CES0600000001",
         "label": "Goods-producing",
         "group": "Aggregate",
-        "level_value": 21653.0,
+        "level_value": 21676.0,
         "level": "21.7m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": false,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 15.0,
-            "display": "+15.0k",
+            "value": 21.0,
+            "display": "+21.0k",
             "tone": "positive"
           },
           {
             "label": "3M",
-            "value": 82.0,
-            "display": "+82.0k",
+            "value": 65.0,
+            "display": "+65.0k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 134.0,
-            "display": "+134k",
+            "value": 154.0,
+            "display": "+154k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 201.0,
-            "display": "+201k",
+            "value": 199.0,
+            "display": "+199k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 21.0,
+            "display": "+21.0k",
+            "tone": "positive"
+          },
+          {
             "label": "Oct-26",
-            "value": 15.0,
-            "display": "+15.0k",
+            "value": 17.0,
+            "display": "+17.0k",
             "tone": "positive"
           },
           {
@@ -2040,70 +2004,70 @@
             "value": -21.0,
             "display": "-21.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": 25.0,
-            "display": "+25.0k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 15.0,
-        "change_1m": "+15.0k",
-        "change_3m": "+82.0k",
-        "change_6m": "+134k",
-        "change_12m": "+201k",
+        "change_1m_value": 21.0,
+        "change_1m": "+21.0k",
+        "change_3m": "+65.0k",
+        "change_6m": "+154k",
+        "change_12m": "+199k",
         "tone_1m": "positive",
-        "bar_pct": 9.1
+        "bar_pct": 67.7
       },
       {
         "series_id": "CES0800000001",
         "label": "Private service-providing",
         "group": "Aggregate",
-        "level_value": 114308.0,
-        "level": "114.3m",
-        "latest_date": "October 2026",
+        "level_value": 114216.0,
+        "level": "114.2m",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": false,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 144.0,
-            "display": "+144k",
-            "tone": "positive"
+            "value": -15.0,
+            "display": "-15.0k",
+            "tone": "negative"
           },
           {
             "label": "3M",
-            "value": 297.0,
-            "display": "+297k",
+            "value": 103.0,
+            "display": "+103k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 360.0,
-            "display": "+360k",
+            "value": 210.0,
+            "display": "+210k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 742.0,
-            "display": "+742k",
+            "value": 603.0,
+            "display": "+603k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -15.0,
+            "display": "-15.0k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": 144.0,
-            "display": "+144k",
+            "value": 124.0,
+            "display": "+124k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 51.0,
-            "display": "+51.0k",
-            "tone": "positive"
+            "value": -6.0,
+            "display": "-6.0k",
+            "tone": "negative"
           },
           {
             "label": "Aug-26",
@@ -2158,38 +2122,32 @@
             "value": 14.0,
             "display": "+14.0k",
             "tone": "positive"
-          },
-          {
-            "label": "Nov-25",
-            "value": 47.0,
-            "display": "+47.0k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 144.0,
-        "change_1m": "+144k",
-        "change_3m": "+297k",
-        "change_6m": "+360k",
-        "change_12m": "+742k",
-        "tone_1m": "positive",
-        "bar_pct": 87.3
+        "change_1m_value": -15.0,
+        "change_1m": "-15.0k",
+        "change_3m": "+103k",
+        "change_6m": "+210k",
+        "change_12m": "+603k",
+        "tone_1m": "negative",
+        "bar_pct": 48.4
       },
       {
         "series_id": "CES1000000001",
         "label": "Mining and logging",
         "group": "Major sector",
-        "level_value": 605.0,
-        "level": "605.0k",
-        "latest_date": "October 2026",
+        "level_value": 607.0,
+        "level": "607.0k",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": -1.0,
-            "display": "-1.0k",
-            "tone": "negative"
+            "value": 0.0,
+            "display": "+0.0k",
+            "tone": "flat"
           },
           {
             "label": "3M",
@@ -2199,23 +2157,29 @@
           },
           {
             "label": "6M",
-            "value": -3.0,
-            "display": "-3.0k",
+            "value": -4.0,
+            "display": "-4.0k",
             "tone": "negative"
           },
           {
             "label": "12M",
-            "value": -1.0,
-            "display": "-1.0k",
-            "tone": "negative"
+            "value": 2.0,
+            "display": "+2.0k",
+            "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 0.0,
+            "display": "+0.0k",
+            "tone": "flat"
+          },
+          {
             "label": "Oct-26",
-            "value": -1.0,
-            "display": "-1.0k",
-            "tone": "negative"
+            "value": 1.0,
+            "display": "+1.0k",
+            "tone": "positive"
           },
           {
             "label": "Sep-26",
@@ -2276,69 +2240,69 @@
             "value": -1.0,
             "display": "-1.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": -1.0,
-            "display": "-1.0k",
-            "tone": "negative"
           }
         ],
-        "change_1m_value": -1.0,
-        "change_1m": "-1.0k",
+        "change_1m_value": 0.0,
+        "change_1m": "+0.0k",
         "change_3m": "-1.0k",
-        "change_6m": "-3.0k",
-        "change_12m": "-1.0k",
-        "tone_1m": "negative",
-        "bar_pct": 0.6
+        "change_6m": "-4.0k",
+        "change_12m": "+2.0k",
+        "tone_1m": "flat",
+        "bar_pct": 0.0
       },
       {
         "series_id": "CES2000000001",
         "label": "Construction",
         "group": "Major sector",
-        "level_value": 8367.0,
+        "level_value": 8372.0,
         "level": "8.4m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": -3.0,
-            "display": "-3.0k",
-            "tone": "negative"
+            "value": 8.0,
+            "display": "+8.0k",
+            "tone": "positive"
           },
           {
             "label": "3M",
-            "value": 30.0,
-            "display": "+30.0k",
+            "value": 18.0,
+            "display": "+18.0k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 53.0,
-            "display": "+53.0k",
+            "value": 56.0,
+            "display": "+56.0k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 124.0,
-            "display": "+124k",
+            "value": 93.0,
+            "display": "+93.0k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 8.0,
+            "display": "+8.0k",
+            "tone": "positive"
+          },
+          {
             "label": "Oct-26",
-            "value": -3.0,
-            "display": "-3.0k",
+            "value": -4.0,
+            "display": "-4.0k",
             "tone": "negative"
           },
           {
             "label": "Sep-26",
-            "value": 16.0,
-            "display": "+16.0k",
+            "value": 14.0,
+            "display": "+14.0k",
             "tone": "positive"
           },
           {
@@ -2394,69 +2358,69 @@
             "value": -7.0,
             "display": "-7.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": 36.0,
-            "display": "+36.0k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": -3.0,
-        "change_1m": "-3.0k",
-        "change_3m": "+30.0k",
-        "change_6m": "+53.0k",
-        "change_12m": "+124k",
-        "tone_1m": "negative",
-        "bar_pct": 1.8
+        "change_1m_value": 8.0,
+        "change_1m": "+8.0k",
+        "change_3m": "+18.0k",
+        "change_6m": "+56.0k",
+        "change_12m": "+93.0k",
+        "tone_1m": "positive",
+        "bar_pct": 25.8
       },
       {
         "series_id": "CES3000000001",
         "label": "Manufacturing",
         "group": "Major sector",
-        "level_value": 12681.0,
+        "level_value": 12697.0,
         "level": "12.7m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 19.0,
-            "display": "+19.0k",
+            "value": 13.0,
+            "display": "+13.0k",
             "tone": "positive"
           },
           {
             "label": "3M",
-            "value": 53.0,
-            "display": "+53.0k",
+            "value": 48.0,
+            "display": "+48.0k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 84.0,
-            "display": "+84.0k",
+            "value": 102.0,
+            "display": "+102k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 78.0,
-            "display": "+78.0k",
+            "value": 104.0,
+            "display": "+104k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 13.0,
+            "display": "+13.0k",
+            "tone": "positive"
+          },
+          {
             "label": "Oct-26",
-            "value": 19.0,
-            "display": "+19.0k",
+            "value": 20.0,
+            "display": "+20.0k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 13.0,
-            "display": "+13.0k",
+            "value": 15.0,
+            "display": "+15.0k",
             "tone": "positive"
           },
           {
@@ -2512,69 +2476,69 @@
             "value": -13.0,
             "display": "-13.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": -10.0,
-            "display": "-10.0k",
-            "tone": "negative"
           }
         ],
-        "change_1m_value": 19.0,
-        "change_1m": "+19.0k",
-        "change_3m": "+53.0k",
-        "change_6m": "+84.0k",
-        "change_12m": "+78.0k",
+        "change_1m_value": 13.0,
+        "change_1m": "+13.0k",
+        "change_3m": "+48.0k",
+        "change_6m": "+102k",
+        "change_12m": "+104k",
         "tone_1m": "positive",
-        "bar_pct": 11.5
+        "bar_pct": 41.9
       },
       {
         "series_id": "CES4142000001",
         "label": "Wholesale trade",
         "group": "Major sector",
-        "level_value": 6068.8,
+        "level_value": 6064.0,
         "level": "6.1m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": -9.099999999999454,
-            "display": "-9.1k",
+            "value": -2.399999999999636,
+            "display": "-2.4k",
             "tone": "negative"
           },
           {
             "label": "3M",
-            "value": 3.5,
-            "display": "+3.5k",
-            "tone": "positive"
+            "value": -5.800000000000182,
+            "display": "-5.8k",
+            "tone": "negative"
           },
           {
             "label": "6M",
-            "value": 16.900000000000546,
-            "display": "+16.9k",
+            "value": 9.600000000000364,
+            "display": "+9.6k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 14.199999999999818,
-            "display": "+14.2k",
+            "value": 15.800000000000182,
+            "display": "+15.8k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -2.399999999999636,
+            "display": "-2.4k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": -9.099999999999454,
-            "display": "-9.1k",
+            "value": -9.5,
+            "display": "-9.5k",
             "tone": "negative"
           },
           {
             "label": "Sep-26",
-            "value": 8.099999999999454,
-            "display": "+8.1k",
+            "value": 6.099999999999454,
+            "display": "+6.1k",
             "tone": "positive"
           },
           {
@@ -2630,69 +2594,69 @@
             "value": -5.699999999999818,
             "display": "-5.7k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": -6.400000000000546,
-            "display": "-6.4k",
-            "tone": "negative"
           }
         ],
-        "change_1m_value": -9.099999999999454,
-        "change_1m": "-9.1k",
-        "change_3m": "+3.5k",
-        "change_6m": "+16.9k",
-        "change_12m": "+14.2k",
+        "change_1m_value": -2.399999999999636,
+        "change_1m": "-2.4k",
+        "change_3m": "-5.8k",
+        "change_6m": "+9.6k",
+        "change_12m": "+15.8k",
         "tone_1m": "negative",
-        "bar_pct": 5.5
+        "bar_pct": 7.7
       },
       {
         "series_id": "CES4200000001",
         "label": "Retail trade",
         "group": "Major sector",
-        "level_value": 15501.3,
+        "level_value": 15475.1,
         "level": "15.5m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 6.0,
-            "display": "+6.0k",
-            "tone": "positive"
+            "value": -5.699999999998909,
+            "display": "-5.7k",
+            "tone": "negative"
           },
           {
             "label": "3M",
-            "value": 22.099999999998545,
-            "display": "+22.1k",
-            "tone": "positive"
+            "value": -7.5,
+            "display": "-7.5k",
+            "tone": "negative"
           },
           {
             "label": "6M",
-            "value": 42.29999999999927,
-            "display": "+42.3k",
+            "value": 11.100000000000364,
+            "display": "+11.1k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 63.29999999999927,
-            "display": "+63.3k",
+            "value": 38.0,
+            "display": "+38.0k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -5.699999999998909,
+            "display": "-5.7k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": 6.0,
-            "display": "+6.0k",
-            "tone": "positive"
+            "value": -3.400000000001455,
+            "display": "-3.4k",
+            "tone": "negative"
           },
           {
             "label": "Sep-26",
-            "value": 12.699999999998909,
-            "display": "+12.7k",
+            "value": 1.6000000000003638,
+            "display": "+1.6k",
             "tone": "positive"
           },
           {
@@ -2748,69 +2712,69 @@
             "value": -23.600000000000364,
             "display": "-23.6k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": -0.8999999999996362,
-            "display": "-0.9k",
-            "tone": "negative"
           }
         ],
-        "change_1m_value": 6.0,
-        "change_1m": "+6.0k",
-        "change_3m": "+22.1k",
-        "change_6m": "+42.3k",
-        "change_12m": "+63.3k",
-        "tone_1m": "positive",
-        "bar_pct": 3.6
+        "change_1m_value": -5.699999999998909,
+        "change_1m": "-5.7k",
+        "change_3m": "-7.5k",
+        "change_6m": "+11.1k",
+        "change_12m": "+38.0k",
+        "tone_1m": "negative",
+        "bar_pct": 18.4
       },
       {
         "series_id": "CES4300000001",
         "label": "Transportation and warehousing",
         "group": "Major sector",
-        "level_value": 6636.1,
+        "level_value": 6619.6,
         "level": "6.6m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 24.800000000000182,
-            "display": "+24.8k",
-            "tone": "positive"
+            "value": -12.599999999999454,
+            "display": "-12.6k",
+            "tone": "negative"
           },
           {
             "label": "3M",
-            "value": 38.30000000000018,
-            "display": "+38.3k",
+            "value": 15.700000000000728,
+            "display": "+15.7k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 39.100000000000364,
-            "display": "+39.1k",
+            "value": 21.800000000000182,
+            "display": "+21.8k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 17.0,
-            "display": "+17.0k",
+            "value": 59.400000000000546,
+            "display": "+59.4k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -12.599999999999454,
+            "display": "-12.6k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": 24.800000000000182,
-            "display": "+24.8k",
+            "value": 24.899999999999636,
+            "display": "+24.9k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 7.400000000000546,
-            "display": "+7.4k",
+            "value": 3.4000000000005457,
+            "display": "+3.4k",
             "tone": "positive"
           },
           {
@@ -2866,70 +2830,70 @@
             "value": -4.800000000000182,
             "display": "-4.8k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": -58.900000000000546,
-            "display": "-58.9k",
-            "tone": "negative"
           }
         ],
-        "change_1m_value": 24.800000000000182,
-        "change_1m": "+24.8k",
-        "change_3m": "+38.3k",
-        "change_6m": "+39.1k",
-        "change_12m": "+17.0k",
-        "tone_1m": "positive",
-        "bar_pct": 15.0
+        "change_1m_value": -12.599999999999454,
+        "change_1m": "-12.6k",
+        "change_3m": "+15.7k",
+        "change_6m": "+21.8k",
+        "change_12m": "+59.4k",
+        "tone_1m": "negative",
+        "bar_pct": 40.6
       },
       {
         "series_id": "CES4422000001",
         "label": "Utilities",
         "group": "Major sector",
-        "level_value": 611.5,
-        "level": "611.5k",
-        "latest_date": "October 2026",
+        "level_value": 610.0,
+        "level": "610.0k",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 0.10000000000002274,
-            "display": "+0.1k",
-            "tone": "positive"
+            "value": -0.39999999999997726,
+            "display": "-0.4k",
+            "tone": "negative"
           },
           {
             "label": "3M",
-            "value": 2.6000000000000227,
-            "display": "+2.6k",
-            "tone": "positive"
+            "value": -1.0,
+            "display": "-1.0k",
+            "tone": "negative"
           },
           {
             "label": "6M",
-            "value": 4.7000000000000455,
-            "display": "+4.7k",
+            "value": 2.3999999999999773,
+            "display": "+2.4k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 9.600000000000023,
-            "display": "+9.6k",
+            "value": 6.2000000000000455,
+            "display": "+6.2k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -0.39999999999997726,
+            "display": "-0.4k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": 0.10000000000002274,
-            "display": "+0.1k",
-            "tone": "positive"
+            "value": -0.20000000000004547,
+            "display": "-0.2k",
+            "tone": "negative"
           },
           {
             "label": "Sep-26",
-            "value": 0.39999999999997726,
-            "display": "+0.4k",
-            "tone": "positive"
+            "value": -0.39999999999997726,
+            "display": "-0.4k",
+            "tone": "negative"
           },
           {
             "label": "Aug-26",
@@ -2984,69 +2948,69 @@
             "value": 0.7000000000000455,
             "display": "+0.7k",
             "tone": "positive"
-          },
-          {
-            "label": "Nov-25",
-            "value": 1.8999999999999773,
-            "display": "+1.9k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 0.10000000000002274,
-        "change_1m": "+0.1k",
-        "change_3m": "+2.6k",
-        "change_6m": "+4.7k",
-        "change_12m": "+9.6k",
-        "tone_1m": "positive",
-        "bar_pct": 0.1
+        "change_1m_value": -0.39999999999997726,
+        "change_1m": "-0.4k",
+        "change_3m": "-1.0k",
+        "change_6m": "+2.4k",
+        "change_12m": "+6.2k",
+        "tone_1m": "negative",
+        "bar_pct": 1.3
       },
       {
         "series_id": "CES5000000001",
         "label": "Information",
         "group": "Major sector",
-        "level_value": 2734.0,
+        "level_value": 2739.0,
         "level": "2.7m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": -1.0,
-            "display": "-1.0k",
-            "tone": "negative"
+            "value": 1.0,
+            "display": "+1.0k",
+            "tone": "positive"
           },
           {
             "label": "3M",
-            "value": -33.0,
-            "display": "-33.0k",
+            "value": -7.0,
+            "display": "-7.0k",
             "tone": "negative"
           },
           {
             "label": "6M",
-            "value": -53.0,
-            "display": "-53.0k",
+            "value": -43.0,
+            "display": "-43.0k",
             "tone": "negative"
           },
           {
             "label": "12M",
-            "value": -119.0,
-            "display": "-119k",
+            "value": -109.0,
+            "display": "-109k",
             "tone": "negative"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 1.0,
+            "display": "+1.0k",
+            "tone": "positive"
+          },
+          {
             "label": "Oct-26",
-            "value": -1.0,
-            "display": "-1.0k",
-            "tone": "negative"
+            "value": 2.0,
+            "display": "+2.0k",
+            "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": -11.0,
-            "display": "-11.0k",
+            "value": -10.0,
+            "display": "-10.0k",
             "tone": "negative"
           },
           {
@@ -3102,69 +3066,69 @@
             "value": -6.0,
             "display": "-6.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": -5.0,
-            "display": "-5.0k",
-            "tone": "negative"
           }
         ],
-        "change_1m_value": -1.0,
-        "change_1m": "-1.0k",
-        "change_3m": "-33.0k",
-        "change_6m": "-53.0k",
-        "change_12m": "-119k",
-        "tone_1m": "negative",
-        "bar_pct": 0.6
+        "change_1m_value": 1.0,
+        "change_1m": "+1.0k",
+        "change_3m": "-7.0k",
+        "change_6m": "-43.0k",
+        "change_12m": "-109k",
+        "tone_1m": "positive",
+        "bar_pct": 3.2
       },
       {
         "series_id": "CES5500000001",
         "label": "Financial activities",
         "group": "Major sector",
-        "level_value": 9085.0,
+        "level_value": 9082.0,
         "level": "9.1m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 7.0,
-            "display": "+7.0k",
-            "tone": "positive"
+            "value": -5.0,
+            "display": "-5.0k",
+            "tone": "negative"
           },
           {
             "label": "3M",
-            "value": -13.0,
-            "display": "-13.0k",
+            "value": -10.0,
+            "display": "-10.0k",
             "tone": "negative"
           },
           {
             "label": "6M",
-            "value": -41.0,
-            "display": "-41.0k",
+            "value": -24.0,
+            "display": "-24.0k",
             "tone": "negative"
           },
           {
             "label": "12M",
-            "value": -99.0,
-            "display": "-99.0k",
+            "value": -103.0,
+            "display": "-103k",
             "tone": "negative"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -5.0,
+            "display": "-5.0k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": 7.0,
-            "display": "+7.0k",
+            "value": 8.0,
+            "display": "+8.0k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": -14.0,
-            "display": "-14.0k",
+            "value": -13.0,
+            "display": "-13.0k",
             "tone": "negative"
           },
           {
@@ -3220,70 +3184,70 @@
             "value": 1.0,
             "display": "+1.0k",
             "tone": "positive"
-          },
-          {
-            "label": "Nov-25",
-            "value": 1.0,
-            "display": "+1.0k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 7.0,
-        "change_1m": "+7.0k",
-        "change_3m": "-13.0k",
-        "change_6m": "-41.0k",
-        "change_12m": "-99.0k",
-        "tone_1m": "positive",
-        "bar_pct": 4.2
+        "change_1m_value": -5.0,
+        "change_1m": "-5.0k",
+        "change_3m": "-10.0k",
+        "change_6m": "-24.0k",
+        "change_12m": "-103k",
+        "tone_1m": "negative",
+        "bar_pct": 16.1
       },
       {
         "series_id": "CES6000000001",
         "label": "Professional and business services",
         "group": "Major sector",
-        "level_value": 22604.0,
+        "level_value": 22588.0,
         "level": "22.6m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 70.0,
-            "display": "+70.0k",
+            "value": 17.0,
+            "display": "+17.0k",
             "tone": "positive"
           },
           {
             "label": "3M",
-            "value": 108.0,
-            "display": "+108k",
+            "value": 62.0,
+            "display": "+62.0k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 144.0,
-            "display": "+144k",
+            "value": 122.0,
+            "display": "+122k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 269.0,
-            "display": "+269k",
+            "value": 197.0,
+            "display": "+197k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 17.0,
+            "display": "+17.0k",
+            "tone": "positive"
+          },
+          {
             "label": "Oct-26",
-            "value": 70.0,
-            "display": "+70.0k",
+            "value": 57.0,
+            "display": "+57.0k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 8.0,
-            "display": "+8.0k",
-            "tone": "positive"
+            "value": -12.0,
+            "display": "-12.0k",
+            "tone": "negative"
           },
           {
             "label": "Aug-26",
@@ -3338,69 +3302,69 @@
             "value": -19.0,
             "display": "-19.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": 56.0,
-            "display": "+56.0k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 70.0,
-        "change_1m": "+70.0k",
-        "change_3m": "+108k",
-        "change_6m": "+144k",
-        "change_12m": "+269k",
+        "change_1m_value": 17.0,
+        "change_1m": "+17.0k",
+        "change_3m": "+62.0k",
+        "change_6m": "+122k",
+        "change_12m": "+197k",
         "tone_1m": "positive",
-        "bar_pct": 42.4
+        "bar_pct": 54.8
       },
       {
         "series_id": "CES6500000001",
         "label": "Private education and health services",
         "group": "Major sector",
-        "level_value": 28058.0,
+        "level_value": 28071.0,
         "level": "28.1m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 53.0,
-            "display": "+53.0k",
+            "value": 24.0,
+            "display": "+24.0k",
             "tone": "positive"
           },
           {
             "label": "3M",
-            "value": 111.0,
-            "display": "+111k",
+            "value": 87.0,
+            "display": "+87.0k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 199.0,
-            "display": "+199k",
+            "value": 188.0,
+            "display": "+188k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 525.0,
-            "display": "+525k",
+            "value": 482.0,
+            "display": "+482k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 24.0,
+            "display": "+24.0k",
+            "tone": "positive"
+          },
+          {
             "label": "Oct-26",
-            "value": 53.0,
-            "display": "+53.0k",
+            "value": 52.0,
+            "display": "+52.0k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 21.0,
-            "display": "+21.0k",
+            "value": 11.0,
+            "display": "+11.0k",
             "tone": "positive"
           },
           {
@@ -3456,69 +3420,69 @@
             "value": 38.0,
             "display": "+38.0k",
             "tone": "positive"
-          },
-          {
-            "label": "Nov-25",
-            "value": 56.0,
-            "display": "+56.0k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 53.0,
-        "change_1m": "+53.0k",
-        "change_3m": "+111k",
-        "change_6m": "+199k",
-        "change_12m": "+525k",
+        "change_1m_value": 24.0,
+        "change_1m": "+24.0k",
+        "change_3m": "+87.0k",
+        "change_6m": "+188k",
+        "change_12m": "+482k",
         "tone_1m": "positive",
-        "bar_pct": 32.1
+        "bar_pct": 77.4
       },
       {
         "series_id": "CES6562000001",
         "label": "Health care and social assistance",
         "group": "Detail",
-        "level_value": 24004.6,
+        "level_value": 24016.2,
         "level": "24.0m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": false,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 55.099999999998545,
-            "display": "+55.1k",
+            "value": 24.5,
+            "display": "+24.5k",
             "tone": "positive"
           },
           {
             "label": "3M",
-            "value": 104.09999999999854,
-            "display": "+104k",
+            "value": 86.5,
+            "display": "+86.5k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 190.79999999999927,
-            "display": "+191k",
+            "value": 167.60000000000218,
+            "display": "+168k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 518.7999999999993,
-            "display": "+519k",
+            "value": 470.5,
+            "display": "+470k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 24.5,
+            "display": "+24.5k",
+            "tone": "positive"
+          },
+          {
             "label": "Oct-26",
-            "value": 55.099999999998545,
-            "display": "+55.1k",
+            "value": 52.10000000000218,
+            "display": "+52.1k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 19.799999999999272,
-            "display": "+19.8k",
+            "value": 9.899999999997817,
+            "display": "+9.9k",
             "tone": "positive"
           },
           {
@@ -3574,70 +3538,70 @@
             "value": 41.79999999999927,
             "display": "+41.8k",
             "tone": "positive"
-          },
-          {
-            "label": "Nov-25",
-            "value": 59.900000000001455,
-            "display": "+59.9k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 55.099999999998545,
-        "change_1m": "+55.1k",
-        "change_3m": "+104k",
-        "change_6m": "+191k",
-        "change_12m": "+519k",
+        "change_1m_value": 24.5,
+        "change_1m": "+24.5k",
+        "change_3m": "+86.5k",
+        "change_6m": "+168k",
+        "change_12m": "+470k",
         "tone_1m": "positive",
-        "bar_pct": 33.4
+        "bar_pct": 79.0
       },
       {
         "series_id": "CES7000000001",
         "label": "Leisure and hospitality",
         "group": "Major sector",
-        "level_value": 16964.0,
-        "level": "17.0m",
-        "latest_date": "October 2026",
+        "level_value": 16922.0,
+        "level": "16.9m",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": -13.0,
-            "display": "-13.0k",
+            "value": -31.0,
+            "display": "-31.0k",
             "tone": "negative"
           },
           {
             "label": "3M",
-            "value": 42.0,
-            "display": "+42.0k",
-            "tone": "positive"
+            "value": -42.0,
+            "display": "-42.0k",
+            "tone": "negative"
           },
           {
             "label": "6M",
-            "value": -8.0,
-            "display": "-8.0k",
+            "value": -92.0,
+            "display": "-92.0k",
             "tone": "negative"
           },
           {
             "label": "12M",
-            "value": 16.0,
-            "display": "+16.0k",
-            "tone": "positive"
+            "value": -14.0,
+            "display": "-14.0k",
+            "tone": "negative"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -31.0,
+            "display": "-31.0k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": -13.0,
-            "display": "-13.0k",
+            "value": -11.0,
+            "display": "-11.0k",
             "tone": "negative"
           },
           {
             "label": "Sep-26",
-            "value": 13.0,
-            "display": "+13.0k",
-            "tone": "positive"
+            "value": 0.0,
+            "display": "+0.0k",
+            "tone": "flat"
           },
           {
             "label": "Aug-26",
@@ -3692,21 +3656,15 @@
             "value": 25.0,
             "display": "+25.0k",
             "tone": "positive"
-          },
-          {
-            "label": "Nov-25",
-            "value": -12.0,
-            "display": "-12.0k",
-            "tone": "negative"
           }
         ],
-        "change_1m_value": -13.0,
-        "change_1m": "-13.0k",
-        "change_3m": "+42.0k",
-        "change_6m": "-8.0k",
-        "change_12m": "+16.0k",
+        "change_1m_value": -31.0,
+        "change_1m": "-31.0k",
+        "change_3m": "-42.0k",
+        "change_6m": "-92.0k",
+        "change_12m": "-14.0k",
         "tone_1m": "negative",
-        "bar_pct": 7.9
+        "bar_pct": 100.0
       },
       {
         "series_id": "CES8000000001",
@@ -3714,47 +3672,53 @@
         "group": "Major sector",
         "level_value": 6045.0,
         "level": "6.0m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 6.0,
-            "display": "+6.0k",
-            "tone": "positive"
+            "value": 0.0,
+            "display": "+0.0k",
+            "tone": "flat"
           },
           {
             "label": "3M",
-            "value": 15.0,
-            "display": "+15.0k",
+            "value": 11.0,
+            "display": "+11.0k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 16.0,
-            "display": "+16.0k",
+            "value": 14.0,
+            "display": "+14.0k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 46.0,
-            "display": "+46.0k",
+            "value": 30.0,
+            "display": "+30.0k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 0.0,
+            "display": "+0.0k",
+            "tone": "flat"
+          },
+          {
             "label": "Oct-26",
-            "value": 6.0,
-            "display": "+6.0k",
+            "value": 4.0,
+            "display": "+4.0k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 5.0,
-            "display": "+5.0k",
+            "value": 7.0,
+            "display": "+7.0k",
             "tone": "positive"
           },
           {
@@ -3810,63 +3774,63 @@
             "value": 8.0,
             "display": "+8.0k",
             "tone": "positive"
-          },
-          {
-            "label": "Nov-25",
-            "value": 16.0,
-            "display": "+16.0k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 6.0,
-        "change_1m": "+6.0k",
-        "change_3m": "+15.0k",
-        "change_6m": "+16.0k",
-        "change_12m": "+46.0k",
-        "tone_1m": "positive",
-        "bar_pct": 3.6
+        "change_1m_value": 0.0,
+        "change_1m": "+0.0k",
+        "change_3m": "+11.0k",
+        "change_6m": "+14.0k",
+        "change_12m": "+30.0k",
+        "tone_1m": "flat",
+        "bar_pct": 0.0
       },
       {
         "series_id": "CES9000000001",
         "label": "Government",
         "group": "Major sector",
-        "level_value": 23332.0,
+        "level_value": 23317.0,
         "level": "23.3m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 6.0,
-            "display": "+6.0k",
-            "tone": "positive"
+            "value": -12.0,
+            "display": "-12.0k",
+            "tone": "negative"
           },
           {
             "label": "3M",
-            "value": 32.0,
-            "display": "+32.0k",
-            "tone": "positive"
+            "value": -27.0,
+            "display": "-27.0k",
+            "tone": "negative"
           },
           {
             "label": "6M",
-            "value": 1.0,
-            "display": "+1.0k",
-            "tone": "positive"
+            "value": -16.0,
+            "display": "-16.0k",
+            "tone": "negative"
           },
           {
             "label": "12M",
-            "value": -58.0,
-            "display": "-58.0k",
+            "value": -42.0,
+            "display": "-42.0k",
             "tone": "negative"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -12.0,
+            "display": "-12.0k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": 6.0,
-            "display": "+6.0k",
+            "value": 3.0,
+            "display": "+3.0k",
             "tone": "positive"
           },
           {
@@ -3928,69 +3892,69 @@
             "value": -10.0,
             "display": "-10.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": -31.0,
-            "display": "-31.0k",
-            "tone": "negative"
           }
         ],
-        "change_1m_value": 6.0,
-        "change_1m": "+6.0k",
-        "change_3m": "+32.0k",
-        "change_6m": "+1.0k",
-        "change_12m": "-58.0k",
-        "tone_1m": "positive",
-        "bar_pct": 3.6
+        "change_1m_value": -12.0,
+        "change_1m": "-12.0k",
+        "change_3m": "-27.0k",
+        "change_6m": "-16.0k",
+        "change_12m": "-42.0k",
+        "tone_1m": "negative",
+        "bar_pct": 38.7
       },
       {
         "series_id": "CES9091000001",
         "label": "Federal government",
         "group": "Detail",
-        "level_value": 2677.0,
+        "level_value": 2670.0,
         "level": "2.7m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": false,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": -1.0,
-            "display": "-1.0k",
+            "value": -7.0,
+            "display": "-7.0k",
             "tone": "negative"
           },
           {
             "label": "3M",
-            "value": -9.0,
-            "display": "-9.0k",
+            "value": -11.0,
+            "display": "-11.0k",
             "tone": "negative"
           },
           {
             "label": "6M",
-            "value": -4.0,
-            "display": "-4.0k",
+            "value": -15.0,
+            "display": "-15.0k",
             "tone": "negative"
           },
           {
             "label": "12M",
-            "value": -71.0,
-            "display": "-71.0k",
+            "value": -63.0,
+            "display": "-63.0k",
             "tone": "negative"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -7.0,
+            "display": "-7.0k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": -1.0,
-            "display": "-1.0k",
+            "value": -2.0,
+            "display": "-2.0k",
             "tone": "negative"
           },
           {
             "label": "Sep-26",
-            "value": -3.0,
-            "display": "-3.0k",
+            "value": -2.0,
+            "display": "-2.0k",
             "tone": "negative"
           },
           {
@@ -4046,21 +4010,15 @@
             "value": -11.0,
             "display": "-11.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": -15.0,
-            "display": "-15.0k",
-            "tone": "negative"
           }
         ],
-        "change_1m_value": -1.0,
-        "change_1m": "-1.0k",
-        "change_3m": "-9.0k",
-        "change_6m": "-4.0k",
-        "change_12m": "-71.0k",
+        "change_1m_value": -7.0,
+        "change_1m": "-7.0k",
+        "change_3m": "-11.0k",
+        "change_6m": "-15.0k",
+        "change_12m": "-63.0k",
         "tone_1m": "negative",
-        "bar_pct": 0.6
+        "bar_pct": 22.6
       }
     ],
     "rows": [
@@ -4068,49 +4026,55 @@
         "series_id": "CES0000000001",
         "label": "Total nonfarm",
         "group": "Headline",
-        "level_value": 159293.0,
-        "level": "159.3m",
-        "latest_date": "October 2026",
+        "level_value": 159209.0,
+        "level": "159.2m",
+        "latest_date": "November 2026",
         "is_headline": true,
         "is_major": false,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 165.0,
-            "display": "+165k",
-            "tone": "positive"
+            "value": -6.0,
+            "display": "-6.0k",
+            "tone": "negative"
           },
           {
             "label": "3M",
-            "value": 411.0,
-            "display": "+411k",
+            "value": 141.0,
+            "display": "+141k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 495.0,
-            "display": "+495k",
+            "value": 348.0,
+            "display": "+348k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 885.0,
-            "display": "+885k",
+            "value": 760.0,
+            "display": "+760k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -6.0,
+            "display": "-6.0k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": 165.0,
-            "display": "+165k",
+            "value": 144.0,
+            "display": "+144k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 60.0,
-            "display": "+60.0k",
+            "value": 3.0,
+            "display": "+3.0k",
             "tone": "positive"
           },
           {
@@ -4166,69 +4130,69 @@
             "value": -17.0,
             "display": "-17.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": 41.0,
-            "display": "+41.0k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 165.0,
-        "change_1m": "+165k",
-        "change_3m": "+411k",
-        "change_6m": "+495k",
-        "change_12m": "+885k",
-        "tone_1m": "positive",
-        "bar_pct": 100.0
+        "change_1m_value": -6.0,
+        "change_1m": "-6.0k",
+        "change_3m": "+141k",
+        "change_6m": "+348k",
+        "change_12m": "+760k",
+        "tone_1m": "negative",
+        "bar_pct": 19.4
       },
       {
         "series_id": "CES0500000001",
         "label": "Total private",
         "group": "Aggregate",
-        "level_value": 135961.0,
-        "level": "136.0m",
-        "latest_date": "October 2026",
+        "level_value": 135892.0,
+        "level": "135.9m",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": false,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 159.0,
-            "display": "+159k",
+            "value": 6.0,
+            "display": "+6.0k",
             "tone": "positive"
           },
           {
             "label": "3M",
-            "value": 379.0,
-            "display": "+379k",
+            "value": 168.0,
+            "display": "+168k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 494.0,
-            "display": "+494k",
+            "value": 364.0,
+            "display": "+364k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 943.0,
-            "display": "+943k",
+            "value": 802.0,
+            "display": "+802k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 6.0,
+            "display": "+6.0k",
+            "tone": "positive"
+          },
+          {
             "label": "Oct-26",
-            "value": 159.0,
-            "display": "+159k",
+            "value": 141.0,
+            "display": "+141k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 78.0,
-            "display": "+78.0k",
+            "value": 21.0,
+            "display": "+21.0k",
             "tone": "positive"
           },
           {
@@ -4284,63 +4248,63 @@
             "value": -7.0,
             "display": "-7.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": 72.0,
-            "display": "+72.0k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 159.0,
-        "change_1m": "+159k",
-        "change_3m": "+379k",
-        "change_6m": "+494k",
-        "change_12m": "+943k",
+        "change_1m_value": 6.0,
+        "change_1m": "+6.0k",
+        "change_3m": "+168k",
+        "change_6m": "+364k",
+        "change_12m": "+802k",
         "tone_1m": "positive",
-        "bar_pct": 96.4
+        "bar_pct": 19.4
       },
       {
         "series_id": "CES0600000001",
         "label": "Goods-producing",
         "group": "Aggregate",
-        "level_value": 21653.0,
+        "level_value": 21676.0,
         "level": "21.7m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": false,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 15.0,
-            "display": "+15.0k",
+            "value": 21.0,
+            "display": "+21.0k",
             "tone": "positive"
           },
           {
             "label": "3M",
-            "value": 82.0,
-            "display": "+82.0k",
+            "value": 65.0,
+            "display": "+65.0k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 134.0,
-            "display": "+134k",
+            "value": 154.0,
+            "display": "+154k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 201.0,
-            "display": "+201k",
+            "value": 199.0,
+            "display": "+199k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 21.0,
+            "display": "+21.0k",
+            "tone": "positive"
+          },
+          {
             "label": "Oct-26",
-            "value": 15.0,
-            "display": "+15.0k",
+            "value": 17.0,
+            "display": "+17.0k",
             "tone": "positive"
           },
           {
@@ -4402,70 +4366,70 @@
             "value": -21.0,
             "display": "-21.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": 25.0,
-            "display": "+25.0k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 15.0,
-        "change_1m": "+15.0k",
-        "change_3m": "+82.0k",
-        "change_6m": "+134k",
-        "change_12m": "+201k",
+        "change_1m_value": 21.0,
+        "change_1m": "+21.0k",
+        "change_3m": "+65.0k",
+        "change_6m": "+154k",
+        "change_12m": "+199k",
         "tone_1m": "positive",
-        "bar_pct": 9.1
+        "bar_pct": 67.7
       },
       {
         "series_id": "CES0800000001",
         "label": "Private service-providing",
         "group": "Aggregate",
-        "level_value": 114308.0,
-        "level": "114.3m",
-        "latest_date": "October 2026",
+        "level_value": 114216.0,
+        "level": "114.2m",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": false,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 144.0,
-            "display": "+144k",
-            "tone": "positive"
+            "value": -15.0,
+            "display": "-15.0k",
+            "tone": "negative"
           },
           {
             "label": "3M",
-            "value": 297.0,
-            "display": "+297k",
+            "value": 103.0,
+            "display": "+103k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 360.0,
-            "display": "+360k",
+            "value": 210.0,
+            "display": "+210k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 742.0,
-            "display": "+742k",
+            "value": 603.0,
+            "display": "+603k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -15.0,
+            "display": "-15.0k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": 144.0,
-            "display": "+144k",
+            "value": 124.0,
+            "display": "+124k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 51.0,
-            "display": "+51.0k",
-            "tone": "positive"
+            "value": -6.0,
+            "display": "-6.0k",
+            "tone": "negative"
           },
           {
             "label": "Aug-26",
@@ -4520,38 +4484,32 @@
             "value": 14.0,
             "display": "+14.0k",
             "tone": "positive"
-          },
-          {
-            "label": "Nov-25",
-            "value": 47.0,
-            "display": "+47.0k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 144.0,
-        "change_1m": "+144k",
-        "change_3m": "+297k",
-        "change_6m": "+360k",
-        "change_12m": "+742k",
-        "tone_1m": "positive",
-        "bar_pct": 87.3
+        "change_1m_value": -15.0,
+        "change_1m": "-15.0k",
+        "change_3m": "+103k",
+        "change_6m": "+210k",
+        "change_12m": "+603k",
+        "tone_1m": "negative",
+        "bar_pct": 48.4
       },
       {
         "series_id": "CES1000000001",
         "label": "Mining and logging",
         "group": "Major sector",
-        "level_value": 605.0,
-        "level": "605.0k",
-        "latest_date": "October 2026",
+        "level_value": 607.0,
+        "level": "607.0k",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": -1.0,
-            "display": "-1.0k",
-            "tone": "negative"
+            "value": 0.0,
+            "display": "+0.0k",
+            "tone": "flat"
           },
           {
             "label": "3M",
@@ -4561,23 +4519,29 @@
           },
           {
             "label": "6M",
-            "value": -3.0,
-            "display": "-3.0k",
+            "value": -4.0,
+            "display": "-4.0k",
             "tone": "negative"
           },
           {
             "label": "12M",
-            "value": -1.0,
-            "display": "-1.0k",
-            "tone": "negative"
+            "value": 2.0,
+            "display": "+2.0k",
+            "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 0.0,
+            "display": "+0.0k",
+            "tone": "flat"
+          },
+          {
             "label": "Oct-26",
-            "value": -1.0,
-            "display": "-1.0k",
-            "tone": "negative"
+            "value": 1.0,
+            "display": "+1.0k",
+            "tone": "positive"
           },
           {
             "label": "Sep-26",
@@ -4638,69 +4602,69 @@
             "value": -1.0,
             "display": "-1.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": -1.0,
-            "display": "-1.0k",
-            "tone": "negative"
           }
         ],
-        "change_1m_value": -1.0,
-        "change_1m": "-1.0k",
+        "change_1m_value": 0.0,
+        "change_1m": "+0.0k",
         "change_3m": "-1.0k",
-        "change_6m": "-3.0k",
-        "change_12m": "-1.0k",
-        "tone_1m": "negative",
-        "bar_pct": 0.6
+        "change_6m": "-4.0k",
+        "change_12m": "+2.0k",
+        "tone_1m": "flat",
+        "bar_pct": 0.0
       },
       {
         "series_id": "CES2000000001",
         "label": "Construction",
         "group": "Major sector",
-        "level_value": 8367.0,
+        "level_value": 8372.0,
         "level": "8.4m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": -3.0,
-            "display": "-3.0k",
-            "tone": "negative"
+            "value": 8.0,
+            "display": "+8.0k",
+            "tone": "positive"
           },
           {
             "label": "3M",
-            "value": 30.0,
-            "display": "+30.0k",
+            "value": 18.0,
+            "display": "+18.0k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 53.0,
-            "display": "+53.0k",
+            "value": 56.0,
+            "display": "+56.0k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 124.0,
-            "display": "+124k",
+            "value": 93.0,
+            "display": "+93.0k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 8.0,
+            "display": "+8.0k",
+            "tone": "positive"
+          },
+          {
             "label": "Oct-26",
-            "value": -3.0,
-            "display": "-3.0k",
+            "value": -4.0,
+            "display": "-4.0k",
             "tone": "negative"
           },
           {
             "label": "Sep-26",
-            "value": 16.0,
-            "display": "+16.0k",
+            "value": 14.0,
+            "display": "+14.0k",
             "tone": "positive"
           },
           {
@@ -4756,69 +4720,69 @@
             "value": -7.0,
             "display": "-7.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": 36.0,
-            "display": "+36.0k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": -3.0,
-        "change_1m": "-3.0k",
-        "change_3m": "+30.0k",
-        "change_6m": "+53.0k",
-        "change_12m": "+124k",
-        "tone_1m": "negative",
-        "bar_pct": 1.8
+        "change_1m_value": 8.0,
+        "change_1m": "+8.0k",
+        "change_3m": "+18.0k",
+        "change_6m": "+56.0k",
+        "change_12m": "+93.0k",
+        "tone_1m": "positive",
+        "bar_pct": 25.8
       },
       {
         "series_id": "CES3000000001",
         "label": "Manufacturing",
         "group": "Major sector",
-        "level_value": 12681.0,
+        "level_value": 12697.0,
         "level": "12.7m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 19.0,
-            "display": "+19.0k",
+            "value": 13.0,
+            "display": "+13.0k",
             "tone": "positive"
           },
           {
             "label": "3M",
-            "value": 53.0,
-            "display": "+53.0k",
+            "value": 48.0,
+            "display": "+48.0k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 84.0,
-            "display": "+84.0k",
+            "value": 102.0,
+            "display": "+102k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 78.0,
-            "display": "+78.0k",
+            "value": 104.0,
+            "display": "+104k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 13.0,
+            "display": "+13.0k",
+            "tone": "positive"
+          },
+          {
             "label": "Oct-26",
-            "value": 19.0,
-            "display": "+19.0k",
+            "value": 20.0,
+            "display": "+20.0k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 13.0,
-            "display": "+13.0k",
+            "value": 15.0,
+            "display": "+15.0k",
             "tone": "positive"
           },
           {
@@ -4874,69 +4838,69 @@
             "value": -13.0,
             "display": "-13.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": -10.0,
-            "display": "-10.0k",
-            "tone": "negative"
           }
         ],
-        "change_1m_value": 19.0,
-        "change_1m": "+19.0k",
-        "change_3m": "+53.0k",
-        "change_6m": "+84.0k",
-        "change_12m": "+78.0k",
+        "change_1m_value": 13.0,
+        "change_1m": "+13.0k",
+        "change_3m": "+48.0k",
+        "change_6m": "+102k",
+        "change_12m": "+104k",
         "tone_1m": "positive",
-        "bar_pct": 11.5
+        "bar_pct": 41.9
       },
       {
         "series_id": "CES4142000001",
         "label": "Wholesale trade",
         "group": "Major sector",
-        "level_value": 6068.8,
+        "level_value": 6064.0,
         "level": "6.1m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": -9.099999999999454,
-            "display": "-9.1k",
+            "value": -2.399999999999636,
+            "display": "-2.4k",
             "tone": "negative"
           },
           {
             "label": "3M",
-            "value": 3.5,
-            "display": "+3.5k",
-            "tone": "positive"
+            "value": -5.800000000000182,
+            "display": "-5.8k",
+            "tone": "negative"
           },
           {
             "label": "6M",
-            "value": 16.900000000000546,
-            "display": "+16.9k",
+            "value": 9.600000000000364,
+            "display": "+9.6k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 14.199999999999818,
-            "display": "+14.2k",
+            "value": 15.800000000000182,
+            "display": "+15.8k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -2.399999999999636,
+            "display": "-2.4k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": -9.099999999999454,
-            "display": "-9.1k",
+            "value": -9.5,
+            "display": "-9.5k",
             "tone": "negative"
           },
           {
             "label": "Sep-26",
-            "value": 8.099999999999454,
-            "display": "+8.1k",
+            "value": 6.099999999999454,
+            "display": "+6.1k",
             "tone": "positive"
           },
           {
@@ -4992,69 +4956,69 @@
             "value": -5.699999999999818,
             "display": "-5.7k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": -6.400000000000546,
-            "display": "-6.4k",
-            "tone": "negative"
           }
         ],
-        "change_1m_value": -9.099999999999454,
-        "change_1m": "-9.1k",
-        "change_3m": "+3.5k",
-        "change_6m": "+16.9k",
-        "change_12m": "+14.2k",
+        "change_1m_value": -2.399999999999636,
+        "change_1m": "-2.4k",
+        "change_3m": "-5.8k",
+        "change_6m": "+9.6k",
+        "change_12m": "+15.8k",
         "tone_1m": "negative",
-        "bar_pct": 5.5
+        "bar_pct": 7.7
       },
       {
         "series_id": "CES4200000001",
         "label": "Retail trade",
         "group": "Major sector",
-        "level_value": 15501.3,
+        "level_value": 15475.1,
         "level": "15.5m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 6.0,
-            "display": "+6.0k",
-            "tone": "positive"
+            "value": -5.699999999998909,
+            "display": "-5.7k",
+            "tone": "negative"
           },
           {
             "label": "3M",
-            "value": 22.099999999998545,
-            "display": "+22.1k",
-            "tone": "positive"
+            "value": -7.5,
+            "display": "-7.5k",
+            "tone": "negative"
           },
           {
             "label": "6M",
-            "value": 42.29999999999927,
-            "display": "+42.3k",
+            "value": 11.100000000000364,
+            "display": "+11.1k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 63.29999999999927,
-            "display": "+63.3k",
+            "value": 38.0,
+            "display": "+38.0k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -5.699999999998909,
+            "display": "-5.7k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": 6.0,
-            "display": "+6.0k",
-            "tone": "positive"
+            "value": -3.400000000001455,
+            "display": "-3.4k",
+            "tone": "negative"
           },
           {
             "label": "Sep-26",
-            "value": 12.699999999998909,
-            "display": "+12.7k",
+            "value": 1.6000000000003638,
+            "display": "+1.6k",
             "tone": "positive"
           },
           {
@@ -5110,69 +5074,69 @@
             "value": -23.600000000000364,
             "display": "-23.6k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": -0.8999999999996362,
-            "display": "-0.9k",
-            "tone": "negative"
           }
         ],
-        "change_1m_value": 6.0,
-        "change_1m": "+6.0k",
-        "change_3m": "+22.1k",
-        "change_6m": "+42.3k",
-        "change_12m": "+63.3k",
-        "tone_1m": "positive",
-        "bar_pct": 3.6
+        "change_1m_value": -5.699999999998909,
+        "change_1m": "-5.7k",
+        "change_3m": "-7.5k",
+        "change_6m": "+11.1k",
+        "change_12m": "+38.0k",
+        "tone_1m": "negative",
+        "bar_pct": 18.4
       },
       {
         "series_id": "CES4300000001",
         "label": "Transportation and warehousing",
         "group": "Major sector",
-        "level_value": 6636.1,
+        "level_value": 6619.6,
         "level": "6.6m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 24.800000000000182,
-            "display": "+24.8k",
-            "tone": "positive"
+            "value": -12.599999999999454,
+            "display": "-12.6k",
+            "tone": "negative"
           },
           {
             "label": "3M",
-            "value": 38.30000000000018,
-            "display": "+38.3k",
+            "value": 15.700000000000728,
+            "display": "+15.7k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 39.100000000000364,
-            "display": "+39.1k",
+            "value": 21.800000000000182,
+            "display": "+21.8k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 17.0,
-            "display": "+17.0k",
+            "value": 59.400000000000546,
+            "display": "+59.4k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -12.599999999999454,
+            "display": "-12.6k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": 24.800000000000182,
-            "display": "+24.8k",
+            "value": 24.899999999999636,
+            "display": "+24.9k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 7.400000000000546,
-            "display": "+7.4k",
+            "value": 3.4000000000005457,
+            "display": "+3.4k",
             "tone": "positive"
           },
           {
@@ -5228,70 +5192,70 @@
             "value": -4.800000000000182,
             "display": "-4.8k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": -58.900000000000546,
-            "display": "-58.9k",
-            "tone": "negative"
           }
         ],
-        "change_1m_value": 24.800000000000182,
-        "change_1m": "+24.8k",
-        "change_3m": "+38.3k",
-        "change_6m": "+39.1k",
-        "change_12m": "+17.0k",
-        "tone_1m": "positive",
-        "bar_pct": 15.0
+        "change_1m_value": -12.599999999999454,
+        "change_1m": "-12.6k",
+        "change_3m": "+15.7k",
+        "change_6m": "+21.8k",
+        "change_12m": "+59.4k",
+        "tone_1m": "negative",
+        "bar_pct": 40.6
       },
       {
         "series_id": "CES4422000001",
         "label": "Utilities",
         "group": "Major sector",
-        "level_value": 611.5,
-        "level": "611.5k",
-        "latest_date": "October 2026",
+        "level_value": 610.0,
+        "level": "610.0k",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 0.10000000000002274,
-            "display": "+0.1k",
-            "tone": "positive"
+            "value": -0.39999999999997726,
+            "display": "-0.4k",
+            "tone": "negative"
           },
           {
             "label": "3M",
-            "value": 2.6000000000000227,
-            "display": "+2.6k",
-            "tone": "positive"
+            "value": -1.0,
+            "display": "-1.0k",
+            "tone": "negative"
           },
           {
             "label": "6M",
-            "value": 4.7000000000000455,
-            "display": "+4.7k",
+            "value": 2.3999999999999773,
+            "display": "+2.4k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 9.600000000000023,
-            "display": "+9.6k",
+            "value": 6.2000000000000455,
+            "display": "+6.2k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -0.39999999999997726,
+            "display": "-0.4k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": 0.10000000000002274,
-            "display": "+0.1k",
-            "tone": "positive"
+            "value": -0.20000000000004547,
+            "display": "-0.2k",
+            "tone": "negative"
           },
           {
             "label": "Sep-26",
-            "value": 0.39999999999997726,
-            "display": "+0.4k",
-            "tone": "positive"
+            "value": -0.39999999999997726,
+            "display": "-0.4k",
+            "tone": "negative"
           },
           {
             "label": "Aug-26",
@@ -5346,69 +5310,69 @@
             "value": 0.7000000000000455,
             "display": "+0.7k",
             "tone": "positive"
-          },
-          {
-            "label": "Nov-25",
-            "value": 1.8999999999999773,
-            "display": "+1.9k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 0.10000000000002274,
-        "change_1m": "+0.1k",
-        "change_3m": "+2.6k",
-        "change_6m": "+4.7k",
-        "change_12m": "+9.6k",
-        "tone_1m": "positive",
-        "bar_pct": 0.1
+        "change_1m_value": -0.39999999999997726,
+        "change_1m": "-0.4k",
+        "change_3m": "-1.0k",
+        "change_6m": "+2.4k",
+        "change_12m": "+6.2k",
+        "tone_1m": "negative",
+        "bar_pct": 1.3
       },
       {
         "series_id": "CES5000000001",
         "label": "Information",
         "group": "Major sector",
-        "level_value": 2734.0,
+        "level_value": 2739.0,
         "level": "2.7m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": -1.0,
-            "display": "-1.0k",
-            "tone": "negative"
+            "value": 1.0,
+            "display": "+1.0k",
+            "tone": "positive"
           },
           {
             "label": "3M",
-            "value": -33.0,
-            "display": "-33.0k",
+            "value": -7.0,
+            "display": "-7.0k",
             "tone": "negative"
           },
           {
             "label": "6M",
-            "value": -53.0,
-            "display": "-53.0k",
+            "value": -43.0,
+            "display": "-43.0k",
             "tone": "negative"
           },
           {
             "label": "12M",
-            "value": -119.0,
-            "display": "-119k",
+            "value": -109.0,
+            "display": "-109k",
             "tone": "negative"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 1.0,
+            "display": "+1.0k",
+            "tone": "positive"
+          },
+          {
             "label": "Oct-26",
-            "value": -1.0,
-            "display": "-1.0k",
-            "tone": "negative"
+            "value": 2.0,
+            "display": "+2.0k",
+            "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": -11.0,
-            "display": "-11.0k",
+            "value": -10.0,
+            "display": "-10.0k",
             "tone": "negative"
           },
           {
@@ -5464,69 +5428,69 @@
             "value": -6.0,
             "display": "-6.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": -5.0,
-            "display": "-5.0k",
-            "tone": "negative"
           }
         ],
-        "change_1m_value": -1.0,
-        "change_1m": "-1.0k",
-        "change_3m": "-33.0k",
-        "change_6m": "-53.0k",
-        "change_12m": "-119k",
-        "tone_1m": "negative",
-        "bar_pct": 0.6
+        "change_1m_value": 1.0,
+        "change_1m": "+1.0k",
+        "change_3m": "-7.0k",
+        "change_6m": "-43.0k",
+        "change_12m": "-109k",
+        "tone_1m": "positive",
+        "bar_pct": 3.2
       },
       {
         "series_id": "CES5500000001",
         "label": "Financial activities",
         "group": "Major sector",
-        "level_value": 9085.0,
+        "level_value": 9082.0,
         "level": "9.1m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 7.0,
-            "display": "+7.0k",
-            "tone": "positive"
+            "value": -5.0,
+            "display": "-5.0k",
+            "tone": "negative"
           },
           {
             "label": "3M",
-            "value": -13.0,
-            "display": "-13.0k",
+            "value": -10.0,
+            "display": "-10.0k",
             "tone": "negative"
           },
           {
             "label": "6M",
-            "value": -41.0,
-            "display": "-41.0k",
+            "value": -24.0,
+            "display": "-24.0k",
             "tone": "negative"
           },
           {
             "label": "12M",
-            "value": -99.0,
-            "display": "-99.0k",
+            "value": -103.0,
+            "display": "-103k",
             "tone": "negative"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -5.0,
+            "display": "-5.0k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": 7.0,
-            "display": "+7.0k",
+            "value": 8.0,
+            "display": "+8.0k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": -14.0,
-            "display": "-14.0k",
+            "value": -13.0,
+            "display": "-13.0k",
             "tone": "negative"
           },
           {
@@ -5582,70 +5546,70 @@
             "value": 1.0,
             "display": "+1.0k",
             "tone": "positive"
-          },
-          {
-            "label": "Nov-25",
-            "value": 1.0,
-            "display": "+1.0k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 7.0,
-        "change_1m": "+7.0k",
-        "change_3m": "-13.0k",
-        "change_6m": "-41.0k",
-        "change_12m": "-99.0k",
-        "tone_1m": "positive",
-        "bar_pct": 4.2
+        "change_1m_value": -5.0,
+        "change_1m": "-5.0k",
+        "change_3m": "-10.0k",
+        "change_6m": "-24.0k",
+        "change_12m": "-103k",
+        "tone_1m": "negative",
+        "bar_pct": 16.1
       },
       {
         "series_id": "CES6000000001",
         "label": "Professional and business services",
         "group": "Major sector",
-        "level_value": 22604.0,
+        "level_value": 22588.0,
         "level": "22.6m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 70.0,
-            "display": "+70.0k",
+            "value": 17.0,
+            "display": "+17.0k",
             "tone": "positive"
           },
           {
             "label": "3M",
-            "value": 108.0,
-            "display": "+108k",
+            "value": 62.0,
+            "display": "+62.0k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 144.0,
-            "display": "+144k",
+            "value": 122.0,
+            "display": "+122k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 269.0,
-            "display": "+269k",
+            "value": 197.0,
+            "display": "+197k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 17.0,
+            "display": "+17.0k",
+            "tone": "positive"
+          },
+          {
             "label": "Oct-26",
-            "value": 70.0,
-            "display": "+70.0k",
+            "value": 57.0,
+            "display": "+57.0k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 8.0,
-            "display": "+8.0k",
-            "tone": "positive"
+            "value": -12.0,
+            "display": "-12.0k",
+            "tone": "negative"
           },
           {
             "label": "Aug-26",
@@ -5700,69 +5664,69 @@
             "value": -19.0,
             "display": "-19.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": 56.0,
-            "display": "+56.0k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 70.0,
-        "change_1m": "+70.0k",
-        "change_3m": "+108k",
-        "change_6m": "+144k",
-        "change_12m": "+269k",
+        "change_1m_value": 17.0,
+        "change_1m": "+17.0k",
+        "change_3m": "+62.0k",
+        "change_6m": "+122k",
+        "change_12m": "+197k",
         "tone_1m": "positive",
-        "bar_pct": 42.4
+        "bar_pct": 54.8
       },
       {
         "series_id": "CES6500000001",
         "label": "Private education and health services",
         "group": "Major sector",
-        "level_value": 28058.0,
+        "level_value": 28071.0,
         "level": "28.1m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 53.0,
-            "display": "+53.0k",
+            "value": 24.0,
+            "display": "+24.0k",
             "tone": "positive"
           },
           {
             "label": "3M",
-            "value": 111.0,
-            "display": "+111k",
+            "value": 87.0,
+            "display": "+87.0k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 199.0,
-            "display": "+199k",
+            "value": 188.0,
+            "display": "+188k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 525.0,
-            "display": "+525k",
+            "value": 482.0,
+            "display": "+482k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 24.0,
+            "display": "+24.0k",
+            "tone": "positive"
+          },
+          {
             "label": "Oct-26",
-            "value": 53.0,
-            "display": "+53.0k",
+            "value": 52.0,
+            "display": "+52.0k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 21.0,
-            "display": "+21.0k",
+            "value": 11.0,
+            "display": "+11.0k",
             "tone": "positive"
           },
           {
@@ -5818,69 +5782,69 @@
             "value": 38.0,
             "display": "+38.0k",
             "tone": "positive"
-          },
-          {
-            "label": "Nov-25",
-            "value": 56.0,
-            "display": "+56.0k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 53.0,
-        "change_1m": "+53.0k",
-        "change_3m": "+111k",
-        "change_6m": "+199k",
-        "change_12m": "+525k",
+        "change_1m_value": 24.0,
+        "change_1m": "+24.0k",
+        "change_3m": "+87.0k",
+        "change_6m": "+188k",
+        "change_12m": "+482k",
         "tone_1m": "positive",
-        "bar_pct": 32.1
+        "bar_pct": 77.4
       },
       {
         "series_id": "CES6562000001",
         "label": "Health care and social assistance",
         "group": "Detail",
-        "level_value": 24004.6,
+        "level_value": 24016.2,
         "level": "24.0m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": false,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 55.099999999998545,
-            "display": "+55.1k",
+            "value": 24.5,
+            "display": "+24.5k",
             "tone": "positive"
           },
           {
             "label": "3M",
-            "value": 104.09999999999854,
-            "display": "+104k",
+            "value": 86.5,
+            "display": "+86.5k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 190.79999999999927,
-            "display": "+191k",
+            "value": 167.60000000000218,
+            "display": "+168k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 518.7999999999993,
-            "display": "+519k",
+            "value": 470.5,
+            "display": "+470k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 24.5,
+            "display": "+24.5k",
+            "tone": "positive"
+          },
+          {
             "label": "Oct-26",
-            "value": 55.099999999998545,
-            "display": "+55.1k",
+            "value": 52.10000000000218,
+            "display": "+52.1k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 19.799999999999272,
-            "display": "+19.8k",
+            "value": 9.899999999997817,
+            "display": "+9.9k",
             "tone": "positive"
           },
           {
@@ -5936,70 +5900,70 @@
             "value": 41.79999999999927,
             "display": "+41.8k",
             "tone": "positive"
-          },
-          {
-            "label": "Nov-25",
-            "value": 59.900000000001455,
-            "display": "+59.9k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 55.099999999998545,
-        "change_1m": "+55.1k",
-        "change_3m": "+104k",
-        "change_6m": "+191k",
-        "change_12m": "+519k",
+        "change_1m_value": 24.5,
+        "change_1m": "+24.5k",
+        "change_3m": "+86.5k",
+        "change_6m": "+168k",
+        "change_12m": "+470k",
         "tone_1m": "positive",
-        "bar_pct": 33.4
+        "bar_pct": 79.0
       },
       {
         "series_id": "CES7000000001",
         "label": "Leisure and hospitality",
         "group": "Major sector",
-        "level_value": 16964.0,
-        "level": "17.0m",
-        "latest_date": "October 2026",
+        "level_value": 16922.0,
+        "level": "16.9m",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": -13.0,
-            "display": "-13.0k",
+            "value": -31.0,
+            "display": "-31.0k",
             "tone": "negative"
           },
           {
             "label": "3M",
-            "value": 42.0,
-            "display": "+42.0k",
-            "tone": "positive"
+            "value": -42.0,
+            "display": "-42.0k",
+            "tone": "negative"
           },
           {
             "label": "6M",
-            "value": -8.0,
-            "display": "-8.0k",
+            "value": -92.0,
+            "display": "-92.0k",
             "tone": "negative"
           },
           {
             "label": "12M",
-            "value": 16.0,
-            "display": "+16.0k",
-            "tone": "positive"
+            "value": -14.0,
+            "display": "-14.0k",
+            "tone": "negative"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -31.0,
+            "display": "-31.0k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": -13.0,
-            "display": "-13.0k",
+            "value": -11.0,
+            "display": "-11.0k",
             "tone": "negative"
           },
           {
             "label": "Sep-26",
-            "value": 13.0,
-            "display": "+13.0k",
-            "tone": "positive"
+            "value": 0.0,
+            "display": "+0.0k",
+            "tone": "flat"
           },
           {
             "label": "Aug-26",
@@ -6054,21 +6018,15 @@
             "value": 25.0,
             "display": "+25.0k",
             "tone": "positive"
-          },
-          {
-            "label": "Nov-25",
-            "value": -12.0,
-            "display": "-12.0k",
-            "tone": "negative"
           }
         ],
-        "change_1m_value": -13.0,
-        "change_1m": "-13.0k",
-        "change_3m": "+42.0k",
-        "change_6m": "-8.0k",
-        "change_12m": "+16.0k",
+        "change_1m_value": -31.0,
+        "change_1m": "-31.0k",
+        "change_3m": "-42.0k",
+        "change_6m": "-92.0k",
+        "change_12m": "-14.0k",
         "tone_1m": "negative",
-        "bar_pct": 7.9
+        "bar_pct": 100.0
       },
       {
         "series_id": "CES8000000001",
@@ -6076,47 +6034,53 @@
         "group": "Major sector",
         "level_value": 6045.0,
         "level": "6.0m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 6.0,
-            "display": "+6.0k",
-            "tone": "positive"
+            "value": 0.0,
+            "display": "+0.0k",
+            "tone": "flat"
           },
           {
             "label": "3M",
-            "value": 15.0,
-            "display": "+15.0k",
+            "value": 11.0,
+            "display": "+11.0k",
             "tone": "positive"
           },
           {
             "label": "6M",
-            "value": 16.0,
-            "display": "+16.0k",
+            "value": 14.0,
+            "display": "+14.0k",
             "tone": "positive"
           },
           {
             "label": "12M",
-            "value": 46.0,
-            "display": "+46.0k",
+            "value": 30.0,
+            "display": "+30.0k",
             "tone": "positive"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": 0.0,
+            "display": "+0.0k",
+            "tone": "flat"
+          },
+          {
             "label": "Oct-26",
-            "value": 6.0,
-            "display": "+6.0k",
+            "value": 4.0,
+            "display": "+4.0k",
             "tone": "positive"
           },
           {
             "label": "Sep-26",
-            "value": 5.0,
-            "display": "+5.0k",
+            "value": 7.0,
+            "display": "+7.0k",
             "tone": "positive"
           },
           {
@@ -6172,63 +6136,63 @@
             "value": 8.0,
             "display": "+8.0k",
             "tone": "positive"
-          },
-          {
-            "label": "Nov-25",
-            "value": 16.0,
-            "display": "+16.0k",
-            "tone": "positive"
           }
         ],
-        "change_1m_value": 6.0,
-        "change_1m": "+6.0k",
-        "change_3m": "+15.0k",
-        "change_6m": "+16.0k",
-        "change_12m": "+46.0k",
-        "tone_1m": "positive",
-        "bar_pct": 3.6
+        "change_1m_value": 0.0,
+        "change_1m": "+0.0k",
+        "change_3m": "+11.0k",
+        "change_6m": "+14.0k",
+        "change_12m": "+30.0k",
+        "tone_1m": "flat",
+        "bar_pct": 0.0
       },
       {
         "series_id": "CES9000000001",
         "label": "Government",
         "group": "Major sector",
-        "level_value": 23332.0,
+        "level_value": 23317.0,
         "level": "23.3m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": true,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": 6.0,
-            "display": "+6.0k",
-            "tone": "positive"
+            "value": -12.0,
+            "display": "-12.0k",
+            "tone": "negative"
           },
           {
             "label": "3M",
-            "value": 32.0,
-            "display": "+32.0k",
-            "tone": "positive"
+            "value": -27.0,
+            "display": "-27.0k",
+            "tone": "negative"
           },
           {
             "label": "6M",
-            "value": 1.0,
-            "display": "+1.0k",
-            "tone": "positive"
+            "value": -16.0,
+            "display": "-16.0k",
+            "tone": "negative"
           },
           {
             "label": "12M",
-            "value": -58.0,
-            "display": "-58.0k",
+            "value": -42.0,
+            "display": "-42.0k",
             "tone": "negative"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -12.0,
+            "display": "-12.0k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": 6.0,
-            "display": "+6.0k",
+            "value": 3.0,
+            "display": "+3.0k",
             "tone": "positive"
           },
           {
@@ -6290,69 +6254,69 @@
             "value": -10.0,
             "display": "-10.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": -31.0,
-            "display": "-31.0k",
-            "tone": "negative"
           }
         ],
-        "change_1m_value": 6.0,
-        "change_1m": "+6.0k",
-        "change_3m": "+32.0k",
-        "change_6m": "+1.0k",
-        "change_12m": "-58.0k",
-        "tone_1m": "positive",
-        "bar_pct": 3.6
+        "change_1m_value": -12.0,
+        "change_1m": "-12.0k",
+        "change_3m": "-27.0k",
+        "change_6m": "-16.0k",
+        "change_12m": "-42.0k",
+        "tone_1m": "negative",
+        "bar_pct": 38.7
       },
       {
         "series_id": "CES9091000001",
         "label": "Federal government",
         "group": "Detail",
-        "level_value": 2677.0,
+        "level_value": 2670.0,
         "level": "2.7m",
-        "latest_date": "October 2026",
+        "latest_date": "November 2026",
         "is_headline": false,
         "is_major": false,
         "is_metric": false,
         "windows": [
           {
             "label": "1M",
-            "value": -1.0,
-            "display": "-1.0k",
+            "value": -7.0,
+            "display": "-7.0k",
             "tone": "negative"
           },
           {
             "label": "3M",
-            "value": -9.0,
-            "display": "-9.0k",
+            "value": -11.0,
+            "display": "-11.0k",
             "tone": "negative"
           },
           {
             "label": "6M",
-            "value": -4.0,
-            "display": "-4.0k",
+            "value": -15.0,
+            "display": "-15.0k",
             "tone": "negative"
           },
           {
             "label": "12M",
-            "value": -71.0,
-            "display": "-71.0k",
+            "value": -63.0,
+            "display": "-63.0k",
             "tone": "negative"
           }
         ],
         "history": [
           {
+            "label": "Nov-26",
+            "value": -7.0,
+            "display": "-7.0k",
+            "tone": "negative"
+          },
+          {
             "label": "Oct-26",
-            "value": -1.0,
-            "display": "-1.0k",
+            "value": -2.0,
+            "display": "-2.0k",
             "tone": "negative"
           },
           {
             "label": "Sep-26",
-            "value": -3.0,
-            "display": "-3.0k",
+            "value": -2.0,
+            "display": "-2.0k",
             "tone": "negative"
           },
           {
@@ -6408,24 +6372,22 @@
             "value": -11.0,
             "display": "-11.0k",
             "tone": "negative"
-          },
-          {
-            "label": "Nov-25",
-            "value": -15.0,
-            "display": "-15.0k",
-            "tone": "negative"
           }
         ],
-        "change_1m_value": -1.0,
-        "change_1m": "-1.0k",
-        "change_3m": "-9.0k",
-        "change_6m": "-4.0k",
-        "change_12m": "-71.0k",
+        "change_1m_value": -7.0,
+        "change_1m": "-7.0k",
+        "change_3m": "-11.0k",
+        "change_6m": "-15.0k",
+        "change_12m": "-63.0k",
         "tone_1m": "negative",
-        "bar_pct": 0.6
+        "bar_pct": 22.6
       }
     ],
     "history_months": [
+      {
+        "label": "Nov-26",
+        "iso": "2026-11"
+      },
       {
         "label": "Oct-26",
         "iso": "2026-10"
@@ -6469,10 +6431,6 @@
       {
         "label": "Dec-25",
         "iso": "2025-12"
-      },
-      {
-        "label": "Nov-25",
-        "iso": "2025-11"
       }
     ],
     "windows": [
@@ -11134,7 +11092,7 @@
     "period": "October 2026",
     "data_month": "2026-10-01",
     "generated_at": "2026-11-25T18:18:13",
-    "updated_display": "Thursday, December 03, 2026 01:43 PM ET",
+    "updated_display": "Friday, December 04, 2026 02:40 PM ET",
     "source_path": "macro_forecasting/output/core_pce_bridge_latest.json",
     "model_source": "macro_forecasting/cpi_to_pce_bridge.py",
     "core_cpi_mom": 0.2963,
@@ -12039,8 +11997,8 @@
   },
   "summary": {
     "event_count": 6,
-    "live_count": 5,
+    "live_count": 6,
     "partial_count": 0,
-    "review_count": 1
+    "review_count": 0
   }
 }
