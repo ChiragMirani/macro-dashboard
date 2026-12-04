@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-03T23:19:59.258000+00:00",
+  "generated_at_utc": "2026-12-04T23:19:26.230698+00:00",
   "inputs": {
     "spot_date": "2026-10-01",
-    "spot_ur": 4.1,
+    "spot_ur": 4.0,
     "spot_nairu": 4.16389489162988,
     "spot_core_pce_yoy": 3.26111744583808,
     "current_fed_funds": 3.89,
@@ -22,7 +22,7 @@
   },
   "raw_taylor": {
     "sep_baseline": 4.108960993444325,
-    "spot": 4.72362361457206,
+    "spot": 4.77362361457206,
     "forward": null
   },
   "fci_overlay": {
@@ -83,7 +83,7 @@
     ]
   },
   "adjusted_taylor": {
-    "spot": 4.066481209912106,
+    "spot": 4.116481209912106,
     "forward": null,
     "sep_delta_only_forward": null
   },
@@ -97,7 +97,7 @@
       "as_of": "2026-12-01",
       "rates": {
         "6m": 4.52,
-        "1y": 4.72,
+        "1y": 4.71,
         "2y": 4.86
       },
       "implied_cuts": {
@@ -109,8 +109,8 @@
     "kalshi": null
   },
   "policy_gap": {
-    "raw_spot_vs_ff_pp": 0.8336236145720597,
-    "adjusted_spot_vs_ff_pp": 0.1764812099121058,
+    "raw_spot_vs_ff_pp": 0.8836236145720595,
+    "adjusted_spot_vs_ff_pp": 0.22648120991210563,
     "raw_forward_vs_ff_pp": null,
     "adjusted_forward_vs_ff_pp": null
   }
