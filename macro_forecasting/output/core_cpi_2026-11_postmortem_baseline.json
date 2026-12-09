@@ -1,0 +1,1392 @@
+{
+  "target_month": "2026-11",
+  "frozen_at_utc": "2026-12-09T15:11:50.203876+00:00",
+  "release_at_et": "2026-12-10T08:30:00-05:00",
+  "forecast": {
+    "generated_at_utc": "2026-12-09T14:57:22+00:00",
+    "target_month": "2026-11",
+    "latest_actual_month": "2026-10",
+    "final_mom": 0.2074679633582069,
+    "direct_mom": 0.2552261536878995,
+    "bottomup_mom": 0.1597097730285143,
+    "core_implied_yoy": 2.8885019793363664,
+    "core_actual_yoy_at_forecast": 2.8696983820494015,
+    "components": {
+      "shelter": 0.29082963800323225,
+      "core_goods": -0.00276308116567317,
+      "supercore": 0.09676629623249555,
+      "core_cpi": 0.2552261536878995
+    },
+    "uncertainty": {
+      "component_rmse": {
+        "shelter": 0.10784811121932299,
+        "core_goods": 0.16594488638017035,
+        "supercore": 0.22763975990915644,
+        "core_cpi": 0.11021508238805687
+      },
+      "bottomup_mom_rmse": 0.09470028367705287,
+      "final_mom_rmse": 0.07265588089466751,
+      "core_yoy_rmse": 0.07444795112185693
+    },
+    "model_details": {
+      "shelter": {
+        "selected_model": "ridge",
+        "raw_forecast": 0.29082963800323225,
+        "final_forecast": 0.29082963800323225,
+        "ensemble_forecast": 0.29082963800323225,
+        "was_clipped": false,
+        "gc_lo": null,
+        "gc_hi": null
+      },
+      "core_goods": {
+        "selected_model": "bottom_up",
+        "final_forecast": -0.00276308116567317,
+        "aggregate_model_cross_check": 0.23517754376859712,
+        "remaining_goods_model": "ma6",
+        "remaining_goods_forecast": 0.2571304024411771,
+        "sleeves": [
+          {
+            "sleeve": "used_cars",
+            "weight_within_core_goods": 0.14196841601531346,
+            "forecast_mom": -1.4,
+            "contribution_to_core_goods_pp": -0.19875578242143882,
+            "contribution_to_core_cpi_bp": -4.7373423737405735
+          },
+          {
+            "sleeve": "apparel",
+            "weight_within_core_goods": 0.13234433987345137,
+            "forecast_mom": 0.071,
+            "contribution_to_core_goods_pp": 0.009396448131015046,
+            "contribution_to_core_cpi_bp": 0.22396426081997337
+          },
+          {
+            "sleeve": "remaining_core_goods",
+            "weight_within_core_goods": 0.7256872441112352,
+            "forecast_mom": 0.2571304024411771,
+            "contribution_to_core_goods_pp": 0.18659625312475062,
+            "contribution_to_core_cpi_bp": 4.44752009697381
+          }
+        ],
+        "aggregate_model_detail": {
+          "selected_model": "enet",
+          "raw_forecast": 0.23517754376859712,
+          "final_forecast": 0.23517754376859712,
+          "ensemble_forecast": 0.23517754376859712,
+          "was_clipped": false,
+          "gc_lo": null,
+          "gc_hi": null
+        }
+      },
+      "supercore": {
+        "selected_model": "sarimax",
+        "raw_forecast": 0.09676629623249555,
+        "final_forecast": 0.09676629623249555,
+        "ensemble_forecast": 0.09676629623249555,
+        "was_clipped": false,
+        "gc_lo": null,
+        "gc_hi": null
+      },
+      "core_cpi": {
+        "selected_model": "enet",
+        "raw_forecast": 0.2552261536878995,
+        "final_forecast": 0.2552261536878995,
+        "ensemble_forecast": 0.2552261536878995,
+        "was_clipped": false,
+        "gc_lo": null,
+        "gc_hi": null
+      }
+    },
+    "core_goods_bottom_up": {
+      "generated_at_utc": "2026-12-09T14:57:22+00:00",
+      "target_month": "2026-11",
+      "latest_actual_month": "2026-10",
+      "method": "bottom_up_used_cars_apparel_remaining_goods",
+      "weights": {
+        "source": "BLS October 2026 release; September 2026 relative importance",
+        "core_all_items": 78.905,
+        "core_goods_all_items": 18.807,
+        "used_cars_all_items": 2.67,
+        "apparel_all_items": 2.489,
+        "remaining_goods_all_items": 13.648
+      },
+      "selected_remaining_goods_model": "ma6",
+      "remaining_goods_forecast_mom": 0.2571304024411771,
+      "core_goods_forecast_mom": -0.00276308116567317,
+      "aggregate_model_cross_check_mom": 0.23517754376859712,
+      "bottom_up_minus_aggregate_bp": -23.794062493427028,
+      "sleeves": [
+        {
+          "sleeve": "used_cars",
+          "weight_within_core_goods": 0.14196841601531346,
+          "forecast_mom": -1.4,
+          "contribution_to_core_goods_pp": -0.19875578242143882,
+          "contribution_to_core_cpi_bp": -4.7373423737405735
+        },
+        {
+          "sleeve": "apparel",
+          "weight_within_core_goods": 0.13234433987345137,
+          "forecast_mom": 0.071,
+          "contribution_to_core_goods_pp": 0.009396448131015046,
+          "contribution_to_core_cpi_bp": 0.22396426081997337
+        },
+        {
+          "sleeve": "remaining_core_goods",
+          "weight_within_core_goods": 0.7256872441112352,
+          "forecast_mom": 0.2571304024411771,
+          "contribution_to_core_goods_pp": 0.18659625312475062,
+          "contribution_to_core_cpi_bp": 4.44752009697381
+        }
+      ],
+      "candidate_forecasts": {
+        "last": 0.6227799622003556,
+        "ma3": 0.39629106948577747,
+        "ma6": 0.2571304024411771,
+        "ma12": 0.26776741716149305,
+        "median3": 0.35375728723308114,
+        "median6": 0.2504325157793361,
+        "zero": 0.0,
+        "seasonal3y": 0.23109674566904528,
+        "seasonal5y_median": 0.21615543974015605,
+        "ma3_seasonal_blend": 0.3467327723407578,
+        "ma3_ma12_blend": 0.36416015640470634
+      },
+      "candidate_backtest": [
+        {
+          "model": "ma6",
+          "n_full": 140,
+          "rmse_full": 0.2589764437246458,
+          "mae_full": 0.19159765185835628,
+          "bias_full": -0.0034921010859317544,
+          "n_recent": 56,
+          "rmse_recent": 0.2662882903658462,
+          "mae_recent": 0.20428846661119726,
+          "bias_recent": -0.006419274360922117,
+          "selection_score": 1.000534673947187,
+          "selected": true
+        },
+        {
+          "model": "ma3_seasonal_blend",
+          "n_full": 140,
+          "rmse_full": 0.27129137619776644,
+          "mae_full": 0.19645062492868376,
+          "bias_full": -0.007281269894766001,
+          "n_recent": 56,
+          "rmse_recent": 0.26605120595177933,
+          "mae_recent": 0.20584186909641872,
+          "bias_recent": -0.02608633230473021,
+          "selection_score": 1.0190209307008855,
+          "selected": false
+        },
+        {
+          "model": "median6",
+          "n_full": 140,
+          "rmse_full": 0.26402892178976717,
+          "mae_full": 0.19406511228876688,
+          "bias_full": -0.006286822385228646,
+          "n_recent": 56,
+          "rmse_recent": 0.2745799364765444,
+          "mae_recent": 0.21023543241995327,
+          "bias_recent": -0.0339836913235038,
+          "selection_score": 1.0270378000911653,
+          "selected": false
+        },
+        {
+          "model": "ma3_ma12_blend",
+          "n_full": 140,
+          "rmse_full": 0.2786566448599429,
+          "mae_full": 0.20102010203944345,
+          "bias_full": -0.0031237451288625207,
+          "n_recent": 56,
+          "rmse_recent": 0.27224423959815086,
+          "mae_recent": 0.21188683980921422,
+          "bias_recent": -0.010775251930803743,
+          "selection_score": 1.0443634578653622,
+          "selected": false
+        },
+        {
+          "model": "ma3",
+          "n_full": 140,
+          "rmse_full": 0.29105998429105445,
+          "mae_full": 0.210846149361209,
+          "bias_full": -0.002646851490663865,
+          "n_recent": 56,
+          "rmse_recent": 0.27804157457527356,
+          "mae_recent": 0.21762335005221958,
+          "bias_recent": -0.009634840752930406,
+          "selection_score": 1.0765951154388433,
+          "selected": false
+        },
+        {
+          "model": "ma12",
+          "n_full": 140,
+          "rmse_full": 0.2691798754289908,
+          "mae_full": 0.194411951597812,
+          "bias_full": -0.004554426043458483,
+          "n_recent": 56,
+          "rmse_recent": 0.295683947598033,
+          "mae_recent": 0.22384368837502364,
+          "bias_recent": -0.014196485464423739,
+          "selection_score": 1.0825875350539795,
+          "selected": false
+        },
+        {
+          "model": "median3",
+          "n_full": 140,
+          "rmse_full": 0.30209773848460897,
+          "mae_full": 0.21383866208590088,
+          "bias_full": 0.000828341619998255,
+          "n_recent": 56,
+          "rmse_recent": 0.27643829976754364,
+          "mae_recent": 0.21225025840878706,
+          "bias_recent": -0.030189659518751095,
+          "selection_score": 1.0900276773145587,
+          "selected": false
+        },
+        {
+          "model": "seasonal5y_median",
+          "n_full": 140,
+          "rmse_full": 0.2808798236637849,
+          "mae_full": 0.2080164513317898,
+          "bias_full": -0.025694241541589554,
+          "n_recent": 56,
+          "rmse_recent": 0.32086130036295984,
+          "mae_recent": 0.24960385007452895,
+          "bias_recent": -0.09731507118133019,
+          "selection_score": 1.1574386876596052,
+          "selected": false
+        },
+        {
+          "model": "last",
+          "n_full": 140,
+          "rmse_full": 0.298854920264716,
+          "mae_full": 0.21929683683162046,
+          "bias_full": -0.0028167873635516236,
+          "n_recent": 56,
+          "rmse_recent": 0.31063154712848196,
+          "mae_recent": 0.2283156331774912,
+          "bias_recent": -0.00911446482030827,
+          "selection_score": 1.1621317894446266,
+          "selected": false
+        },
+        {
+          "model": "seasonal3y",
+          "n_full": 140,
+          "rmse_full": 0.29821503454156184,
+          "mae_full": 0.22292893740054687,
+          "bias_full": -0.018094912837670948,
+          "n_recent": 56,
+          "rmse_recent": 0.3515183195244187,
+          "mae_recent": 0.27054912562257655,
+          "bias_recent": -0.0644731459255964,
+          "selection_score": 1.2533515110729434,
+          "selected": false
+        },
+        {
+          "model": "zero",
+          "n_full": 140,
+          "rmse_full": 0.34553896125018646,
+          "mae_full": 0.2790327424594752,
+          "bias_full": -0.21984941725801752,
+          "n_recent": 56,
+          "rmse_recent": 0.43032451190168347,
+          "mae_recent": 0.3523702431539832,
+          "bias_recent": -0.3379894860234401,
+          "selection_score": 1.5041694206552472,
+          "selected": false
+        }
+      ],
+      "recent_history": [
+        {
+          "month": "2025-09",
+          "core_goods_mom": 0.22596738952507245,
+          "used_cars_mom": -0.2105160882872048,
+          "apparel_mom": 0.5444439382204402,
+          "remaining_goods_mom": 0.2532770873603604
+        },
+        {
+          "month": "2025-12",
+          "core_goods_mom": 0.11309490044810744,
+          "used_cars_mom": -0.8749422967503695,
+          "apparel_mom": 0.3290795629459442,
+          "remaining_goods_mom": 0.2669982922683608
+        },
+        {
+          "month": "2026-01",
+          "core_goods_mom": 0.355545482553854,
+          "used_cars_mom": -1.84060042887777,
+          "apparel_mom": 0.306838879357918,
+          "remaining_goods_mom": 0.7940669009944401
+        },
+        {
+          "month": "2026-02",
+          "core_goods_mom": 0.20360849297955674,
+          "used_cars_mom": -0.37513308949682633,
+          "apparel_mom": 1.277849355424454,
+          "remaining_goods_mom": 0.12091905266497537
+        },
+        {
+          "month": "2026-03",
+          "core_goods_mom": 0.13910213970784735,
+          "used_cars_mom": -0.4202913798736274,
+          "apparel_mom": 1.0303602913278587,
+          "remaining_goods_mom": 0.08599832654110717
+        },
+        {
+          "month": "2026-04",
+          "core_goods_mom": 0.1920108032452017,
+          "used_cars_mom": -0.004448645943400109,
+          "apparel_mom": 0.6376837206562236,
+          "remaining_goods_mom": 0.14916693146160948
+        },
+        {
+          "month": "2026-05",
+          "core_goods_mom": 0.11968901914674035,
+          "used_cars_mom": 0.10176730322206673,
+          "apparel_mom": 0.29194409892441264,
+          "remaining_goods_mom": 0.09178076064382801
+        },
+        {
+          "month": "2026-06",
+          "core_goods_mom": -0.12480455466509222,
+          "used_cars_mom": -0.22999361128857032,
+          "apparel_mom": -0.5515470310573534,
+          "remaining_goods_mom": -0.026400626988874132
+        },
+        {
+          "month": "2026-07",
+          "core_goods_mom": 0.27765102320194135,
+          "used_cars_mom": 0.39812685490920874,
+          "apparel_mom": 0.0887662952176349,
+          "remaining_goods_mom": 0.28852907253477655
+        },
+        {
+          "month": "2026-08",
+          "core_goods_mom": 0.3108362124187636,
+          "used_cars_mom": 0.36548977848767095,
+          "apparel_mom": 0.01685796795520833,
+          "remaining_goods_mom": 0.35375728723308114
+        },
+        {
+          "month": "2026-09",
+          "core_goods_mom": 0.28963356120166317,
+          "used_cars_mom": 0.6691901748956841,
+          "apparel_mom": 0.3063236037726291,
+          "remaining_goods_mom": 0.21233595902389574
+        },
+        {
+          "month": "2026-10",
+          "core_goods_mom": 0.2887971078535445,
+          "used_cars_mom": -1.224090988933768,
+          "apparel_mom": 0.08036529680366389,
+          "remaining_goods_mom": 0.6227799622003556
+        }
+      ],
+      "sensitivities": [
+        {
+          "remaining_goods_mom": 0.0,
+          "core_goods_mom": -0.1893593342904238,
+          "core_cpi_contribution_bp": -4.5133781129206
+        },
+        {
+          "remaining_goods_mom": 0.05,
+          "core_goods_mom": -0.15307497208486204,
+          "core_cpi_contribution_bp": -3.6485406501489135
+        },
+        {
+          "remaining_goods_mom": 0.1,
+          "core_goods_mom": -0.11679060987930026,
+          "core_cpi_contribution_bp": -2.7837031873772258
+        },
+        {
+          "remaining_goods_mom": 0.15,
+          "core_goods_mom": -0.08050624767373851,
+          "core_cpi_contribution_bp": -1.9188657246055385
+        },
+        {
+          "remaining_goods_mom": 0.2,
+          "core_goods_mom": -0.044221885468176736,
+          "core_cpi_contribution_bp": -1.0540282618338506
+        },
+        {
+          "remaining_goods_mom": 0.3,
+          "core_goods_mom": 0.02834683894294676,
+          "core_cpi_contribution_bp": 0.6756466637095238
+        }
+      ]
+    },
+    "adjusted_core_signal": {
+      "latest_mom": 0.313690087163617,
+      "avg3m": 0.26700419876241027
+    },
+    "training_cache_generated_at_utc": "2026-08-26T13:18:33+00:00",
+    "training_cache_latest_actual_month": "2026-07",
+    "weights": {
+      "relative_importance_month": "2026-09",
+      "source": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "all_items_relative_importance": {
+        "core": 78.905,
+        "shelter": 35.238,
+        "goods": 18.807,
+        "services": 60.098,
+        "rent": 7.707,
+        "oer": 25.853,
+        "Airfares": 1.055,
+        "Used cars": 2.67,
+        "Apparel": 2.489,
+        "Lodging away": 1.392
+      }
+    },
+    "core_implied_yoy_basis": "SA index projection; not an official NSA-basis y/y forecast",
+    "component_overrides": [
+      {
+        "component": "Used cars",
+        "source": "user instruction",
+        "original_model_mom": -0.461,
+        "applied_at_utc": "2026-12-09T14:57:05.375759+00:00"
+      }
+    ]
+  },
+  "volatile_categories": {
+    "generated_at_utc": "2026-12-09T14:47:42+00:00",
+    "target_month": "2026-11",
+    "house_core_cpi_mom": 0.2074679633582069,
+    "categories": [
+      {
+        "category": "Airfares",
+        "forecast_mom": -0.149,
+        "core_cpi_contribution_bps": -0.19922058171218548,
+        "relative_importance_all_items": 1.055
+      },
+      {
+        "category": "Used cars",
+        "forecast_mom": -1.4,
+        "core_cpi_contribution_bps": -4.7373423737405735,
+        "relative_importance_all_items": 2.67,
+        "override": {
+          "source": "user instruction",
+          "original_model_mom": -0.461,
+          "applied_at_utc": "2026-12-09T14:57:05.375759+00:00"
+        }
+      },
+      {
+        "category": "Apparel",
+        "forecast_mom": 0.071,
+        "core_cpi_contribution_bps": 0.22396426081997337,
+        "relative_importance_all_items": 2.489
+      },
+      {
+        "category": "Lodging away",
+        "forecast_mom": -0.0,
+        "core_cpi_contribution_bps": -0.0,
+        "relative_importance_all_items": 1.392
+      }
+    ],
+    "net_volatile_contribution_bps": -4.712598694632786,
+    "house_core_ex_volatile_sleeve_mom": 0.2545939503045348,
+    "weights_reference_month": "2026-09",
+    "weights_source": "https://www.bls.gov/news.release/archives/cpi_11102026.htm"
+  },
+  "market_and_forecasters": {
+    "verified_at_utc": "2026-12-09T14:59:52.143089+00:00",
+    "sources": {
+      "Wells Fargo": "https://externalcontent.blob.core.windows.net/pdfs/pdfs/WellsFargo04122026.pdf",
+      "U.S. Bank": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-04-26.pdf",
+      "SMBC": "https://www.smbcgroup.com/americas/getmedia/4c98246b-9e55-4711-9c39-88b6c08d10db/US%20Rates%20Weekly%2020261204.pdf",
+      "Scotiabank": "https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/the-global-week-ahead/globalweekahead20261204.pdf",
+      "Cleveland Fed": "https://www.clevelandfed.org/our-research/indicators-and-data/inflation-nowcasting"
+    },
+    "forecasters": [
+      {
+        "name": "Wells Fargo",
+        "date": "2026-12-04",
+        "mom_display": "0.17%",
+        "yoy_display": "2.9%",
+        "mom": 0.17,
+        "note": "Slower OER, household/recreation goods and travel; modest airfare decline."
+      },
+      {
+        "name": "U.S. Bank",
+        "date": "2026-12-04",
+        "mom_display": "0.2%",
+        "yoy_display": "2.9%",
+        "mom": 0.2,
+        "note": "Monthly core moderation after several firmer readings."
+      },
+      {
+        "name": "SMBC",
+        "date": "2026-12-04",
+        "mom_display": "0.2%",
+        "yoy_display": "2.8%",
+        "mom": 0.2,
+        "note": "Monthly core at 0.2%; lower annual call than the others."
+      },
+      {
+        "name": "Cleveland Fed",
+        "date": "2026-12-08",
+        "mom_display": "0.21%",
+        "yoy_display": "2.87%",
+        "mom": 0.21,
+        "note": "Model nowcast, distinct from a dealer forecast."
+      },
+      {
+        "name": "Scotiabank",
+        "date": "2026-12-04",
+        "mom_display": "0.3%",
+        "yoy_display": "3.0%",
+        "mom": 0.3,
+        "note": "Services persistence; recent airfare price strength; discounting uncertainty."
+      }
+    ],
+    "kalshi_mean_reported_bucket_pct": 0.23249999999999998,
+    "kalshi_week_change_bp": -1.150000000000001,
+    "kalshi_day_change_bp": -0.6000000000000005,
+    "kalshi_data": "kalshi_nov2026_deep_check_raw.json",
+    "kalshi_method": "Mean of single-decimal reported settlement buckets inferred from monotone bid/ask midpoint threshold ladder; terminal tails assigned nearest outside bucket. It is not an unrounded CPI point forecast."
+  },
+  "kalshi_summary": {
+    "fetched_at_utc": "2026-12-09T14:59:52.143089+00:00",
+    "live_threshold_mean_reported_bucket_pct": 0.23249999999999998,
+    "live_threshold_rows": [
+      {
+        "ticker": "KXCPICORE-26NOV-T0.1",
+        "strike": 0.1,
+        "yes_bid": 0.84,
+        "yes_ask": 0.85,
+        "volume": "66429.28",
+        "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.1%, then the market resolves to Yes.",
+        "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+      },
+      {
+        "ticker": "KXCPICORE-26NOV-T1.0",
+        "strike": 1.0,
+        "yes_bid": 0.0,
+        "yes_ask": 0.01,
+        "volume": "3514.40",
+        "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 1.0%, then the market resolves to Yes.",
+        "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+      },
+      {
+        "ticker": "KXCPICORE-26NOV-T0.5",
+        "strike": 0.5,
+        "yes_bid": 0.01,
+        "yes_ask": 0.02,
+        "volume": "91904.63",
+        "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.5%, then the market resolves to Yes.",
+        "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+      },
+      {
+        "ticker": "KXCPICORE-26NOV-T0.3",
+        "strike": 0.3,
+        "yes_bid": 0.04,
+        "yes_ask": 0.05,
+        "volume": "91498.82",
+        "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.3%, then the market resolves to Yes.",
+        "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+      },
+      {
+        "ticker": "KXCPICORE-26NOV-T0.0",
+        "strike": 0.0,
+        "yes_bid": 0.96,
+        "yes_ask": 0.97,
+        "volume": "18271.69",
+        "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.0%, then the market resolves to Yes.",
+        "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+      },
+      {
+        "ticker": "KXCPICORE-26NOV-T0.8",
+        "strike": 0.8,
+        "yes_bid": 0.0,
+        "yes_ask": 0.01,
+        "volume": "16054.29",
+        "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.8%, then the market resolves to Yes.",
+        "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+      },
+      {
+        "ticker": "KXCPICORE-26NOV-T0.9",
+        "strike": 0.9,
+        "yes_bid": 0.0,
+        "yes_ask": 0.01,
+        "volume": "8121.02",
+        "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.9%, then the market resolves to Yes.",
+        "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+      },
+      {
+        "ticker": "KXCPICORE-26NOV-T0.7",
+        "strike": 0.7,
+        "yes_bid": 0.0,
+        "yes_ask": 0.01,
+        "volume": "45585.27",
+        "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.7%, then the market resolves to Yes.",
+        "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+      },
+      {
+        "ticker": "KXCPICORE-26NOV-T0.6",
+        "strike": 0.6,
+        "yes_bid": 0.0,
+        "yes_ask": 0.01,
+        "volume": "16296.56",
+        "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.6%, then the market resolves to Yes.",
+        "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+      },
+      {
+        "ticker": "KXCPICORE-26NOV-T0.4",
+        "strike": 0.4,
+        "yes_bid": 0.0,
+        "yes_ask": 0.01,
+        "volume": "68030.18",
+        "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.4%, then the market resolves to Yes.",
+        "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+      },
+      {
+        "ticker": "KXCPICORE-26NOV-T0.2",
+        "strike": 0.2,
+        "yes_bid": 0.43,
+        "yes_ask": 0.44,
+        "volume": "131467.51",
+        "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.2%, then the market resolves to Yes.",
+        "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+      }
+    ],
+    "live_exact_rows": [
+      {
+        "ticker": "KXECONSTATCPICORE-26NOV-T0.0",
+        "strike": 0.0,
+        "yes_bid": 0.02,
+        "yes_ask": 0.03,
+        "volume": "1213.49",
+        "rules_primary": "If the CPI core month-over-month is exactly 0.0% in Nov 2026, then the market resolves to Yes.",
+        "rules_secondary": ""
+      },
+      {
+        "ticker": "KXECONSTATCPICORE-26NOV-T-0.2",
+        "strike": -0.2,
+        "yes_bid": 0.0,
+        "yes_ask": 0.1,
+        "volume": "1.00",
+        "rules_primary": "If the CPI core month-over-month is exactly -0.2% in Nov 2026, then the market resolves to Yes.",
+        "rules_secondary": ""
+      },
+      {
+        "ticker": "KXECONSTATCPICORE-26NOV-T0.1",
+        "strike": 0.1,
+        "yes_bid": 0.13,
+        "yes_ask": 0.16,
+        "volume": "7836.66",
+        "rules_primary": "If the CPI core month-over-month is exactly 0.1% in Nov 2026, then the market resolves to Yes.",
+        "rules_secondary": ""
+      },
+      {
+        "ticker": "KXECONSTATCPICORE-26NOV-T-0.1",
+        "strike": -0.1,
+        "yes_bid": 0.0,
+        "yes_ask": 0.01,
+        "volume": "2002.00",
+        "rules_primary": "If the CPI core month-over-month is exactly -0.1% in Nov 2026, then the market resolves to Yes.",
+        "rules_secondary": ""
+      },
+      {
+        "ticker": "KXECONSTATCPICORE-26NOV-T0.5",
+        "strike": 0.5,
+        "yes_bid": 0.0,
+        "yes_ask": 0.04,
+        "volume": "2830.79",
+        "rules_primary": "If the CPI core month-over-month is exactly 0.5% in Nov 2026, then the market resolves to Yes.",
+        "rules_secondary": ""
+      },
+      {
+        "ticker": "KXECONSTATCPICORE-26NOV-T0.4",
+        "strike": 0.4,
+        "yes_bid": 0.01,
+        "yes_ask": 0.03,
+        "volume": "3507.51",
+        "rules_primary": "If the CPI core month-over-month is exactly 0.4% in Nov 2026, then the market resolves to Yes.",
+        "rules_secondary": ""
+      },
+      {
+        "ticker": "KXECONSTATCPICORE-26NOV-T0.3",
+        "strike": 0.3,
+        "yes_bid": 0.37,
+        "yes_ask": 0.39,
+        "volume": "7025.72",
+        "rules_primary": "If the CPI core month-over-month is exactly 0.3% in Nov 2026, then the market resolves to Yes.",
+        "rules_secondary": ""
+      },
+      {
+        "ticker": "KXECONSTATCPICORE-26NOV-T0.2",
+        "strike": 0.2,
+        "yes_bid": 0.42,
+        "yes_ask": 0.44,
+        "volume": "7558.53",
+        "rules_primary": "If the CPI core month-over-month is exactly 0.2% in Nov 2026, then the market resolves to Yes.",
+        "rules_secondary": ""
+      }
+    ],
+    "trend": [
+      {
+        "asof_utc": "2026-11-25T14:00:00+00:00",
+        "mean_reported_bucket_pct": 0.2395,
+        "thresholds_available": 11,
+        "thresholds_total": 11,
+        "max_candle_age_hours": 9.0,
+        "threshold_rows": [
+          {
+            "ticker": "KXCPICORE-26NOV-T0.1",
+            "strike": 0.1,
+            "yes_bid": 0.86,
+            "yes_ask": 0.87,
+            "candle_end_utc": "2026-11-25T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T1.0",
+            "strike": 1.0,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-11-25T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.5",
+            "strike": 0.5,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-11-25T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.3",
+            "strike": 0.3,
+            "yes_bid": 0.09,
+            "yes_ask": 0.1,
+            "candle_end_utc": "2026-11-25T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.0",
+            "strike": 0.0,
+            "yes_bid": 0.94,
+            "yes_ask": 0.95,
+            "candle_end_utc": "2026-11-25T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.8",
+            "strike": 0.8,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-11-25T05:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.9",
+            "strike": 0.9,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-11-25T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.7",
+            "strike": 0.7,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-11-25T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.6",
+            "strike": 0.6,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-11-25T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.4",
+            "strike": 0.4,
+            "yes_bid": 0.01,
+            "yes_ask": 0.02,
+            "candle_end_utc": "2026-11-25T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.2",
+            "strike": 0.2,
+            "yes_bid": 0.44,
+            "yes_ask": 0.45,
+            "candle_end_utc": "2026-11-25T13:00:00+00:00"
+          }
+        ],
+        "exact_rows": [
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.0",
+            "strike": 0.0,
+            "yes_bid": 0.03,
+            "yes_ask": 0.04,
+            "candle_end_utc": "2026-11-25T12:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.1",
+            "strike": 0.1,
+            "yes_bid": 0.05,
+            "yes_ask": 0.14,
+            "candle_end_utc": "2026-11-25T12:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T-0.1",
+            "strike": -0.1,
+            "yes_bid": 0.0,
+            "yes_ask": 0.1,
+            "candle_end_utc": "2026-11-24T15:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.4",
+            "strike": 0.4,
+            "yes_bid": 0.01,
+            "yes_ask": 0.09,
+            "candle_end_utc": "2026-11-25T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.3",
+            "strike": 0.3,
+            "yes_bid": 0.33,
+            "yes_ask": 0.36,
+            "candle_end_utc": "2026-11-25T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.2",
+            "strike": 0.2,
+            "yes_bid": 0.41,
+            "yes_ask": 0.42,
+            "candle_end_utc": "2026-11-25T14:00:00+00:00"
+          }
+        ]
+      },
+      {
+        "asof_utc": "2026-12-02T14:00:00+00:00",
+        "mean_reported_bucket_pct": 0.244,
+        "thresholds_available": 11,
+        "thresholds_total": 11,
+        "max_candle_age_hours": 8.0,
+        "threshold_rows": [
+          {
+            "ticker": "KXCPICORE-26NOV-T0.1",
+            "strike": 0.1,
+            "yes_bid": 0.86,
+            "yes_ask": 0.87,
+            "candle_end_utc": "2026-12-02T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T1.0",
+            "strike": 1.0,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-02T11:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.5",
+            "strike": 0.5,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-02T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.3",
+            "strike": 0.3,
+            "yes_bid": 0.09,
+            "yes_ask": 0.1,
+            "candle_end_utc": "2026-12-02T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.0",
+            "strike": 0.0,
+            "yes_bid": 0.94,
+            "yes_ask": 0.98,
+            "candle_end_utc": "2026-12-02T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.8",
+            "strike": 0.8,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-02T06:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.9",
+            "strike": 0.9,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-02T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.7",
+            "strike": 0.7,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-02T06:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.6",
+            "strike": 0.6,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-02T11:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.4",
+            "strike": 0.4,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-02T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.2",
+            "strike": 0.2,
+            "yes_bid": 0.47,
+            "yes_ask": 0.5,
+            "candle_end_utc": "2026-12-02T14:00:00+00:00"
+          }
+        ],
+        "exact_rows": [
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.0",
+            "strike": 0.0,
+            "yes_bid": 0.03,
+            "yes_ask": 0.06,
+            "candle_end_utc": "2026-12-02T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.1",
+            "strike": 0.1,
+            "yes_bid": 0.07,
+            "yes_ask": 0.12,
+            "candle_end_utc": "2026-12-02T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T-0.1",
+            "strike": -0.1,
+            "yes_bid": 0.0,
+            "yes_ask": 0.09,
+            "candle_end_utc": "2026-12-02T11:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.4",
+            "strike": 0.4,
+            "yes_bid": 0.06,
+            "yes_ask": 0.07,
+            "candle_end_utc": "2026-12-02T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.3",
+            "strike": 0.3,
+            "yes_bid": 0.38,
+            "yes_ask": 0.39,
+            "candle_end_utc": "2026-12-02T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.2",
+            "strike": 0.2,
+            "yes_bid": 0.38,
+            "yes_ask": 0.41,
+            "candle_end_utc": "2026-12-02T14:00:00+00:00"
+          }
+        ]
+      },
+      {
+        "asof_utc": "2026-12-04T14:00:00+00:00",
+        "mean_reported_bucket_pct": 0.2425,
+        "thresholds_available": 11,
+        "thresholds_total": 11,
+        "max_candle_age_hours": 27.0,
+        "threshold_rows": [
+          {
+            "ticker": "KXCPICORE-26NOV-T0.1",
+            "strike": 0.1,
+            "yes_bid": 0.83,
+            "yes_ask": 0.84,
+            "candle_end_utc": "2026-12-04T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T1.0",
+            "strike": 1.0,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-03T21:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.5",
+            "strike": 0.5,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-03T23:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.3",
+            "strike": 0.3,
+            "yes_bid": 0.09,
+            "yes_ask": 0.1,
+            "candle_end_utc": "2026-12-04T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.0",
+            "strike": 0.0,
+            "yes_bid": 0.95,
+            "yes_ask": 0.96,
+            "candle_end_utc": "2026-12-04T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.8",
+            "strike": 0.8,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-03T11:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.9",
+            "strike": 0.9,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-03T11:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.7",
+            "strike": 0.7,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-03T11:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.6",
+            "strike": 0.6,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-03T23:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.4",
+            "strike": 0.4,
+            "yes_bid": 0.01,
+            "yes_ask": 0.02,
+            "candle_end_utc": "2026-12-04T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.2",
+            "strike": 0.2,
+            "yes_bid": 0.49,
+            "yes_ask": 0.5,
+            "candle_end_utc": "2026-12-04T14:00:00+00:00"
+          }
+        ],
+        "exact_rows": [
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.0",
+            "strike": 0.0,
+            "yes_bid": 0.03,
+            "yes_ask": 0.04,
+            "candle_end_utc": "2026-12-04T12:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.1",
+            "strike": 0.1,
+            "yes_bid": 0.09,
+            "yes_ask": 0.12,
+            "candle_end_utc": "2026-12-04T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T-0.1",
+            "strike": -0.1,
+            "yes_bid": 0.0,
+            "yes_ask": 0.09,
+            "candle_end_utc": "2026-12-04T11:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.4",
+            "strike": 0.4,
+            "yes_bid": 0.06,
+            "yes_ask": 0.1,
+            "candle_end_utc": "2026-12-04T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.3",
+            "strike": 0.3,
+            "yes_bid": 0.38,
+            "yes_ask": 0.39,
+            "candle_end_utc": "2026-12-04T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.2",
+            "strike": 0.2,
+            "yes_bid": 0.35,
+            "yes_ask": 0.37,
+            "candle_end_utc": "2026-12-04T14:00:00+00:00"
+          }
+        ]
+      },
+      {
+        "asof_utc": "2026-12-07T14:00:00+00:00",
+        "mean_reported_bucket_pct": 0.2405,
+        "thresholds_available": 11,
+        "thresholds_total": 11,
+        "max_candle_age_hours": 47.0,
+        "threshold_rows": [
+          {
+            "ticker": "KXCPICORE-26NOV-T0.1",
+            "strike": 0.1,
+            "yes_bid": 0.83,
+            "yes_ask": 0.84,
+            "candle_end_utc": "2026-12-07T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T1.0",
+            "strike": 1.0,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-05T15:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.5",
+            "strike": 0.5,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-05T15:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.3",
+            "strike": 0.3,
+            "yes_bid": 0.09,
+            "yes_ask": 0.1,
+            "candle_end_utc": "2026-12-07T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.0",
+            "strike": 0.0,
+            "yes_bid": 0.96,
+            "yes_ask": 0.97,
+            "candle_end_utc": "2026-12-07T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.8",
+            "strike": 0.8,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-05T15:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.9",
+            "strike": 0.9,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-07T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.7",
+            "strike": 0.7,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-05T15:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.6",
+            "strike": 0.6,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-05T15:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.4",
+            "strike": 0.4,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-07T04:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.2",
+            "strike": 0.2,
+            "yes_bid": 0.47,
+            "yes_ask": 0.48,
+            "candle_end_utc": "2026-12-07T14:00:00+00:00"
+          }
+        ],
+        "exact_rows": [
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.0",
+            "strike": 0.0,
+            "yes_bid": 0.02,
+            "yes_ask": 0.03,
+            "candle_end_utc": "2026-12-07T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.1",
+            "strike": 0.1,
+            "yes_bid": 0.11,
+            "yes_ask": 0.12,
+            "candle_end_utc": "2026-12-07T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T-0.1",
+            "strike": -0.1,
+            "yes_bid": 0.0,
+            "yes_ask": 0.05,
+            "candle_end_utc": "2026-12-07T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.4",
+            "strike": 0.4,
+            "yes_bid": 0.07,
+            "yes_ask": 0.09,
+            "candle_end_utc": "2026-12-07T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.3",
+            "strike": 0.3,
+            "yes_bid": 0.38,
+            "yes_ask": 0.39,
+            "candle_end_utc": "2026-12-07T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.2",
+            "strike": 0.2,
+            "yes_bid": 0.37,
+            "yes_ask": 0.4,
+            "candle_end_utc": "2026-12-07T14:00:00+00:00"
+          }
+        ]
+      },
+      {
+        "asof_utc": "2026-12-08T14:00:00+00:00",
+        "mean_reported_bucket_pct": 0.2385,
+        "thresholds_available": 11,
+        "thresholds_total": 11,
+        "max_candle_age_hours": 20.0,
+        "threshold_rows": [
+          {
+            "ticker": "KXCPICORE-26NOV-T0.1",
+            "strike": 0.1,
+            "yes_bid": 0.82,
+            "yes_ask": 0.83,
+            "candle_end_utc": "2026-12-08T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T1.0",
+            "strike": 1.0,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-07T20:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.5",
+            "strike": 0.5,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-07T18:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.3",
+            "strike": 0.3,
+            "yes_bid": 0.08,
+            "yes_ask": 0.09,
+            "candle_end_utc": "2026-12-08T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.0",
+            "strike": 0.0,
+            "yes_bid": 0.96,
+            "yes_ask": 0.97,
+            "candle_end_utc": "2026-12-08T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.8",
+            "strike": 0.8,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-07T20:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.9",
+            "strike": 0.9,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-08T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.7",
+            "strike": 0.7,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-07T18:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.6",
+            "strike": 0.6,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-07T18:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.4",
+            "strike": 0.4,
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "candle_end_utc": "2026-12-08T07:00:00+00:00"
+          },
+          {
+            "ticker": "KXCPICORE-26NOV-T0.2",
+            "strike": 0.2,
+            "yes_bid": 0.47,
+            "yes_ask": 0.48,
+            "candle_end_utc": "2026-12-08T14:00:00+00:00"
+          }
+        ],
+        "exact_rows": [
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.0",
+            "strike": 0.0,
+            "yes_bid": 0.01,
+            "yes_ask": 0.03,
+            "candle_end_utc": "2026-12-08T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.1",
+            "strike": 0.1,
+            "yes_bid": 0.11,
+            "yes_ask": 0.15,
+            "candle_end_utc": "2026-12-08T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T-0.1",
+            "strike": -0.1,
+            "yes_bid": 0.0,
+            "yes_ask": 0.05,
+            "candle_end_utc": "2026-12-08T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.4",
+            "strike": 0.4,
+            "yes_bid": 0.05,
+            "yes_ask": 0.08,
+            "candle_end_utc": "2026-12-08T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.3",
+            "strike": 0.3,
+            "yes_bid": 0.33,
+            "yes_ask": 0.37,
+            "candle_end_utc": "2026-12-08T14:00:00+00:00"
+          },
+          {
+            "ticker": "KXECONSTATCPICORE-26NOV-T0.2",
+            "strike": 0.2,
+            "yes_bid": 0.4,
+            "yes_ask": 0.42,
+            "candle_end_utc": "2026-12-08T14:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "errors": {},
+    "method": "Mean of single-decimal reported settlement buckets inferred from monotone bid/ask midpoint threshold ladder; terminal tails assigned nearest outside bucket. It is not an unrounded CPI point forecast."
+  },
+  "comparison_sign": "actual minus forecast",
+  "component_error_formula": "(actual m/m percent - forecast m/m percent) * frozen core-normalized share * 100",
+  "headline_integration": {
+    "used_cars": "bottom-up goods; 50% weight in final blend",
+    "apparel": "bottom-up goods; 50% weight in final blend",
+    "airfares": "diagnostic; no direct override",
+    "lodging": "diagnostic; no direct override"
+  },
+  "not_separately_forecast": [
+    "rent",
+    "OER"
+  ],
+  "raw_kalshi_archive": "macro_forecasting/output/kalshi_nov2026_deep_check_raw.json"
+}

@@ -1,29 +1,40 @@
 {
-  "generated_at_utc": "2026-10-04T12:57:19+00:00",
-  "target_month": "2026-09",
-  "house_core_cpi_mom": 0.1680900049627531,
+  "generated_at_utc": "2026-12-09T14:47:42+00:00",
+  "target_month": "2026-11",
+  "house_core_cpi_mom": 0.2074679633582069,
   "categories": [
     {
       "category": "Airfares",
-      "forecast_mom": 1.321,
-      "core_cpi_contribution_bps": 1.82
+      "forecast_mom": -0.149,
+      "core_cpi_contribution_bps": -0.19922058171218548,
+      "relative_importance_all_items": 1.055
     },
     {
       "category": "Used cars",
-      "forecast_mom": -0.129,
-      "core_cpi_contribution_bps": -0.44
+      "forecast_mom": -1.4,
+      "core_cpi_contribution_bps": -4.7373423737405735,
+      "relative_importance_all_items": 2.67,
+      "override": {
+        "source": "user instruction",
+        "original_model_mom": -0.461,
+        "applied_at_utc": "2026-12-09T14:57:05.375759+00:00"
+      }
     },
     {
       "category": "Apparel",
-      "forecast_mom": 0.006,
-      "core_cpi_contribution_bps": 0.02
+      "forecast_mom": 0.071,
+      "core_cpi_contribution_bps": 0.22396426081997337,
+      "relative_importance_all_items": 2.489
     },
     {
       "category": "Lodging away",
-      "forecast_mom": 0.636,
-      "core_cpi_contribution_bps": 1.17
+      "forecast_mom": -0.0,
+      "core_cpi_contribution_bps": -0.0,
+      "relative_importance_all_items": 1.392
     }
   ],
-  "net_volatile_contribution_bps": 2.5700000000000003,
-  "house_core_ex_volatile_sleeve_mom": 0.1423900049627531
+  "net_volatile_contribution_bps": -4.712598694632786,
+  "house_core_ex_volatile_sleeve_mom": 0.2545939503045348,
+  "weights_reference_month": "2026-09",
+  "weights_source": "https://www.bls.gov/news.release/archives/cpi_11102026.htm"
 }

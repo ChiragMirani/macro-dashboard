@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T23:01:21.069017+00:00",
+  "generated_at_utc": "2026-12-09T23:01:18.205780+00:00",
   "inputs": {
     "spot_date": "2026-10-01",
     "spot_ur": 4.0,
@@ -26,70 +26,70 @@
     "forward": null
   },
   "fci_overlay": {
-    "as_of": "2026-11-01",
+    "as_of": "2026-12-01",
     "level_bps_per_1z": 25.0,
     "delta_bps_per_1z": 15.0,
-    "composite_z_tighter_positive": 1.0048810769561851,
-    "level_adjustment_pp": -0.2512202692390463,
-    "delta_adjustment_pp": -0.41545808768952514,
-    "total_adjustment_pp": -0.6666783569285715,
+    "composite_z_tighter_positive": 0.8261451927064296,
+    "level_adjustment_pp": -0.2065362981766074,
+    "delta_adjustment_pp": -0.3618149803960715,
+    "total_adjustment_pp": -0.568351278572679,
     "components": [
       {
         "name": "ANFCI",
-        "latest": -0.428,
-        "lookback_mean": -0.45450000000000007,
-        "lookback_std": 0.17559394446658272,
-        "zscore_tighter_positive": 0.15091636605408845,
-        "contribution_bps": -6.280506730976157
+        "latest": -0.455,
+        "lookback_mean": -0.45545,
+        "lookback_std": 0.1753752571867917,
+        "zscore_tighter_positive": 0.0025659263867576954,
+        "contribution_bps": -5.163407454415185
       },
       {
         "name": "HY OAS",
         "latest": 3.6,
-        "lookback_mean": 3.075833333333333,
-        "lookback_std": 0.2995957925086547,
-        "zscore_tighter_positive": 1.7495795327350092,
-        "contribution_bps": -6.280506730976157
+        "lookback_mean": 3.0899999999999994,
+        "lookback_std": 0.3075008239936224,
+        "zscore_tighter_positive": 1.6585321410734761,
+        "contribution_bps": -5.163407454415185
       },
       {
         "name": "VIX",
-        "latest": 23.724761904761905,
-        "lookback_mean": 18.704538197148008,
-        "lookback_std": 6.645645317284888,
-        "zscore_tighter_positive": 0.7554155342230836,
-        "contribution_bps": -6.280506730976157
+        "latest": 20.418333333333333,
+        "lookback_mean": 18.77075446698928,
+        "lookback_std": 6.622765887764451,
+        "zscore_tighter_positive": 0.24877504267332642,
+        "contribution_bps": -5.163407454415185
       },
       {
         "name": "Broad USD",
-        "latest": 124.3334,
-        "lookback_mean": 117.80436333333334,
-        "lookback_std": 4.7880426969158165,
-        "zscore_tighter_positive": 1.363612874812559,
-        "contribution_bps": -6.280506730976157
+        "latest": 124.5892,
+        "lookback_mean": 117.856385,
+        "lookback_std": 4.827402322188922,
+        "zscore_tighter_positive": 1.394707660692158,
+        "contribution_bps": -5.163407454415185
       }
     ],
     "checkpoint_deltas": [
       {
         "name": "since_last_fomc",
         "checkpoint_date": "2026-01-28",
-        "delta_z_tighter_positive": 1.394249110772475,
-        "adjustment_bps": -20.913736661587127
+        "delta_z_tighter_positive": 1.2154428352913367,
+        "adjustment_bps": -18.23164252937005
       },
       {
         "name": "since_last_sep",
         "checkpoint_date": "2025-12-17",
-        "delta_z_tighter_positive": 1.375471473824359,
-        "adjustment_bps": -20.632072107365385
+        "delta_z_tighter_positive": 1.1966570340158067,
+        "adjustment_bps": -17.9498555102371
       }
     ]
   },
   "adjusted_taylor": {
-    "spot": 4.106945257643488,
+    "spot": 4.20527233599938,
     "forward": null,
     "sep_delta_only_forward": null
   },
   "quarterly_revision": {
     "macro_revision_vs_sep_pp": null,
-    "fci_impulse_since_sep_pp": -0.20632072107365385,
+    "fci_impulse_since_sep_pp": -0.179498555102371,
     "net_revision_vs_sep_pp": null
   },
   "market_pricing": {
@@ -97,8 +97,8 @@
       "as_of": "2026-12-01",
       "rates": {
         "6m": 4.54,
-        "1y": 4.68,
-        "2y": 4.79
+        "1y": 4.71,
+        "2y": 4.83
       },
       "implied_cuts": {
         "6m": 0.0,
@@ -110,7 +110,7 @@
   },
   "policy_gap": {
     "raw_spot_vs_ff_pp": 0.8836236145720595,
-    "adjusted_spot_vs_ff_pp": 0.21694525764348827,
+    "adjusted_spot_vs_ff_pp": 0.3152723359993801,
     "raw_forward_vs_ff_pp": null,
     "adjusted_forward_vs_ff_pp": null
   }

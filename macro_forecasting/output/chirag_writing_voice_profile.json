@@ -1,0 +1,45 @@
+{
+  "purpose": "Working editorial reference for Chirag's research emails; inferred from sampled book manuscripts and explicit user preferences.",
+  "scope": "Use the technical explanatory passages as the closest reference for colleague-facing market research. Do not assume every section or draft has the same register.",
+  "sampled_sources": [
+    "C:/Users/chira/Desktop/My Books/Book1-0DTE-Options/Manuscripts/Day Trading Options.docx",
+    "C:/Users/chira/Desktop/My Books/Book1-0DTE-Options/Manuscripts/Options Book_ebook-v4.docx",
+    "C:/Users/chira/Desktop/My Books/Book2-Market-Volatility/Manuscripts/final_pdf.docx",
+    "C:/Users/chira/Desktop/My Books/Book2-Market-Volatility/Manuscripts/When to Long Straddle.docx",
+    "C:/Users/chira/Desktop/My Books/Book3-Basketball-Shooting/Manuscripts/How to improve your basketball shooting by practicing at home_v3.docx"
+  ],
+  "observed_patterns": [
+    "First-person ownership of views and assumptions: I think, I want, I am using.",
+    "Hypothesis, concrete example or arithmetic, then evidence and practical consequence.",
+    "Plain causal links: because, so, that is, in this case.",
+    "Technical terms stay when useful; explain the term or consequence without corporate phrasing.",
+    "Short and medium sentences mixed with occasional longer worked explanations. Sampled prose median sentence lengths were about 15 to 17 words, not a rigid target.",
+    "Numbers earn conclusions. State uncertainty and what would change the conclusion.",
+    "Conversational emphasis and occasional questions in drafts; use sparingly for a professional email."
+  ],
+  "explicit_user_preferences": [
+    "Put release date and time in the first line.",
+    "Lead with our forecast and other forecasts, including the Kalshi mean in the same comparison table.",
+    "Use at least three significant digits where the underlying source supports them. Do not invent dealer precision.",
+    "No colored backgrounds, banners, cards, marketing styling or decorative headings.",
+    "Use plain paragraphs and useful simple tables.",
+    "Preserve component forecasts and contribution weights for a later error review."
+  ],
+  "editing_rules": [
+    "Match the manuscript's explanatory habits rather than copying its subject matter or promotional introductions.",
+    "Write as one colleague explaining a forecast to another, using I when the author owns the call.",
+    "Remove duplicate openings, repeated summaries, numbered report scaffolding and ritual closing lessons.",
+    "Replace abstractions with the actual input, number and effect: for example, changing used cars lowered the blend by 1.589 bp.",
+    "Keep essential uncertainty near the claim. Move reproducibility details to a short source note or supporting research.",
+    "Do not manufacture personal anecdotes, convictions, slang, typos, false certainty or imitation quirks.",
+    "Keep factual verification independent of stylistic imitation. Book investment claims are not evidence for the CPI analysis.",
+    "Read the prose aloud and cut sentences that sound like presentation copy rather than a person explaining the calculation."
+  ],
+  "research_sources": [
+    {"url": "https://arxiv.org/abs/2502.11266", "finding": "Across studied datasets, LLM polishing retained core content but reduced stylistic diversity. Supports retaining author-specific patterns rather than generic polishing."},
+    {"url": "https://arxiv.org/abs/2409.11360", "finding": "A controlled cross-cultural writing study found AI suggestions shifted writing style and diminished cultural nuances. It does not identify this author's background or individual effects."},
+    {"url": "https://arxiv.org/abs/2612.00474", "finding": "An observational Copilot study found AI frequently introduced stylistic directions. It did not assess artifact quality or prove causation."},
+    {"url": "https://digital.gov/guides/plain-language/principles", "finding": "Organize for the actual reader, lead with the point, use active voice and use tables where they aid comparison."},
+    {"url": "https://www.archives.gov/open/plain-writing/10-principles.html", "finding": "Put the main point first, keep paragraphs focused and omit unnecessary words."}
+  ]
+}

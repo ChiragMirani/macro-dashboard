@@ -1,0 +1,57 @@
+{
+  "verified_at_utc": "2026-12-09T14:59:52.143089+00:00",
+  "sources": {
+    "Wells Fargo": "https://externalcontent.blob.core.windows.net/pdfs/pdfs/WellsFargo04122026.pdf",
+    "U.S. Bank": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-04-26.pdf",
+    "SMBC": "https://www.smbcgroup.com/americas/getmedia/4c98246b-9e55-4711-9c39-88b6c08d10db/US%20Rates%20Weekly%2020261204.pdf",
+    "Scotiabank": "https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/the-global-week-ahead/globalweekahead20261204.pdf",
+    "Cleveland Fed": "https://www.clevelandfed.org/our-research/indicators-and-data/inflation-nowcasting"
+  },
+  "forecasters": [
+    {
+      "name": "Wells Fargo",
+      "date": "2026-12-04",
+      "mom_display": "0.17%",
+      "yoy_display": "2.9%",
+      "mom": 0.17,
+      "note": "Slower OER, household/recreation goods and travel; modest airfare decline."
+    },
+    {
+      "name": "U.S. Bank",
+      "date": "2026-12-04",
+      "mom_display": "0.2%",
+      "yoy_display": "2.9%",
+      "mom": 0.2,
+      "note": "Monthly core moderation after several firmer readings."
+    },
+    {
+      "name": "SMBC",
+      "date": "2026-12-04",
+      "mom_display": "0.2%",
+      "yoy_display": "2.8%",
+      "mom": 0.2,
+      "note": "Monthly core at 0.2%; lower annual call than the others."
+    },
+    {
+      "name": "Cleveland Fed",
+      "date": "2026-12-08",
+      "mom_display": "0.21%",
+      "yoy_display": "2.87%",
+      "mom": 0.21,
+      "note": "Model nowcast, distinct from a dealer forecast."
+    },
+    {
+      "name": "Scotiabank",
+      "date": "2026-12-04",
+      "mom_display": "0.3%",
+      "yoy_display": "3.0%",
+      "mom": 0.3,
+      "note": "Services persistence; recent airfare price strength; discounting uncertainty."
+    }
+  ],
+  "kalshi_mean_reported_bucket_pct": 0.23249999999999998,
+  "kalshi_week_change_bp": -1.150000000000001,
+  "kalshi_day_change_bp": -0.6000000000000005,
+  "kalshi_data": "kalshi_nov2026_deep_check_raw.json",
+  "kalshi_method": "Mean of single-decimal reported settlement buckets inferred from monotone bid/ask midpoint threshold ladder; terminal tails assigned nearest outside bucket. It is not an unrounded CPI point forecast."
+}

@@ -1,0 +1,833 @@
+{
+  "fetched_at_utc": "2026-12-09T14:59:52.143089+00:00",
+  "live_threshold_mean_reported_bucket_pct": 0.23249999999999998,
+  "live_threshold_rows": [
+    {
+      "ticker": "KXCPICORE-26NOV-T0.1",
+      "strike": 0.1,
+      "yes_bid": 0.84,
+      "yes_ask": 0.85,
+      "volume": "66429.28",
+      "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.1%, then the market resolves to Yes.",
+      "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+    },
+    {
+      "ticker": "KXCPICORE-26NOV-T1.0",
+      "strike": 1.0,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "volume": "3514.40",
+      "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 1.0%, then the market resolves to Yes.",
+      "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+    },
+    {
+      "ticker": "KXCPICORE-26NOV-T0.5",
+      "strike": 0.5,
+      "yes_bid": 0.01,
+      "yes_ask": 0.02,
+      "volume": "91904.63",
+      "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.5%, then the market resolves to Yes.",
+      "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+    },
+    {
+      "ticker": "KXCPICORE-26NOV-T0.3",
+      "strike": 0.3,
+      "yes_bid": 0.04,
+      "yes_ask": 0.05,
+      "volume": "91498.82",
+      "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.3%, then the market resolves to Yes.",
+      "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+    },
+    {
+      "ticker": "KXCPICORE-26NOV-T0.0",
+      "strike": 0.0,
+      "yes_bid": 0.96,
+      "yes_ask": 0.97,
+      "volume": "18271.69",
+      "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.0%, then the market resolves to Yes.",
+      "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+    },
+    {
+      "ticker": "KXCPICORE-26NOV-T0.8",
+      "strike": 0.8,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "volume": "16054.29",
+      "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.8%, then the market resolves to Yes.",
+      "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+    },
+    {
+      "ticker": "KXCPICORE-26NOV-T0.9",
+      "strike": 0.9,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "volume": "8121.02",
+      "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.9%, then the market resolves to Yes.",
+      "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+    },
+    {
+      "ticker": "KXCPICORE-26NOV-T0.7",
+      "strike": 0.7,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "volume": "45585.27",
+      "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.7%, then the market resolves to Yes.",
+      "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+    },
+    {
+      "ticker": "KXCPICORE-26NOV-T0.6",
+      "strike": 0.6,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "volume": "16296.56",
+      "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.6%, then the market resolves to Yes.",
+      "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+    },
+    {
+      "ticker": "KXCPICORE-26NOV-T0.4",
+      "strike": 0.4,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "volume": "68030.18",
+      "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.4%, then the market resolves to Yes.",
+      "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+    },
+    {
+      "ticker": "KXCPICORE-26NOV-T0.2",
+      "strike": 0.2,
+      "yes_bid": 0.43,
+      "yes_ask": 0.44,
+      "volume": "131467.51",
+      "rules_primary": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.2%, then the market resolves to Yes.",
+      "rules_secondary": "Please note that the value of the Underlying is the single-decimal value reported by the BLS.\n\nIn the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown."
+    }
+  ],
+  "live_exact_rows": [
+    {
+      "ticker": "KXECONSTATCPICORE-26NOV-T0.0",
+      "strike": 0.0,
+      "yes_bid": 0.02,
+      "yes_ask": 0.03,
+      "volume": "1213.49",
+      "rules_primary": "If the CPI core month-over-month is exactly 0.0% in Nov 2026, then the market resolves to Yes.",
+      "rules_secondary": ""
+    },
+    {
+      "ticker": "KXECONSTATCPICORE-26NOV-T-0.2",
+      "strike": -0.2,
+      "yes_bid": 0.0,
+      "yes_ask": 0.1,
+      "volume": "1.00",
+      "rules_primary": "If the CPI core month-over-month is exactly -0.2% in Nov 2026, then the market resolves to Yes.",
+      "rules_secondary": ""
+    },
+    {
+      "ticker": "KXECONSTATCPICORE-26NOV-T0.1",
+      "strike": 0.1,
+      "yes_bid": 0.13,
+      "yes_ask": 0.16,
+      "volume": "7836.66",
+      "rules_primary": "If the CPI core month-over-month is exactly 0.1% in Nov 2026, then the market resolves to Yes.",
+      "rules_secondary": ""
+    },
+    {
+      "ticker": "KXECONSTATCPICORE-26NOV-T-0.1",
+      "strike": -0.1,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "volume": "2002.00",
+      "rules_primary": "If the CPI core month-over-month is exactly -0.1% in Nov 2026, then the market resolves to Yes.",
+      "rules_secondary": ""
+    },
+    {
+      "ticker": "KXECONSTATCPICORE-26NOV-T0.5",
+      "strike": 0.5,
+      "yes_bid": 0.0,
+      "yes_ask": 0.04,
+      "volume": "2830.79",
+      "rules_primary": "If the CPI core month-over-month is exactly 0.5% in Nov 2026, then the market resolves to Yes.",
+      "rules_secondary": ""
+    },
+    {
+      "ticker": "KXECONSTATCPICORE-26NOV-T0.4",
+      "strike": 0.4,
+      "yes_bid": 0.01,
+      "yes_ask": 0.03,
+      "volume": "3507.51",
+      "rules_primary": "If the CPI core month-over-month is exactly 0.4% in Nov 2026, then the market resolves to Yes.",
+      "rules_secondary": ""
+    },
+    {
+      "ticker": "KXECONSTATCPICORE-26NOV-T0.3",
+      "strike": 0.3,
+      "yes_bid": 0.37,
+      "yes_ask": 0.39,
+      "volume": "7025.72",
+      "rules_primary": "If the CPI core month-over-month is exactly 0.3% in Nov 2026, then the market resolves to Yes.",
+      "rules_secondary": ""
+    },
+    {
+      "ticker": "KXECONSTATCPICORE-26NOV-T0.2",
+      "strike": 0.2,
+      "yes_bid": 0.42,
+      "yes_ask": 0.44,
+      "volume": "7558.53",
+      "rules_primary": "If the CPI core month-over-month is exactly 0.2% in Nov 2026, then the market resolves to Yes.",
+      "rules_secondary": ""
+    }
+  ],
+  "trend": [
+    {
+      "asof_utc": "2026-11-25T14:00:00+00:00",
+      "mean_reported_bucket_pct": 0.2395,
+      "thresholds_available": 11,
+      "thresholds_total": 11,
+      "max_candle_age_hours": 9.0,
+      "threshold_rows": [
+        {
+          "ticker": "KXCPICORE-26NOV-T0.1",
+          "strike": 0.1,
+          "yes_bid": 0.86,
+          "yes_ask": 0.87,
+          "candle_end_utc": "2026-11-25T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T1.0",
+          "strike": 1.0,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-11-25T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.5",
+          "strike": 0.5,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-11-25T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.3",
+          "strike": 0.3,
+          "yes_bid": 0.09,
+          "yes_ask": 0.1,
+          "candle_end_utc": "2026-11-25T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.0",
+          "strike": 0.0,
+          "yes_bid": 0.94,
+          "yes_ask": 0.95,
+          "candle_end_utc": "2026-11-25T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.8",
+          "strike": 0.8,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-11-25T05:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.9",
+          "strike": 0.9,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-11-25T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.7",
+          "strike": 0.7,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-11-25T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.6",
+          "strike": 0.6,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-11-25T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.4",
+          "strike": 0.4,
+          "yes_bid": 0.01,
+          "yes_ask": 0.02,
+          "candle_end_utc": "2026-11-25T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.2",
+          "strike": 0.2,
+          "yes_bid": 0.44,
+          "yes_ask": 0.45,
+          "candle_end_utc": "2026-11-25T13:00:00+00:00"
+        }
+      ],
+      "exact_rows": [
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.0",
+          "strike": 0.0,
+          "yes_bid": 0.03,
+          "yes_ask": 0.04,
+          "candle_end_utc": "2026-11-25T12:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.1",
+          "strike": 0.1,
+          "yes_bid": 0.05,
+          "yes_ask": 0.14,
+          "candle_end_utc": "2026-11-25T12:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T-0.1",
+          "strike": -0.1,
+          "yes_bid": 0.0,
+          "yes_ask": 0.1,
+          "candle_end_utc": "2026-11-24T15:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.4",
+          "strike": 0.4,
+          "yes_bid": 0.01,
+          "yes_ask": 0.09,
+          "candle_end_utc": "2026-11-25T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.3",
+          "strike": 0.3,
+          "yes_bid": 0.33,
+          "yes_ask": 0.36,
+          "candle_end_utc": "2026-11-25T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.2",
+          "strike": 0.2,
+          "yes_bid": 0.41,
+          "yes_ask": 0.42,
+          "candle_end_utc": "2026-11-25T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "asof_utc": "2026-12-02T14:00:00+00:00",
+      "mean_reported_bucket_pct": 0.244,
+      "thresholds_available": 11,
+      "thresholds_total": 11,
+      "max_candle_age_hours": 8.0,
+      "threshold_rows": [
+        {
+          "ticker": "KXCPICORE-26NOV-T0.1",
+          "strike": 0.1,
+          "yes_bid": 0.86,
+          "yes_ask": 0.87,
+          "candle_end_utc": "2026-12-02T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T1.0",
+          "strike": 1.0,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-02T11:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.5",
+          "strike": 0.5,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-02T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.3",
+          "strike": 0.3,
+          "yes_bid": 0.09,
+          "yes_ask": 0.1,
+          "candle_end_utc": "2026-12-02T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.0",
+          "strike": 0.0,
+          "yes_bid": 0.94,
+          "yes_ask": 0.98,
+          "candle_end_utc": "2026-12-02T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.8",
+          "strike": 0.8,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-02T06:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.9",
+          "strike": 0.9,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-02T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.7",
+          "strike": 0.7,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-02T06:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.6",
+          "strike": 0.6,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-02T11:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.4",
+          "strike": 0.4,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-02T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.2",
+          "strike": 0.2,
+          "yes_bid": 0.47,
+          "yes_ask": 0.5,
+          "candle_end_utc": "2026-12-02T14:00:00+00:00"
+        }
+      ],
+      "exact_rows": [
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.0",
+          "strike": 0.0,
+          "yes_bid": 0.03,
+          "yes_ask": 0.06,
+          "candle_end_utc": "2026-12-02T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.1",
+          "strike": 0.1,
+          "yes_bid": 0.07,
+          "yes_ask": 0.12,
+          "candle_end_utc": "2026-12-02T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T-0.1",
+          "strike": -0.1,
+          "yes_bid": 0.0,
+          "yes_ask": 0.09,
+          "candle_end_utc": "2026-12-02T11:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.4",
+          "strike": 0.4,
+          "yes_bid": 0.06,
+          "yes_ask": 0.07,
+          "candle_end_utc": "2026-12-02T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.3",
+          "strike": 0.3,
+          "yes_bid": 0.38,
+          "yes_ask": 0.39,
+          "candle_end_utc": "2026-12-02T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.2",
+          "strike": 0.2,
+          "yes_bid": 0.38,
+          "yes_ask": 0.41,
+          "candle_end_utc": "2026-12-02T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "asof_utc": "2026-12-04T14:00:00+00:00",
+      "mean_reported_bucket_pct": 0.2425,
+      "thresholds_available": 11,
+      "thresholds_total": 11,
+      "max_candle_age_hours": 27.0,
+      "threshold_rows": [
+        {
+          "ticker": "KXCPICORE-26NOV-T0.1",
+          "strike": 0.1,
+          "yes_bid": 0.83,
+          "yes_ask": 0.84,
+          "candle_end_utc": "2026-12-04T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T1.0",
+          "strike": 1.0,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-03T21:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.5",
+          "strike": 0.5,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-03T23:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.3",
+          "strike": 0.3,
+          "yes_bid": 0.09,
+          "yes_ask": 0.1,
+          "candle_end_utc": "2026-12-04T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.0",
+          "strike": 0.0,
+          "yes_bid": 0.95,
+          "yes_ask": 0.96,
+          "candle_end_utc": "2026-12-04T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.8",
+          "strike": 0.8,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-03T11:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.9",
+          "strike": 0.9,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-03T11:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.7",
+          "strike": 0.7,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-03T11:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.6",
+          "strike": 0.6,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-03T23:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.4",
+          "strike": 0.4,
+          "yes_bid": 0.01,
+          "yes_ask": 0.02,
+          "candle_end_utc": "2026-12-04T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.2",
+          "strike": 0.2,
+          "yes_bid": 0.49,
+          "yes_ask": 0.5,
+          "candle_end_utc": "2026-12-04T14:00:00+00:00"
+        }
+      ],
+      "exact_rows": [
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.0",
+          "strike": 0.0,
+          "yes_bid": 0.03,
+          "yes_ask": 0.04,
+          "candle_end_utc": "2026-12-04T12:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.1",
+          "strike": 0.1,
+          "yes_bid": 0.09,
+          "yes_ask": 0.12,
+          "candle_end_utc": "2026-12-04T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T-0.1",
+          "strike": -0.1,
+          "yes_bid": 0.0,
+          "yes_ask": 0.09,
+          "candle_end_utc": "2026-12-04T11:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.4",
+          "strike": 0.4,
+          "yes_bid": 0.06,
+          "yes_ask": 0.1,
+          "candle_end_utc": "2026-12-04T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.3",
+          "strike": 0.3,
+          "yes_bid": 0.38,
+          "yes_ask": 0.39,
+          "candle_end_utc": "2026-12-04T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.2",
+          "strike": 0.2,
+          "yes_bid": 0.35,
+          "yes_ask": 0.37,
+          "candle_end_utc": "2026-12-04T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "asof_utc": "2026-12-07T14:00:00+00:00",
+      "mean_reported_bucket_pct": 0.2405,
+      "thresholds_available": 11,
+      "thresholds_total": 11,
+      "max_candle_age_hours": 47.0,
+      "threshold_rows": [
+        {
+          "ticker": "KXCPICORE-26NOV-T0.1",
+          "strike": 0.1,
+          "yes_bid": 0.83,
+          "yes_ask": 0.84,
+          "candle_end_utc": "2026-12-07T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T1.0",
+          "strike": 1.0,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-05T15:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.5",
+          "strike": 0.5,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-05T15:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.3",
+          "strike": 0.3,
+          "yes_bid": 0.09,
+          "yes_ask": 0.1,
+          "candle_end_utc": "2026-12-07T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.0",
+          "strike": 0.0,
+          "yes_bid": 0.96,
+          "yes_ask": 0.97,
+          "candle_end_utc": "2026-12-07T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.8",
+          "strike": 0.8,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-05T15:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.9",
+          "strike": 0.9,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-07T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.7",
+          "strike": 0.7,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-05T15:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.6",
+          "strike": 0.6,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-05T15:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.4",
+          "strike": 0.4,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-07T04:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.2",
+          "strike": 0.2,
+          "yes_bid": 0.47,
+          "yes_ask": 0.48,
+          "candle_end_utc": "2026-12-07T14:00:00+00:00"
+        }
+      ],
+      "exact_rows": [
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.0",
+          "strike": 0.0,
+          "yes_bid": 0.02,
+          "yes_ask": 0.03,
+          "candle_end_utc": "2026-12-07T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.1",
+          "strike": 0.1,
+          "yes_bid": 0.11,
+          "yes_ask": 0.12,
+          "candle_end_utc": "2026-12-07T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T-0.1",
+          "strike": -0.1,
+          "yes_bid": 0.0,
+          "yes_ask": 0.05,
+          "candle_end_utc": "2026-12-07T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.4",
+          "strike": 0.4,
+          "yes_bid": 0.07,
+          "yes_ask": 0.09,
+          "candle_end_utc": "2026-12-07T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.3",
+          "strike": 0.3,
+          "yes_bid": 0.38,
+          "yes_ask": 0.39,
+          "candle_end_utc": "2026-12-07T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.2",
+          "strike": 0.2,
+          "yes_bid": 0.37,
+          "yes_ask": 0.4,
+          "candle_end_utc": "2026-12-07T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "asof_utc": "2026-12-08T14:00:00+00:00",
+      "mean_reported_bucket_pct": 0.2385,
+      "thresholds_available": 11,
+      "thresholds_total": 11,
+      "max_candle_age_hours": 20.0,
+      "threshold_rows": [
+        {
+          "ticker": "KXCPICORE-26NOV-T0.1",
+          "strike": 0.1,
+          "yes_bid": 0.82,
+          "yes_ask": 0.83,
+          "candle_end_utc": "2026-12-08T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T1.0",
+          "strike": 1.0,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-07T20:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.5",
+          "strike": 0.5,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-07T18:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.3",
+          "strike": 0.3,
+          "yes_bid": 0.08,
+          "yes_ask": 0.09,
+          "candle_end_utc": "2026-12-08T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.0",
+          "strike": 0.0,
+          "yes_bid": 0.96,
+          "yes_ask": 0.97,
+          "candle_end_utc": "2026-12-08T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.8",
+          "strike": 0.8,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-07T20:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.9",
+          "strike": 0.9,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-08T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.7",
+          "strike": 0.7,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-07T18:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.6",
+          "strike": 0.6,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-07T18:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.4",
+          "strike": 0.4,
+          "yes_bid": 0.0,
+          "yes_ask": 0.01,
+          "candle_end_utc": "2026-12-08T07:00:00+00:00"
+        },
+        {
+          "ticker": "KXCPICORE-26NOV-T0.2",
+          "strike": 0.2,
+          "yes_bid": 0.47,
+          "yes_ask": 0.48,
+          "candle_end_utc": "2026-12-08T14:00:00+00:00"
+        }
+      ],
+      "exact_rows": [
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.0",
+          "strike": 0.0,
+          "yes_bid": 0.01,
+          "yes_ask": 0.03,
+          "candle_end_utc": "2026-12-08T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.1",
+          "strike": 0.1,
+          "yes_bid": 0.11,
+          "yes_ask": 0.15,
+          "candle_end_utc": "2026-12-08T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T-0.1",
+          "strike": -0.1,
+          "yes_bid": 0.0,
+          "yes_ask": 0.05,
+          "candle_end_utc": "2026-12-08T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.4",
+          "strike": 0.4,
+          "yes_bid": 0.05,
+          "yes_ask": 0.08,
+          "candle_end_utc": "2026-12-08T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.3",
+          "strike": 0.3,
+          "yes_bid": 0.33,
+          "yes_ask": 0.37,
+          "candle_end_utc": "2026-12-08T14:00:00+00:00"
+        },
+        {
+          "ticker": "KXECONSTATCPICORE-26NOV-T0.2",
+          "strike": 0.2,
+          "yes_bid": 0.4,
+          "yes_ask": 0.42,
+          "candle_end_utc": "2026-12-08T14:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "errors": {},
+  "method": "Mean of single-decimal reported settlement buckets inferred from monotone bid/ask midpoint threshold ladder; terminal tails assigned nearest outside bucket. It is not an unrounded CPI point forecast."
+}
