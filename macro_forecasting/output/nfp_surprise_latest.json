@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T23:13:13.493727+00:00",
+  "generated_at_utc": "2026-12-10T23:27:58.422322+00:00",
   "target_month": "2026-12",
   "threshold_k": 75.0,
   "house_forecast_k": 62.666666666666664,
@@ -95,20 +95,20 @@
         "bias": 6.1135028407306535
       },
       {
-        "feature": "weather_prev",
-        "model": "ols",
-        "rows": 32.0,
-        "mae": 41.38500828456015,
-        "rmse": 48.28853732985344,
-        "bias": 5.085178485400585
-      },
-      {
         "feature": "same_month_hist_abs_gap",
         "model": "ols",
         "rows": 32.0,
         "mae": 41.379971752597534,
         "rmse": 48.2916418381547,
         "bias": 5.823151109894417
+      },
+      {
+        "feature": "weather_prev",
+        "model": "ols",
+        "rows": 32.0,
+        "mae": 41.405806673968634,
+        "rmse": 48.301295634776274,
+        "bias": 5.072764243337216
       },
       {
         "feature": "is_december",
@@ -308,9 +308,23 @@
           "construction_prev"
         ],
         "rows": 32.0,
-        "mae": 44.26398079946977,
-        "rmse": 56.15089141905629,
-        "bias": 13.792485256240308
+        "mae": 44.1922027885152,
+        "rmse": 56.09466911469061,
+        "bias": 13.79988614391366
+      },
+      {
+        "name": "claims_event_core",
+        "model": "hgb",
+        "features": [
+          "claims_vol_3m_k",
+          "claims_vol_6m_k",
+          "claims_delta_k",
+          "biz_days_dev"
+        ],
+        "rows": 32.0,
+        "mae": 46.69353110713543,
+        "rmse": 57.04811046330779,
+        "bias": 2.607950659456616
       },
       {
         "name": "econ_defensible",
@@ -328,37 +342,9 @@
           "temphelp_prev"
         ],
         "rows": 32.0,
-        "mae": 47.23991192764898,
-        "rmse": 56.2899578449757,
-        "bias": 13.670671221285431
-      },
-      {
-        "name": "claims_event_core",
-        "model": "hgb",
-        "features": [
-          "claims_vol_3m_k",
-          "claims_vol_6m_k",
-          "claims_delta_k",
-          "biz_days_dev"
-        ],
-        "rows": 32.0,
-        "mae": 46.69353110713543,
-        "rmse": 57.04811046330779,
-        "bias": 2.607950659456616
-      },
-      {
-        "name": "weather_strike_core",
-        "model": "hgb",
-        "features": [
-          "weather_abs_prev",
-          "strike_workers",
-          "strike_workers_prev",
-          "construction_prev"
-        ],
-        "rows": 32.0,
-        "mae": 48.755956563717326,
-        "rmse": 58.552235517913246,
-        "bias": 19.763391938238996
+        "mae": 47.28273051654707,
+        "rmse": 57.17023276211807,
+        "bias": 13.4539159308318
       },
       {
         "name": "recurrence_core",
@@ -373,6 +359,20 @@
         "mae": 49.246558912155876,
         "rmse": 59.6302492769552,
         "bias": 3.9767417585901663
+      },
+      {
+        "name": "weather_strike_core",
+        "model": "hgb",
+        "features": [
+          "weather_abs_prev",
+          "strike_workers",
+          "strike_workers_prev",
+          "construction_prev"
+        ],
+        "rows": 32.0,
+        "mae": 50.88636380375525,
+        "rmse": 61.89456141237643,
+        "bias": 23.00317567652995
       },
       {
         "name": "econ_defensible",
@@ -390,9 +390,9 @@
           "temphelp_prev"
         ],
         "rows": 32.0,
-        "mae": 50.41904765239898,
-        "rmse": 64.91312579430894,
-        "bias": 11.767066043008763
+        "mae": 50.345067356516694,
+        "rmse": 64.84823107906958,
+        "bias": 11.781426980365325
       }
     ],
     "econ_classification_sets": [
@@ -423,7 +423,7 @@
         ],
         "rows": 32.0,
         "accuracy": 0.375,
-        "brier": 0.33232154666423014,
+        "brier": 0.3321740320284019,
         "precision": 0.3333333333333333,
         "recall": 0.1111111111111111,
         "base_rate": 0.5625
@@ -461,7 +461,7 @@
         ],
         "rows": 32.0,
         "accuracy": 0.40625,
-        "brier": 0.39938079724036035,
+        "brier": 0.3985465429088524,
         "precision": 0.45454545454545453,
         "recall": 0.2777777777777778,
         "base_rate": 0.5625
@@ -483,7 +483,7 @@
         ],
         "rows": 32.0,
         "accuracy": 0.4375,
-        "brier": 0.4190728371981365,
+        "brier": 0.4181848233710989,
         "precision": 0.5,
         "recall": 0.5,
         "base_rate": 0.5625
@@ -499,7 +499,7 @@
         ],
         "rows": 32.0,
         "accuracy": 0.34375,
-        "brier": 0.4595271168636913,
+        "brier": 0.4731189085123755,
         "precision": 0.36363636363636365,
         "recall": 0.2222222222222222,
         "base_rate": 0.5625
@@ -527,14 +527,14 @@
       "ma12": 78.08333333333333,
       "mean_reversion_3m": -15.416666666666664,
       "payroll_momentum_12": -5.833333333333333,
-      "claims_delta_k": -1.75,
-      "claims_accel_k": 1.25,
+      "claims_delta_k": -4.0,
+      "claims_accel_k": -1.0,
       "claims_vol_3m_k": 2.9474565306378993,
       "claims_vol_6m_k": 9.539937980231667,
       "biz_days": 22.0,
       "biz_days_dev": 0.0,
-      "weather_prev": null,
-      "weather_abs_prev": null,
+      "weather_prev": -2.2294476192331345,
+      "weather_abs_prev": 2.2294476192331345,
       "strike_workers": 0.0,
       "strike_workers_prev": 0.0,
       "temphelp_prev": 11.299999999999727,

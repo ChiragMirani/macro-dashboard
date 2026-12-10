@@ -1,0 +1,59 @@
+{
+  "core_cpi_mom_pct": 0.24477787584584743,
+  "core_pce_forecast_pct": 0.28751025346898496,
+  "pce_minus_cpi_bp": 4.273237762313752,
+  "residual_cpi_weight_pct": 16.78,
+  "residual_pce_weight_pct": 29.99,
+  "residual_assumed_mom_pct": 0.630562031902812,
+  "bridge_changes": [
+    {
+      "component": "Shelter",
+      "cpi_bp": 15.611201513060173,
+      "pce_bp": 8.749231059683215,
+      "change_bp": -6.8619704533769585
+    },
+    {
+      "component": "Healthcare",
+      "cpi_bp": -0.28657114036013664,
+      "pce_bp": 2.357427210315163,
+      "change_bp": 2.6439983506752998
+    },
+    {
+      "component": "Financial services",
+      "cpi_bp": 0,
+      "pce_bp": 0.6449369817517601,
+      "change_bp": 0.6449369817517601
+    },
+    {
+      "component": "Air transportation",
+      "cpi_bp": -0.00025280368422253563,
+      "pce_bp": 0.8750873310595877,
+      "change_bp": 0.8753401347438102
+    },
+    {
+      "component": "Food services",
+      "cpi_bp": 0.0,
+      "pce_bp": 2.1291006610951513,
+      "change_bp": 2.1291006610951513
+    },
+    {
+      "component": "Other mapped goods/services",
+      "cpi_bp": -1.4274208797602579,
+      "pce_bp": -1.915313233771716,
+      "change_bp": -0.48789235401145814
+    },
+    {
+      "component": "Residual mapping",
+      "cpi_bp": 10.580830895329186,
+      "pce_bp": 18.91055533676533,
+      "change_bp": 8.329724441436145
+    },
+    {
+      "component": "Formula adjustment",
+      "cpi_bp": 0,
+      "pce_bp": -3,
+      "change_bp": -3
+    }
+  ],
+  "interpretation": "Most of the upward wedge comes from applying the inferred CPI residual monthly rate to a larger PCE residual basket; it is not separately measured November PCE inflation. Frozen forecast unchanged."
+}

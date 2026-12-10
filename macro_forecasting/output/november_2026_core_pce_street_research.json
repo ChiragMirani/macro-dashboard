@@ -1,0 +1,313 @@
+{
+  "research_date": "2026-12-10",
+  "target_month": "2026-11",
+  "forecast_unchanged": true,
+  "model_mom_pct": 0.28751025346898496,
+  "banks": [
+    {
+      "forecaster": "Goldman Sachs",
+      "mom_pct": 0.18,
+      "yoy_pct": null,
+      "date_label": "Pre-CPI week-ahead / Dec. 10 preview",
+      "stage": "pre-CPI",
+      "source_type": "Public reporting of bank preview",
+      "source_url": "https://pro.thestreet.com/uncategorized/november-cpi-preview-will-core-clear-the-bar-for-a-january-hike",
+      "corroborating_url": "https://survivalnomics.org/key-events-this-week-fed-cpi-china-trade-and-central-banks-galore/"
+    },
+    {
+      "forecaster": "JPMorgan",
+      "mom_pct": 0.21,
+      "yoy_pct": 3.32,
+      "date_label": "December 10, before 08:30 ET",
+      "stage": "pre-CPI",
+      "source_type": "Public reporting of bank preview",
+      "source_url": "https://www.tickmill.com/blog/institutional-insights-jp-morgan-trading-us-cpi",
+      "corroborating_url": "https://pro.thestreet.com/uncategorized/november-cpi-preview-will-core-clear-the-bar-for-a-january-hike"
+    },
+    {
+      "forecaster": "Barclays",
+      "mom_pct": 0.23,
+      "yoy_pct": 3.3,
+      "date_label": "Week ahead: December 7\u201311",
+      "stage": "pre-CPI",
+      "source_type": "Newsquawk research PDF, US CPI section",
+      "source_url": "https://www.newsquawk.com/content/research_sheets/production/original/000/042/823/Week_in_Focus__December_7_11th_2026___Highlights_Include__FOMC__US_CPI__RBA__RBNZ__SNB__BoC_and_UK_GDP__1_.pdf"
+    },
+    {
+      "forecaster": "Deutsche Bank",
+      "mom_pct": 0.23,
+      "yoy_pct": 3.34,
+      "date_label": "December 4",
+      "stage": "pre-CPI",
+      "source_type": "Original bank PDF, page 3",
+      "source_url": "https://assets.realclear.com/files/2026/12/2969_week_ahead_-_dec_7.pdf"
+    },
+    {
+      "forecaster": "Bank of America",
+      "mom_pct": 0.25,
+      "yoy_pct": 3.4,
+      "date_label": "December 10, 06:30 ET preview",
+      "stage": "pre-CPI",
+      "source_type": "TheStreet indexed preview; full page unavailable",
+      "source_url": "https://pro.thestreet.com/uncategorized/november-cpi-preview-will-core-clear-the-bar-for-a-january-hike"
+    }
+  ],
+  "bank_sample_size": 5,
+  "bank_sample_median_pct": 0.23,
+  "bank_sample_mean_pct": 0.22,
+  "model_above_sample_median_bp": 5.751025346898494,
+  "interpretation": "All verified bank estimates in this table are pre-CPI; this is a dated public sample, not a current post-CPI street consensus.",
+  "post_cpi_bank_updates_verified": false,
+  "other_benchmarks": [
+    {
+      "source": "Cleveland Fed",
+      "as_of": "2026-12-10",
+      "mom_pct": 0.25,
+      "yoy_pct": 3.36,
+      "stage": "post-CPI",
+      "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+    }
+  ],
+  "excluded_or_not_verified": [
+    {
+      "item": "Updated post-CPI forecasts from the named banks",
+      "reason": "No independently verified public post-CPI numerical revision found in this search."
+    },
+    {
+      "item": "Nomura 0.247%",
+      "reason": "Only a secondary research-summary attribution found; excluded from the verified bank sample."
+    },
+    {
+      "item": "Consensus Economics annual core PCE forecasts",
+      "reason": "Calendar-year target, not November monthly inflation."
+    },
+    {
+      "item": "Barclays October core PCE 0.21%",
+      "reason": "Wrong reference month for this forecast."
+    },
+    {
+      "item": "User macro-dashboard 0.282% November display",
+      "reason": "Internal/stale display, not an independent street forecast."
+    }
+  ],
+  "bridge_coverage": {
+    "cpi_mapped_weight_pct": 52.7,
+    "ppi_ces_proxy_weight_pct": 17.31,
+    "residual_weight_pct": 29.99,
+    "residual_contribution_bp": 18.91055533676533,
+    "residual_assumed_mom_pct": 0.630562031902812,
+    "cpi_input_lines": 12,
+    "ppi_ces_input_lines": 8,
+    "dedicated_software_forecast": false,
+    "weights_vintage": "2026-05",
+    "component_rows": [
+      {
+        "component": "Rent",
+        "series_id": "CUSR0000SEHA",
+        "treatment": "November CPI actual",
+        "source_data_month": "2026-11",
+        "modeled_mom_pct": 0.21668952467890357,
+        "core_pce_proxy_weight_pct": 4.5,
+        "pce_contribution_bp": 0.975102861055066
+      },
+      {
+        "component": "OER",
+        "series_id": "CUSR0000SEHC",
+        "treatment": "November CPI actual",
+        "source_data_month": "2026-11",
+        "modeled_mom_pct": 0.2596896708433327,
+        "core_pce_proxy_weight_pct": 13.5,
+        "pce_contribution_bp": 3.5058105563849917
+      },
+      {
+        "component": "Lodging",
+        "series_id": "CUSR0000SEHB",
+        "treatment": "November CPI actual",
+        "source_data_month": "2026-11",
+        "modeled_mom_pct": 4.268317642243158,
+        "core_pce_proxy_weight_pct": 1.0,
+        "pce_contribution_bp": 4.268317642243158
+      },
+      {
+        "component": "Used Cars",
+        "series_id": "CUSR0000SETA02",
+        "treatment": "November CPI actual",
+        "source_data_month": "2026-11",
+        "modeled_mom_pct": -1.5665810854367357,
+        "core_pce_proxy_weight_pct": 3.2,
+        "pce_contribution_bp": -5.013059473397554
+      },
+      {
+        "component": "New Vehicles",
+        "series_id": "CUSR0000SETA01",
+        "treatment": "November CPI actual",
+        "source_data_month": "2026-11",
+        "modeled_mom_pct": 0.217313977012501,
+        "core_pce_proxy_weight_pct": 4.2,
+        "pce_contribution_bp": 0.9127187034525042
+      },
+      {
+        "component": "Med Svcs OOP",
+        "series_id": "CUSR0000SAM2",
+        "treatment": "November CPI actual",
+        "source_data_month": "2026-11",
+        "modeled_mom_pct": -0.12063276678020429,
+        "core_pce_proxy_weight_pct": 4.8,
+        "pce_contribution_bp": -0.5790372805449806
+      },
+      {
+        "component": "Med Goods OOP",
+        "series_id": "CUSR0000SAM1",
+        "treatment": "November CPI actual",
+        "source_data_month": "2026-11",
+        "modeled_mom_pct": 0.390685774543198,
+        "core_pce_proxy_weight_pct": 1.5,
+        "pce_contribution_bp": 0.586028661814797
+      },
+      {
+        "component": "Apparel",
+        "series_id": "CUSR0000SAA",
+        "treatment": "November CPI actual",
+        "source_data_month": "2026-11",
+        "modeled_mom_pct": -0.08249078366244778,
+        "core_pce_proxy_weight_pct": 3.0,
+        "pce_contribution_bp": -0.24747235098734333
+      },
+      {
+        "component": "Recreation",
+        "series_id": "CUSR0000SAR",
+        "treatment": "November CPI actual",
+        "source_data_month": "2026-11",
+        "modeled_mom_pct": 0.09243651786201568,
+        "core_pce_proxy_weight_pct": 5.0,
+        "pce_contribution_bp": 0.4621825893100784
+      },
+      {
+        "component": "Edu/Comm",
+        "series_id": "CUSR0000SAE",
+        "treatment": "November CPI actual",
+        "source_data_month": "2026-11",
+        "modeled_mom_pct": 0.3582395087001089,
+        "core_pce_proxy_weight_pct": 5.5,
+        "pce_contribution_bp": 1.970317297850599
+      },
+      {
+        "component": "Airfares CPI",
+        "series_id": "CUSR0000SETG01",
+        "treatment": "CPI removed / replaced by PPI",
+        "source_data_month": "2026-11",
+        "modeled_mom_pct": -0.00030458275207534413,
+        "core_pce_proxy_weight_pct": 0.0,
+        "pce_contribution_bp": 0.0
+      },
+      {
+        "component": "Food Svcs",
+        "series_id": "CUSR0000SEFV",
+        "treatment": "November CPI actual",
+        "source_data_month": "2026-11",
+        "modeled_mom_pct": 0.3275539478607925,
+        "core_pce_proxy_weight_pct": 6.5,
+        "pce_contribution_bp": 2.1291006610951513
+      },
+      {
+        "component": "Portfolio Mgmt",
+        "series_id": "CES5552390003",
+        "treatment": "CES AHE proxy; November forecast",
+        "source_data_month": "2026-10",
+        "modeled_mom_pct": 0.18566056101842696,
+        "core_pce_proxy_weight_pct": 1.96,
+        "pce_contribution_bp": 0.3638946995961168
+      },
+      {
+        "component": "Hospitals",
+        "series_id": "PCU622110622110",
+        "treatment": "Causal SA forecast; November forecast",
+        "source_data_month": "2026-10",
+        "modeled_mom_pct": 0.3042383419277163,
+        "core_pce_proxy_weight_pct": 6.0,
+        "pce_contribution_bp": 1.8254300515662978
+      },
+      {
+        "component": "Physicians",
+        "series_id": "WPU511101",
+        "treatment": "Causal SA forecast; November forecast",
+        "source_data_month": "2026-10",
+        "modeled_mom_pct": 0.09205408690222379,
+        "core_pce_proxy_weight_pct": 3.5,
+        "pce_contribution_bp": 0.32218930415778324
+      },
+      {
+        "component": "Nursing",
+        "series_id": "PCU6231106231101",
+        "treatment": "Causal SA forecast; November forecast",
+        "source_data_month": "2026-10",
+        "modeled_mom_pct": 0.17843831649775443,
+        "core_pce_proxy_weight_pct": 1.0,
+        "pce_contribution_bp": 0.17843831649775443
+      },
+      {
+        "component": "Home Health",
+        "series_id": "PCU621610621610",
+        "treatment": "Causal SA forecast; November forecast",
+        "source_data_month": "2026-10",
+        "modeled_mom_pct": 0.04875631364702204,
+        "core_pce_proxy_weight_pct": 0.5,
+        "pce_contribution_bp": 0.02437815682351102
+      },
+      {
+        "component": "Banking",
+        "series_id": "WPU39",
+        "treatment": "Causal SA forecast; November forecast",
+        "source_data_month": "2026-10",
+        "modeled_mom_pct": 0.060010289966751514,
+        "core_pce_proxy_weight_pct": 2.0,
+        "pce_contribution_bp": 0.12002057993350303
+      },
+      {
+        "component": "Insurance",
+        "series_id": "WPU4111",
+        "treatment": "Causal SA forecast; November forecast",
+        "source_data_month": "2026-10",
+        "modeled_mom_pct": 0.10734780148142685,
+        "core_pce_proxy_weight_pct": 1.5,
+        "pce_contribution_bp": 0.16102170222214027
+      },
+      {
+        "component": "Airlines PPI",
+        "series_id": "PCU481111481111",
+        "treatment": "Causal SA forecast; November forecast",
+        "source_data_month": "2026-10",
+        "modeled_mom_pct": 1.0295145071289267,
+        "core_pce_proxy_weight_pct": 0.85,
+        "pce_contribution_bp": 0.8750873310595877
+      },
+      {
+        "component": "Residual mapping",
+        "series_id": null,
+        "treatment": "Model assumption",
+        "source_data_month": null,
+        "modeled_mom_pct": 0.630562031902812,
+        "core_pce_proxy_weight_pct": 29.99,
+        "pce_contribution_bp": 18.91055533676533
+      },
+      {
+        "component": "Fisher / formula adjustment",
+        "series_id": null,
+        "treatment": "Model assumption",
+        "source_data_month": null,
+        "modeled_mom_pct": null,
+        "core_pce_proxy_weight_pct": null,
+        "pce_contribution_bp": -3.0
+      },
+      {
+        "component": "Historical calibration",
+        "series_id": null,
+        "treatment": "Model assumption",
+        "source_data_month": null,
+        "modeled_mom_pct": null,
+        "core_pce_proxy_weight_pct": null,
+        "pce_contribution_bp": 0.0
+      }
+    ]
+  }
+}

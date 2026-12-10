@@ -1,0 +1,98 @@
+{
+  "dashboard_snapshots_recovered": 352,
+  "archive": "kalshi_git_core_cpi_archive.json",
+  "october_reconstruction": {
+    "cutoff_utc": "2026-11-09T21:00:00Z",
+    "mean_reported_outcome_pct": 0.22700000000000004,
+    "max_candle_age_hours": 1.0,
+    "quotes": [
+      {
+        "ticker": "KXCPICORE-26OCT-T0.3",
+        "strike": 0.3,
+        "yes_bid": 0.05,
+        "yes_ask": 0.06
+      },
+      {
+        "ticker": "KXCPICORE-26OCT-T0.0",
+        "strike": 0,
+        "yes_bid": 0.98,
+        "yes_ask": 0.99
+      },
+      {
+        "ticker": "KXCPICORE-26OCT-T0.9",
+        "strike": 0.9,
+        "yes_bid": 0.0,
+        "yes_ask": 0.01
+      },
+      {
+        "ticker": "KXCPICORE-26OCT-T0.7",
+        "strike": 0.7,
+        "yes_bid": 0.0,
+        "yes_ask": 0.01
+      },
+      {
+        "ticker": "KXCPICORE-26OCT-T0.6",
+        "strike": 0.6,
+        "yes_bid": 0.0,
+        "yes_ask": 0.01
+      },
+      {
+        "ticker": "KXCPICORE-26OCT-T0.1",
+        "strike": 0.1,
+        "yes_bid": 0.79,
+        "yes_ask": 0.81
+      },
+      {
+        "ticker": "KXCPICORE-26OCT-T0.2",
+        "strike": 0.2,
+        "yes_bid": 0.39,
+        "yes_ask": 0.4
+      },
+      {
+        "ticker": "KXCPICORE-26OCT-T0.4",
+        "strike": 0.4,
+        "yes_bid": 0.0,
+        "yes_ask": 0.01
+      },
+      {
+        "ticker": "KXCPICORE-26OCT-T0.5",
+        "strike": 0.5,
+        "yes_bid": 0.0,
+        "yes_ask": 0.01
+      },
+      {
+        "ticker": "KXCPICORE-26OCT-T0.8",
+        "strike": 0.8,
+        "yes_bid": 0.0,
+        "yes_ask": 0.01
+      },
+      {
+        "ticker": "KXCPICORE-26OCT-T1.0",
+        "strike": 1,
+        "yes_bid": 0.0,
+        "yes_ask": 0.01
+      }
+    ]
+  },
+  "findings": [
+    "SQLite contains April, May and June core CPI first-seen forecast pairs; it does not update to final forecasts.",
+    "Git retains 352 core CPI dashboard displays, including October, but some release dates are rolling placeholders. Display values must be matched to original event tickers.",
+    "October threshold candles recovered successfully for all 11 strikes at November 9 2026 21:00 UTC; maximum candle age one hour.",
+    "October reported-outcome mean 0.2270 percent differs from later app display 0.199 percent; different time and method require reconciliation.",
+    "Kalshi contracts settle on one-decimal reported BLS changes, not unrounded index-derived changes.",
+    "Older markets and candles move to historical endpoints; current cutoff retrieved December 10 is October 11 2026 UTC."
+  ],
+  "recommended_protocol": [
+    "Resolve target using event ticker, contract rules and official BLS release calendar; reject placeholder dates.",
+    "Archive raw bid/ask quotes, volume, timestamp, event rules and API response at seven days, previous day 16:00 ET, and final available pre-close minute.",
+    "Use all threshold contracts to derive a monotone survival distribution; flag crossed, wide or stale quotes and record repair and tail assumptions.",
+    "Publish mean, median and modal reported outcome separately. Compare exact-bucket distribution as a cross-check.",
+    "Evaluate house and Kalshi at the same horizon against BLS first-print vintages. Report rounded-outcome MAE separately from unrounded CPI MAE.",
+    "Score probabilities with Brier/log scores, assess calibration, and count each release once per horizon. Preserve every snapshot immutably rather than overwriting latest files."
+  ],
+  "sources": [
+    "https://docs.kalshi.com/getting_started/historical_data",
+    "https://docs.kalshi.com/api-reference/historical/get-historical-market-candlesticks",
+    "https://api.elections.kalshi.com/trade-api/v2/historical/cutoff"
+  ]
+}

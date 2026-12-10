@@ -1,0 +1,27 @@
+{
+  "coverage": "August quotes and modal only; September and November reproducible means; October snapshot not located",
+  "monthly_mean_observations": [
+    {
+      "month": "2026-09",
+      "snapshot_utc": "2026-10-04T13:16:32+00:00",
+      "mean_reported_outcome_pct": 0.2205,
+      "actual_unrounded_mom_pct": 0.3348481932704761,
+      "actual_reported_mom_pct": 0.3,
+      "actual_minus_mean_unrounded_bp": 11.43481932704761,
+      "actual_minus_mean_settlement_bp": 7.949999999999998
+    },
+    {
+      "month": "2026-11",
+      "snapshot_utc": "2026-12-09T14:59:52.143089+00:00",
+      "mean_reported_outcome_pct": 0.23249999999999998,
+      "actual_unrounded_mom_pct": 0.24477787584584743,
+      "actual_reported_mom_pct": 0.2,
+      "actual_minus_mean_unrounded_bp": 1.2277875845847441,
+      "actual_minus_mean_settlement_bp": -3.2499999999999973
+    }
+  ],
+  "n_independent_releases_with_mean": 2,
+  "mean_absolute_settlement_error_bp": 5.599999999999998,
+  "mean_absolute_unrounded_comparison_error_bp": 6.331303455816177,
+  "caution": "Snapshot lead times differ; implied means target rounded reported outcomes; two observations are insufficient for general accuracy claims. Historical rows within November are one release, not independent forecast outcomes."
+}

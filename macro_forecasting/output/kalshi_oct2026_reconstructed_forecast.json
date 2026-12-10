@@ -1,0 +1,73 @@
+{
+  "cutoff_utc": "2026-11-09T21:00:00Z",
+  "mean_reported_outcome_pct": 0.22700000000000004,
+  "max_candle_age_hours": 1.0,
+  "quotes": [
+    {
+      "ticker": "KXCPICORE-26OCT-T0.3",
+      "strike": 0.3,
+      "yes_bid": 0.05,
+      "yes_ask": 0.06
+    },
+    {
+      "ticker": "KXCPICORE-26OCT-T0.0",
+      "strike": 0,
+      "yes_bid": 0.98,
+      "yes_ask": 0.99
+    },
+    {
+      "ticker": "KXCPICORE-26OCT-T0.9",
+      "strike": 0.9,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01
+    },
+    {
+      "ticker": "KXCPICORE-26OCT-T0.7",
+      "strike": 0.7,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01
+    },
+    {
+      "ticker": "KXCPICORE-26OCT-T0.6",
+      "strike": 0.6,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01
+    },
+    {
+      "ticker": "KXCPICORE-26OCT-T0.1",
+      "strike": 0.1,
+      "yes_bid": 0.79,
+      "yes_ask": 0.81
+    },
+    {
+      "ticker": "KXCPICORE-26OCT-T0.2",
+      "strike": 0.2,
+      "yes_bid": 0.39,
+      "yes_ask": 0.4
+    },
+    {
+      "ticker": "KXCPICORE-26OCT-T0.4",
+      "strike": 0.4,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01
+    },
+    {
+      "ticker": "KXCPICORE-26OCT-T0.5",
+      "strike": 0.5,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01
+    },
+    {
+      "ticker": "KXCPICORE-26OCT-T0.8",
+      "strike": 0.8,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01
+    },
+    {
+      "ticker": "KXCPICORE-26OCT-T1.0",
+      "strike": 1,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01
+    }
+  ]
+}

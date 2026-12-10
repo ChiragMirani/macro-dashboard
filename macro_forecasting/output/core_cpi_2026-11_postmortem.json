@@ -1,0 +1,178 @@
+{
+  "target_month": "2026-11",
+  "created_at_utc": "2026-12-10T13:41:37.705415+00:00",
+  "first_print": {
+    "target_month": "2026-11",
+    "elapsed_seconds": 44.033,
+    "attempts": 73,
+    "headline_mom_sa": -0.08296886297098904,
+    "headline_yoy_nsa": 3.6770105083888227,
+    "core_mom_sa": 0.24477787584584743,
+    "core_yoy_nsa": 2.888098660815608
+  },
+  "forecast_mom": 0.2074679633582069,
+  "actual_minus_forecast_bp": 3.730991248764051,
+  "individual_component_errors": [
+    {
+      "component": "Lodging away",
+      "forecast_mom": -0.0,
+      "actual_mom": 4.268317642243158,
+      "core_share_pct": 1.7641467587605346,
+      "forecast_contribution_bp": -0.0,
+      "actual_contribution_bp": 7.529938733923674,
+      "error_contribution_bp": 7.529938733923674,
+      "integration": "diagnostic; overlaps aggregate buckets"
+    },
+    {
+      "component": "Used cars",
+      "forecast_mom": -1.4,
+      "actual_mom": -1.5665810854367357,
+      "core_share_pct": 3.383815981243267,
+      "forecast_contribution_bp": -4.7373423737405735,
+      "actual_contribution_bp": -5.30102211281425,
+      "error_contribution_bp": -0.5636797390736765,
+      "integration": "goods input; half effect through component model"
+    },
+    {
+      "component": "Apparel",
+      "forecast_mom": 0.071,
+      "actual_mom": -0.08249078366244778,
+      "core_share_pct": 3.1544262087320196,
+      "forecast_contribution_bp": 0.22396426081997337,
+      "actual_contribution_bp": -0.2602110899636684,
+      "error_contribution_bp": -0.48417535078364177,
+      "integration": "goods input; half effect through component model"
+    },
+    {
+      "component": "Airfares",
+      "forecast_mom": -0.149,
+      "actual_mom": -0.00030458275207534413,
+      "core_share_pct": 1.3370508839743995,
+      "forecast_contribution_bp": -0.19922058171218548,
+      "actual_contribution_bp": -0.0004072426379056942,
+      "error_contribution_bp": 0.19881333907427984,
+      "integration": "diagnostic; overlaps aggregate buckets"
+    }
+  ],
+  "intended_aggregate_diagnostics": [
+    {
+      "component": "Shelter",
+      "forecast_mom": 0.29082963800323225,
+      "actual_mom": 0.4081029675179648,
+      "weight": 35.238,
+      "full_error_bp": 5.237282283049422
+    },
+    {
+      "component": "Core services excluding shelter (inferred)",
+      "forecast_mom": 0.09676629623249555,
+      "actual_mom": 0.23335148982932585,
+      "weight": 24.86,
+      "full_error_bp": 4.3032861197860734
+    },
+    {
+      "component": "Core goods",
+      "forecast_mom": -0.00276308116567317,
+      "actual_mom": -0.11385806880110927,
+      "weight": 18.807,
+      "full_error_bp": -2.6479480799184416
+    }
+  ],
+  "blend_reconciliation": {
+    "direct_half_bp": -0.522413892102605,
+    "basket_residual_half_bp": 0.8070949794081281,
+    "total_bp": 3.730991248764051
+  },
+  "series_mapping_audit": {
+    "CUSR0000SA0L12E": {
+      "legacy_label": "core_goods",
+      "correct_label": "all items less food, shelter and energy"
+    },
+    "CUSR0000SACL1E": {
+      "legacy_label": "supercore",
+      "correct_label": "commodities less food and energy"
+    }
+  },
+  "pce_bridge_status": "BLS API failed; stale estimate not used",
+  "baseline": "macro_forecasting/output/core_cpi_2026-11_postmortem_baseline.json",
+  "food_energy_published_benchmark_comparison": [
+    {
+      "component": "Food",
+      "benchmark": "Wells Fargo December 4 published estimate",
+      "forecast_mom": 0.29,
+      "actual_mom": 0.48249071857575654,
+      "rate_surprise_bp": 19.249071857575657,
+      "headline_contribution_surprise_bp": 2.5884226926881984,
+      "weight_pct_all_items": 13.447
+    },
+    {
+      "component": "Food at home",
+      "benchmark": "Wells Fargo December 4 published estimate",
+      "forecast_mom": 0.3,
+      "actual_mom": 0.6479916908242345,
+      "rate_surprise_bp": 34.79916908242345,
+      "headline_contribution_surprise_bp": 2.840308180507402,
+      "weight_pct_all_items": 8.162
+    },
+    {
+      "component": "Food away from home",
+      "benchmark": "Wells Fargo December 4 published estimate",
+      "forecast_mom": 0.28,
+      "actual_mom": 0.3275539478607925,
+      "rate_surprise_bp": 4.755394786079248,
+      "headline_contribution_surprise_bp": 0.2513226144442883,
+      "weight_pct_all_items": 5.285
+    },
+    {
+      "component": "Energy",
+      "benchmark": "Wells Fargo December 4 published estimate",
+      "forecast_mom": -5.03,
+      "actual_mom": -4.558241254332051,
+      "rate_surprise_bp": 47.1758745667949,
+      "headline_contribution_surprise_bp": 3.6084826456141426,
+      "weight_pct_all_items": 7.649
+    },
+    {
+      "component": "Energy goods",
+      "benchmark": "Wells Fargo December 4 published estimate",
+      "forecast_mom": -8.98,
+      "actual_mom": -8.071058105813133,
+      "rate_surprise_bp": 90.89418941868672,
+      "headline_contribution_surprise_bp": 4.002071160104776,
+      "weight_pct_all_items": 4.403
+    },
+    {
+      "component": "Energy services",
+      "benchmark": "Wells Fargo December 4 published estimate",
+      "forecast_mom": 0.35,
+      "actual_mom": 0.18113524765157596,
+      "rate_surprise_bp": -16.8864752348424,
+      "headline_contribution_surprise_bp": -0.5479661213706359,
+      "weight_pct_all_items": 3.245
+    }
+  ],
+  "volatile_adjusted_core": [
+    {
+      "definition": "Ex used cars, airfares and lodging",
+      "excluded_categories": [
+        "Used cars",
+        "Airfares",
+        "Lodging away"
+      ],
+      "excluded_core_share": 0.06485013623978202,
+      "removed_actual_contribution_bp": 2.2285093784715184,
+      "reweighted_actual_mom": 0.2379220600711991
+    },
+    {
+      "definition": "Also excluding apparel",
+      "excluded_categories": [
+        "Used cars",
+        "Airfares",
+        "Lodging away",
+        "Apparel"
+      ],
+      "excluded_core_share": 0.0963943983271022,
+      "removed_actual_contribution_bp": 1.9682982885078502,
+      "reweighted_actual_mom": 0.2491074563327602
+    }
+  ]
+}

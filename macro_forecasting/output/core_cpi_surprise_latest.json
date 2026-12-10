@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-11-10T23:05:03.298655+00:00",
-  "target_month": "2026-11",
+  "generated_at_utc": "2026-12-10T23:11:54.417131+00:00",
+  "target_month": "2026-12",
   "threshold_pp": 0.1,
-  "house_forecast_mom": 0.23578644400408272,
-  "house_forecast_yoy": 2.9175781161872694,
+  "house_forecast_mom": 0.18828720374890318,
+  "house_forecast_yoy": 2.880998015477876,
   "ma3_mom": 0.24799842977876185,
-  "house_gap_vs_ma3": -0.012211985774679135,
+  "house_gap_vs_ma3": -0.05971122602985868,
   "consensus_proxy": {
     "source": "kalshi_implied",
-    "mom_event": "KXECONSTATCPICORE-26NOV",
-    "yoy_event": "KXECONSTATCORECPIYOY-26NOV",
-    "core_mom": 0.1971830985915493,
-    "core_yoy": 2.884710743801653
+    "mom_event": "KXECONSTATCPICORE-26DEC",
+    "yoy_event": "KXECONSTATCORECPIYOY-26DEC",
+    "core_mom": null,
+    "core_yoy": null
   },
   "baseline": {
     "regression": {
@@ -845,13 +845,13 @@
       "natgas_mom_lag1": 79.5,
       "natgas_mom_lag2": -12.85403050108932,
       "natgas_vol_3m": 46.25843165831158,
-      "days_in_month": 30.0,
-      "bizdays_total": 21.0,
-      "bizdays_p1": 7.0,
-      "bizdays_p2": 8.0,
-      "bizdays_p3": 6.0,
-      "month_mod6": 4.0,
-      "is_even_month": 0.0,
+      "days_in_month": 31.0,
+      "bizdays_total": 23.0,
+      "bizdays_p1": 8.0,
+      "bizdays_p2": 6.0,
+      "bizdays_p3": 9.0,
+      "month_mod6": 5.0,
+      "is_even_month": 1.0,
       "is_january": 0.0,
       "is_february": 0.0,
       "is_march": 0.0,
@@ -862,9 +862,9 @@
       "is_august": 0.0,
       "is_september": 0.0,
       "is_october": 0.0,
-      "is_november": 1.0,
-      "is_december": 0.0,
-      "month": 11.0
+      "is_november": 0.0,
+      "is_december": 1.0,
+      "month": 12.0
     }
   }
 }

@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-12-09T14:57:22+00:00",
-  "target_month": "2026-11",
-  "latest_actual_month": "2026-10",
-  "final_mom": 0.2074679633582069,
-  "direct_mom": 0.2552261536878995,
-  "bottomup_mom": 0.1597097730285143,
-  "core_implied_yoy": 2.8885019793363664,
-  "core_actual_yoy_at_forecast": 2.8696983820494015,
+  "generated_at_utc": "2026-12-10T23:04:06+00:00",
+  "target_month": "2026-12",
+  "latest_actual_month": "2026-11",
+  "final_mom": 0.18828720374890318,
+  "direct_mom": 0.23692224233210035,
+  "bottomup_mom": 0.139652165165706,
+  "core_implied_yoy": 2.880998015477876,
+  "core_actual_yoy_at_forecast": 2.926810112281486,
   "components": {
-    "shelter": 0.29082963800323225,
-    "core_goods": -0.00276308116567317,
-    "supercore": 0.09676629623249555,
-    "core_cpi": 0.2552261536878995
+    "shelter": 0.27478775395619137,
+    "core_goods": 0.20197767240657685,
+    "supercore": -0.09895233057939316,
+    "core_cpi": 0.23692224233210035
   },
   "uncertainty": {
     "component_rmse": {
@@ -27,418 +27,46 @@
   "model_details": {
     "shelter": {
       "selected_model": "ridge",
-      "raw_forecast": 0.29082963800323225,
-      "final_forecast": 0.29082963800323225,
-      "ensemble_forecast": 0.29082963800323225,
+      "raw_forecast": 0.27478775395619137,
+      "final_forecast": 0.27478775395619137,
+      "ensemble_forecast": 0.27478775395619137,
       "was_clipped": false,
       "gc_lo": null,
       "gc_hi": null
     },
     "core_goods": {
-      "selected_model": "bottom_up",
-      "final_forecast": -0.00276308116567317,
-      "aggregate_model_cross_check": 0.23517754376859712,
-      "remaining_goods_model": "ma6",
-      "remaining_goods_forecast": 0.2571304024411771,
-      "sleeves": [
-        {
-          "sleeve": "used_cars",
-          "weight_within_core_goods": 0.14196841601531346,
-          "forecast_mom": -1.4,
-          "contribution_to_core_goods_pp": -0.19875578242143882,
-          "contribution_to_core_cpi_bp": -4.7373423737405735
-        },
-        {
-          "sleeve": "apparel",
-          "weight_within_core_goods": 0.13234433987345137,
-          "forecast_mom": 0.071,
-          "contribution_to_core_goods_pp": 0.009396448131015046,
-          "contribution_to_core_cpi_bp": 0.22396426081997337
-        },
-        {
-          "sleeve": "remaining_core_goods",
-          "weight_within_core_goods": 0.7256872441112352,
-          "forecast_mom": 0.2571304024411771,
-          "contribution_to_core_goods_pp": 0.18659625312475062,
-          "contribution_to_core_cpi_bp": 4.44752009697381
-        }
-      ],
-      "aggregate_model_detail": {
-        "selected_model": "enet",
-        "raw_forecast": 0.23517754376859712,
-        "final_forecast": 0.23517754376859712,
-        "ensemble_forecast": 0.23517754376859712,
-        "was_clipped": false,
-        "gc_lo": null,
-        "gc_hi": null
-      }
+      "selected_model": "enet",
+      "raw_forecast": 0.20197767240657685,
+      "final_forecast": 0.20197767240657685,
+      "ensemble_forecast": 0.20197767240657685,
+      "was_clipped": false,
+      "gc_lo": null,
+      "gc_hi": null
     },
     "supercore": {
       "selected_model": "sarimax",
-      "raw_forecast": 0.09676629623249555,
-      "final_forecast": 0.09676629623249555,
-      "ensemble_forecast": 0.09676629623249555,
+      "raw_forecast": -0.09895233057939316,
+      "final_forecast": -0.09895233057939316,
+      "ensemble_forecast": -0.09895233057939316,
       "was_clipped": false,
       "gc_lo": null,
       "gc_hi": null
     },
     "core_cpi": {
       "selected_model": "enet",
-      "raw_forecast": 0.2552261536878995,
-      "final_forecast": 0.2552261536878995,
-      "ensemble_forecast": 0.2552261536878995,
+      "raw_forecast": 0.23692224233210035,
+      "final_forecast": 0.23692224233210035,
+      "ensemble_forecast": 0.23692224233210035,
       "was_clipped": false,
       "gc_lo": null,
       "gc_hi": null
     }
   },
-  "core_goods_bottom_up": {
-    "generated_at_utc": "2026-12-09T14:57:22+00:00",
-    "target_month": "2026-11",
-    "latest_actual_month": "2026-10",
-    "method": "bottom_up_used_cars_apparel_remaining_goods",
-    "weights": {
-      "source": "BLS October 2026 release; September 2026 relative importance",
-      "core_all_items": 78.905,
-      "core_goods_all_items": 18.807,
-      "used_cars_all_items": 2.67,
-      "apparel_all_items": 2.489,
-      "remaining_goods_all_items": 13.648
-    },
-    "selected_remaining_goods_model": "ma6",
-    "remaining_goods_forecast_mom": 0.2571304024411771,
-    "core_goods_forecast_mom": -0.00276308116567317,
-    "aggregate_model_cross_check_mom": 0.23517754376859712,
-    "bottom_up_minus_aggregate_bp": -23.794062493427028,
-    "sleeves": [
-      {
-        "sleeve": "used_cars",
-        "weight_within_core_goods": 0.14196841601531346,
-        "forecast_mom": -1.4,
-        "contribution_to_core_goods_pp": -0.19875578242143882,
-        "contribution_to_core_cpi_bp": -4.7373423737405735
-      },
-      {
-        "sleeve": "apparel",
-        "weight_within_core_goods": 0.13234433987345137,
-        "forecast_mom": 0.071,
-        "contribution_to_core_goods_pp": 0.009396448131015046,
-        "contribution_to_core_cpi_bp": 0.22396426081997337
-      },
-      {
-        "sleeve": "remaining_core_goods",
-        "weight_within_core_goods": 0.7256872441112352,
-        "forecast_mom": 0.2571304024411771,
-        "contribution_to_core_goods_pp": 0.18659625312475062,
-        "contribution_to_core_cpi_bp": 4.44752009697381
-      }
-    ],
-    "candidate_forecasts": {
-      "last": 0.6227799622003556,
-      "ma3": 0.39629106948577747,
-      "ma6": 0.2571304024411771,
-      "ma12": 0.26776741716149305,
-      "median3": 0.35375728723308114,
-      "median6": 0.2504325157793361,
-      "zero": 0.0,
-      "seasonal3y": 0.23109674566904528,
-      "seasonal5y_median": 0.21615543974015605,
-      "ma3_seasonal_blend": 0.3467327723407578,
-      "ma3_ma12_blend": 0.36416015640470634
-    },
-    "candidate_backtest": [
-      {
-        "model": "ma6",
-        "n_full": 140,
-        "rmse_full": 0.2589764437246458,
-        "mae_full": 0.19159765185835628,
-        "bias_full": -0.0034921010859317544,
-        "n_recent": 56,
-        "rmse_recent": 0.2662882903658462,
-        "mae_recent": 0.20428846661119726,
-        "bias_recent": -0.006419274360922117,
-        "selection_score": 1.000534673947187,
-        "selected": true
-      },
-      {
-        "model": "ma3_seasonal_blend",
-        "n_full": 140,
-        "rmse_full": 0.27129137619776644,
-        "mae_full": 0.19645062492868376,
-        "bias_full": -0.007281269894766001,
-        "n_recent": 56,
-        "rmse_recent": 0.26605120595177933,
-        "mae_recent": 0.20584186909641872,
-        "bias_recent": -0.02608633230473021,
-        "selection_score": 1.0190209307008855,
-        "selected": false
-      },
-      {
-        "model": "median6",
-        "n_full": 140,
-        "rmse_full": 0.26402892178976717,
-        "mae_full": 0.19406511228876688,
-        "bias_full": -0.006286822385228646,
-        "n_recent": 56,
-        "rmse_recent": 0.2745799364765444,
-        "mae_recent": 0.21023543241995327,
-        "bias_recent": -0.0339836913235038,
-        "selection_score": 1.0270378000911653,
-        "selected": false
-      },
-      {
-        "model": "ma3_ma12_blend",
-        "n_full": 140,
-        "rmse_full": 0.2786566448599429,
-        "mae_full": 0.20102010203944345,
-        "bias_full": -0.0031237451288625207,
-        "n_recent": 56,
-        "rmse_recent": 0.27224423959815086,
-        "mae_recent": 0.21188683980921422,
-        "bias_recent": -0.010775251930803743,
-        "selection_score": 1.0443634578653622,
-        "selected": false
-      },
-      {
-        "model": "ma3",
-        "n_full": 140,
-        "rmse_full": 0.29105998429105445,
-        "mae_full": 0.210846149361209,
-        "bias_full": -0.002646851490663865,
-        "n_recent": 56,
-        "rmse_recent": 0.27804157457527356,
-        "mae_recent": 0.21762335005221958,
-        "bias_recent": -0.009634840752930406,
-        "selection_score": 1.0765951154388433,
-        "selected": false
-      },
-      {
-        "model": "ma12",
-        "n_full": 140,
-        "rmse_full": 0.2691798754289908,
-        "mae_full": 0.194411951597812,
-        "bias_full": -0.004554426043458483,
-        "n_recent": 56,
-        "rmse_recent": 0.295683947598033,
-        "mae_recent": 0.22384368837502364,
-        "bias_recent": -0.014196485464423739,
-        "selection_score": 1.0825875350539795,
-        "selected": false
-      },
-      {
-        "model": "median3",
-        "n_full": 140,
-        "rmse_full": 0.30209773848460897,
-        "mae_full": 0.21383866208590088,
-        "bias_full": 0.000828341619998255,
-        "n_recent": 56,
-        "rmse_recent": 0.27643829976754364,
-        "mae_recent": 0.21225025840878706,
-        "bias_recent": -0.030189659518751095,
-        "selection_score": 1.0900276773145587,
-        "selected": false
-      },
-      {
-        "model": "seasonal5y_median",
-        "n_full": 140,
-        "rmse_full": 0.2808798236637849,
-        "mae_full": 0.2080164513317898,
-        "bias_full": -0.025694241541589554,
-        "n_recent": 56,
-        "rmse_recent": 0.32086130036295984,
-        "mae_recent": 0.24960385007452895,
-        "bias_recent": -0.09731507118133019,
-        "selection_score": 1.1574386876596052,
-        "selected": false
-      },
-      {
-        "model": "last",
-        "n_full": 140,
-        "rmse_full": 0.298854920264716,
-        "mae_full": 0.21929683683162046,
-        "bias_full": -0.0028167873635516236,
-        "n_recent": 56,
-        "rmse_recent": 0.31063154712848196,
-        "mae_recent": 0.2283156331774912,
-        "bias_recent": -0.00911446482030827,
-        "selection_score": 1.1621317894446266,
-        "selected": false
-      },
-      {
-        "model": "seasonal3y",
-        "n_full": 140,
-        "rmse_full": 0.29821503454156184,
-        "mae_full": 0.22292893740054687,
-        "bias_full": -0.018094912837670948,
-        "n_recent": 56,
-        "rmse_recent": 0.3515183195244187,
-        "mae_recent": 0.27054912562257655,
-        "bias_recent": -0.0644731459255964,
-        "selection_score": 1.2533515110729434,
-        "selected": false
-      },
-      {
-        "model": "zero",
-        "n_full": 140,
-        "rmse_full": 0.34553896125018646,
-        "mae_full": 0.2790327424594752,
-        "bias_full": -0.21984941725801752,
-        "n_recent": 56,
-        "rmse_recent": 0.43032451190168347,
-        "mae_recent": 0.3523702431539832,
-        "bias_recent": -0.3379894860234401,
-        "selection_score": 1.5041694206552472,
-        "selected": false
-      }
-    ],
-    "recent_history": [
-      {
-        "month": "2025-09",
-        "core_goods_mom": 0.22596738952507245,
-        "used_cars_mom": -0.2105160882872048,
-        "apparel_mom": 0.5444439382204402,
-        "remaining_goods_mom": 0.2532770873603604
-      },
-      {
-        "month": "2025-12",
-        "core_goods_mom": 0.11309490044810744,
-        "used_cars_mom": -0.8749422967503695,
-        "apparel_mom": 0.3290795629459442,
-        "remaining_goods_mom": 0.2669982922683608
-      },
-      {
-        "month": "2026-01",
-        "core_goods_mom": 0.355545482553854,
-        "used_cars_mom": -1.84060042887777,
-        "apparel_mom": 0.306838879357918,
-        "remaining_goods_mom": 0.7940669009944401
-      },
-      {
-        "month": "2026-02",
-        "core_goods_mom": 0.20360849297955674,
-        "used_cars_mom": -0.37513308949682633,
-        "apparel_mom": 1.277849355424454,
-        "remaining_goods_mom": 0.12091905266497537
-      },
-      {
-        "month": "2026-03",
-        "core_goods_mom": 0.13910213970784735,
-        "used_cars_mom": -0.4202913798736274,
-        "apparel_mom": 1.0303602913278587,
-        "remaining_goods_mom": 0.08599832654110717
-      },
-      {
-        "month": "2026-04",
-        "core_goods_mom": 0.1920108032452017,
-        "used_cars_mom": -0.004448645943400109,
-        "apparel_mom": 0.6376837206562236,
-        "remaining_goods_mom": 0.14916693146160948
-      },
-      {
-        "month": "2026-05",
-        "core_goods_mom": 0.11968901914674035,
-        "used_cars_mom": 0.10176730322206673,
-        "apparel_mom": 0.29194409892441264,
-        "remaining_goods_mom": 0.09178076064382801
-      },
-      {
-        "month": "2026-06",
-        "core_goods_mom": -0.12480455466509222,
-        "used_cars_mom": -0.22999361128857032,
-        "apparel_mom": -0.5515470310573534,
-        "remaining_goods_mom": -0.026400626988874132
-      },
-      {
-        "month": "2026-07",
-        "core_goods_mom": 0.27765102320194135,
-        "used_cars_mom": 0.39812685490920874,
-        "apparel_mom": 0.0887662952176349,
-        "remaining_goods_mom": 0.28852907253477655
-      },
-      {
-        "month": "2026-08",
-        "core_goods_mom": 0.3108362124187636,
-        "used_cars_mom": 0.36548977848767095,
-        "apparel_mom": 0.01685796795520833,
-        "remaining_goods_mom": 0.35375728723308114
-      },
-      {
-        "month": "2026-09",
-        "core_goods_mom": 0.28963356120166317,
-        "used_cars_mom": 0.6691901748956841,
-        "apparel_mom": 0.3063236037726291,
-        "remaining_goods_mom": 0.21233595902389574
-      },
-      {
-        "month": "2026-10",
-        "core_goods_mom": 0.2887971078535445,
-        "used_cars_mom": -1.224090988933768,
-        "apparel_mom": 0.08036529680366389,
-        "remaining_goods_mom": 0.6227799622003556
-      }
-    ],
-    "sensitivities": [
-      {
-        "remaining_goods_mom": 0.0,
-        "core_goods_mom": -0.1893593342904238,
-        "core_cpi_contribution_bp": -4.5133781129206
-      },
-      {
-        "remaining_goods_mom": 0.05,
-        "core_goods_mom": -0.15307497208486204,
-        "core_cpi_contribution_bp": -3.6485406501489135
-      },
-      {
-        "remaining_goods_mom": 0.1,
-        "core_goods_mom": -0.11679060987930026,
-        "core_cpi_contribution_bp": -2.7837031873772258
-      },
-      {
-        "remaining_goods_mom": 0.15,
-        "core_goods_mom": -0.08050624767373851,
-        "core_cpi_contribution_bp": -1.9188657246055385
-      },
-      {
-        "remaining_goods_mom": 0.2,
-        "core_goods_mom": -0.044221885468176736,
-        "core_cpi_contribution_bp": -1.0540282618338506
-      },
-      {
-        "remaining_goods_mom": 0.3,
-        "core_goods_mom": 0.02834683894294676,
-        "core_cpi_contribution_bp": 0.6756466637095238
-      }
-    ]
-  },
+  "core_goods_bottom_up": null,
   "adjusted_core_signal": {
-    "latest_mom": 0.313690087163617,
-    "avg3m": 0.26700419876241027
+    "latest_mom": 0.22686960070785078,
+    "avg3m": 0.2691642118285482
   },
   "training_cache_generated_at_utc": "2026-08-26T13:18:33+00:00",
-  "training_cache_latest_actual_month": "2026-07",
-  "weights": {
-    "relative_importance_month": "2026-09",
-    "source": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
-    "all_items_relative_importance": {
-      "core": 78.905,
-      "shelter": 35.238,
-      "goods": 18.807,
-      "services": 60.098,
-      "rent": 7.707,
-      "oer": 25.853,
-      "Airfares": 1.055,
-      "Used cars": 2.67,
-      "Apparel": 2.489,
-      "Lodging away": 1.392
-    }
-  },
-  "core_implied_yoy_basis": "SA index projection; not an official NSA-basis y/y forecast",
-  "component_overrides": [
-    {
-      "component": "Used cars",
-      "source": "user instruction",
-      "original_model_mom": -0.461,
-      "applied_at_utc": "2026-12-09T14:57:05.375759+00:00"
-    }
-  ]
+  "training_cache_latest_actual_month": "2026-07"
 }
