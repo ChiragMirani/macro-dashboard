@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-10T23:29:43.961732+00:00",
+  "generated_at_utc": "2026-12-11T23:18:28.886084+00:00",
   "inputs": {
     "spot_date": "2026-10-01",
     "spot_ur": 4.0,
     "spot_nairu": 4.16389489162988,
     "spot_core_pce_yoy": 3.26111744583808,
-    "current_fed_funds": 3.89,
+    "current_fed_funds": 4.14,
     "forecast_ur": null,
     "forecast_core_pce_yoy": null,
     "sep_reference": {
@@ -29,10 +29,10 @@
     "as_of": "2026-12-01",
     "level_bps_per_1z": 25.0,
     "delta_bps_per_1z": 15.0,
-    "composite_z_tighter_positive": 0.8639335923605336,
-    "level_adjustment_pp": -0.2159833980901334,
-    "delta_adjustment_pp": -0.37315150029230265,
-    "total_adjustment_pp": -0.589134898382436,
+    "composite_z_tighter_positive": 0.9673486599469951,
+    "level_adjustment_pp": -0.2418371649867488,
+    "delta_adjustment_pp": -0.4041760205682411,
+    "total_adjustment_pp": -0.6460131855549899,
     "components": [
       {
         "name": "ANFCI",
@@ -40,23 +40,23 @@
         "lookback_mean": -0.45545,
         "lookback_std": 0.1753752571867917,
         "zscore_tighter_positive": 0.0025659263867576954,
-        "contribution_bps": -5.399584952253335
+        "contribution_bps": -6.04592912466872
       },
       {
         "name": "HY OAS",
-        "latest": 3.65,
-        "lookback_mean": 3.091351351351351,
-        "lookback_std": 0.30984008222343973,
-        "zscore_tighter_positive": 1.8030225290405841,
-        "contribution_bps": -5.399584952253335
+        "latest": 3.76,
+        "lookback_mean": 3.094324324324324,
+        "lookback_std": 0.31565924614780017,
+        "zscore_tighter_positive": 2.1088426326786207,
+        "contribution_bps": -6.04592912466872
       },
       {
         "name": "VIX",
-        "latest": 20.462857142857143,
-        "lookback_mean": 18.771125498735312,
-        "lookback_std": 6.6228594273429735,
-        "zscore_tighter_positive": 0.2554382533226342,
-        "contribution_bps": -5.399584952253335
+        "latest": 21.18375,
+        "lookback_mean": 18.7771329392115,
+        "lookback_std": 6.624717924579213,
+        "zscore_tighter_positive": 0.36327842003044397,
+        "contribution_bps": -6.04592912466872
       },
       {
         "name": "Broad USD",
@@ -64,32 +64,32 @@
         "lookback_mean": 117.856385,
         "lookback_std": 4.827402322188922,
         "zscore_tighter_positive": 1.394707660692158,
-        "contribution_bps": -5.399584952253335
+        "contribution_bps": -6.04592912466872
       }
     ],
     "checkpoint_deltas": [
       {
         "name": "since_last_fomc",
         "checkpoint_date": "2026-01-28",
-        "delta_z_tighter_positive": 1.2532312349454406,
-        "adjustment_bps": -18.798468524181608
+        "delta_z_tighter_positive": 1.3566463025319022,
+        "adjustment_bps": -20.349694537978532
       },
       {
         "name": "since_last_sep",
         "checkpoint_date": "2025-12-17",
-        "delta_z_tighter_positive": 1.2344454336699107,
-        "adjustment_bps": -18.51668150504866
+        "delta_z_tighter_positive": 1.337860501256372,
+        "adjustment_bps": -20.06790751884558
       }
     ]
   },
   "adjusted_taylor": {
-    "spot": 4.184488716189623,
+    "spot": 4.12761042901707,
     "forward": null,
     "sep_delta_only_forward": null
   },
   "quarterly_revision": {
     "macro_revision_vs_sep_pp": null,
-    "fci_impulse_since_sep_pp": -0.1851668150504866,
+    "fci_impulse_since_sep_pp": -0.2006790751884558,
     "net_revision_vs_sep_pp": null
   },
   "market_pricing": {
@@ -109,8 +109,8 @@
     "kalshi": null
   },
   "policy_gap": {
-    "raw_spot_vs_ff_pp": 0.8836236145720595,
-    "adjusted_spot_vs_ff_pp": 0.294488716189623,
+    "raw_spot_vs_ff_pp": 0.63362361457206,
+    "adjusted_spot_vs_ff_pp": -0.012389570982930032,
     "raw_forward_vs_ff_pp": null,
     "adjusted_forward_vs_ff_pp": null
   }
