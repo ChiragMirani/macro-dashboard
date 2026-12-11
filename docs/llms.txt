@@ -2,7 +2,7 @@
 
 > Live US macroeconomic release calendar with house model forecasts and Kalshi market consensus, maintained by Chirag Mirani.
 
-Updated: Thursday, December 10, 2026 11:18 PM ET
+Updated: Friday, December 11, 2026 03:26 AM ET
 Machine-readable feed: https://chiragmirani.github.io/macro-dashboard/dashboard_data.json
 Plain-language guide (what the table is, how to read it, how it was built, track record): https://chiragmirani.github.io/macro-dashboard/how-to-use-macro-forecasts.html
 
@@ -14,7 +14,7 @@ BLS (CPI, PPI, Employment Situation/CES/CPS); BEA PCE data and methodology; DOL 
 
 - **Weekly Claims** (Labor) â€” releases Thursday, December 17, 2026 at 8:30 AM ET.
   House forecast: 204,475.
-  Kalshi consensus: 190,225.
+  Kalshi consensus: 190,400.
   Last release: Week ending Oct 31, 2026: 189,000.
 - **Core PCE** (Inflation) â€” releases Wednesday, December 23, 2026 at 8:30 AM ET.
   House forecast: 0.287% m/m | 3.40% y/y.
