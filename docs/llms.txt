@@ -2,7 +2,7 @@
 
 > Live US macroeconomic release calendar with house model forecasts and Kalshi market consensus, maintained by Chirag Mirani.
 
-Updated: Friday, December 11, 2026 11:05 PM ET
+Updated: Saturday, December 12, 2026 03:40 AM ET
 Machine-readable feed: https://chiragmirani.github.io/macro-dashboard/dashboard_data.json
 Plain-language guide (what the table is, how to read it, how it was built, track record): https://chiragmirani.github.io/macro-dashboard/how-to-use-macro-forecasts.html
 
@@ -14,7 +14,7 @@ BLS (CPI, PPI, Employment Situation/CES/CPS); BEA PCE data and methodology; DOL 
 
 - **Weekly Claims** (Labor) â€” releases Thursday, December 17, 2026 at 8:30 AM ET.
   House forecast: 204,475.
-  Kalshi consensus: 190,350.
+  Kalshi consensus: 190,225.
   Last release: Week ending Oct 31, 2026: 189,000.
 - **Core PCE** (Inflation) â€” releases Wednesday, December 23, 2026 at 8:30 AM ET.
   House forecast: 0.287% m/m | 3.40% y/y.
@@ -26,7 +26,7 @@ BLS (CPI, PPI, Employment Situation/CES/CPS); BEA PCE data and methodology; DOL 
   Last release: October 2026: 86k.
 - **NFP** (Labor) â€” releases Friday, January 08, 2027 at 8:30 AM ET.
   House forecast: 63k.
-  Kalshi consensus: 80k.
+  Kalshi consensus: 82k.
   Last release: November 2026: -6k.
 - **Unemployment Rate** (Labor) â€” releases Friday, January 08, 2027 at 8:30 AM ET.
   House forecast: 4.00%.
@@ -34,7 +34,7 @@ BLS (CPI, PPI, Employment Situation/CES/CPS); BEA PCE data and methodology; DOL 
   Last release: November 2026: 4.00%.
 - **Core CPI** (Inflation) â€” releases Wednesday, January 13, 2027 at 8:30 AM ET.
   House forecast: 0.188% m/m | 2.88% y/y.
-  Kalshi consensus: 2.83% y/y.
+  Kalshi consensus: 2.82% y/y.
   Last release: November 2026: 0.245% m/m, 2.93% y/y.
 
 ## CPI/PCE Bridge
