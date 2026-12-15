@@ -1,10 +1,10 @@
 {
   "created_by": "Chirag Mirani",
-  "generated_at_et": "Saturday, December 12, 2026 03:40 AM ET",
-  "generated_at_iso": "2026-12-12T03:40:25.146493-05:00",
-  "current_day": "Saturday",
-  "current_date": "December 12, 2026",
-  "current_time": "03:40 AM ET",
+  "generated_at_et": "Tuesday, December 15, 2026 03:29 AM ET",
+  "generated_at_iso": "2026-12-15T03:29:53.463560-05:00",
+  "current_day": "Tuesday",
+  "current_date": "December 15, 2026",
+  "current_time": "03:29 AM ET",
   "next_event": {
     "key": "weekly_claims",
     "label": "Weekly Claims",
@@ -14,10 +14,10 @@
     "release_date": "December 17, 2026",
     "release_time": "8:30 AM ET",
     "release_iso": "2026-12-17T08:30:00-05:00",
-    "hours_until_release": 124,
+    "hours_until_release": 53,
     "schedule_source": "weekly_rule",
     "house_forecast": "204,475",
-    "kalshi_consensus": "190,225",
+    "kalshi_consensus": "190,400",
     "last_release": "Week ending Oct 31, 2026: 189,000",
     "risk": "normal surprise risk",
     "status": "review",
@@ -27,13 +27,13 @@
     "release_source_url": "https://www.dol.gov/ui/data.pdf",
     "consensus_review": {
       "required": true,
-      "gap_value": 14249.651619218057,
-      "gap_display": "+14,250",
+      "gap_value": 14074.651619218057,
+      "gap_display": "+14,075",
       "threshold": 10000.0,
       "threshold_display": "10,000",
       "house_side": "above Kalshi",
       "label": "Review required",
-      "message": "Weekly Claims house forecast is +14,250 above Kalshi; threshold is 10,000. Check official guidance and news before using the forecast.",
+      "message": "Weekly Claims house forecast is +14,075 above Kalshi; threshold is 10,000. Check official guidance and news before using the forecast.",
       "news_query": "Week ending December 12, 2026 jobless claims forecast seasonal adjustment",
       "news_search_url": "https://news.google.com/search?q=Week+ending+December+12%2C+2026+jobless+claims+forecast+seasonal+adjustment",
       "official_guidance": [
@@ -47,24 +47,24 @@
       "guidance_hit_count": 0,
       "news_headlines": [
         {
-          "title": "Initial Jobless Claims Up 12K, Higher Than Expected - Advisor Perspectives",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZjJpTm9TUzZ0UVF3YXpaUi1WUmk0b3B4SjFVcTZoc2diUUdHNWdZYjg1dTR0Wmx2M2laZjlGLWZFWVdzb1VzN05aY1dVUWUxcHMxanA3aUhJQWZoakdWQ3BFNTZsb250RTdMWEI2eW95SXRwdUdZSnNHeHZVWWhHamRTc2NfNlBlRkw5MDZMYWVpVEdpNlJHcjF4SVJ6YjBqY2pqWXNIQUltOUtqNU9jRlN3?oc=5",
-          "published": "Thu, 10 Dec 2026 08:00:00 GMT"
-        },
-        {
           "title": "US weekly jobless claims increase moderately - Reuters",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWcwaXk4aVBXUlNVSVlyWGxIXzQza1RPYVlfbUVUTlZuMlp3MnlsZVBFa2l2SXZISVlDTml0UGFHaGJQSjRrTG50eHQzUXBPTl9SSVVTN0pGMGNVZGJXOVYyVnRVQVNYcVlNNnZISDUtQ285UnhOWUFHOUZRTVRmQk1VU3lqa3BpSnZGbkxuUDdzVzA?oc=5",
           "published": "Thu, 10 Dec 2026 13:47:46 GMT"
         },
         {
+          "title": "Initial Jobless Claims Up 12K, Higher Than Expected - Advisor Perspectives",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZjJpTm9TUzZ0UVF3YXpaUi1WUmk0b3B4SjFVcTZoc2diUUdHNWdZYjg1dTR0Wmx2M2laZjlGLWZFWVdzb1VzN05aY1dVUWUxcHMxanA3aUhJQWZoakdWQ3BFNTZsb250RTdMWEI2eW95SXRwdUdZSnNHeHZVWWhHamRTc2NfNlBlRkw5MDZMYWVpVEdpNlJHcjF4SVJ6YjBqY2pqWXNIQUltOUtqNU9jRlN3?oc=5",
+          "published": "Thu, 10 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "US weekly jobless claims increase moderately - The Lufkin Daily News",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTENoWDVoUTkybHVPWHRXLV8wVnZjQlVRbFJtZnFyV0h6OTc3UHE0emNqeTFGUzA2cTVFMlJoNk5fS3dRNS1YTjJQSGZQUEJVZ051QW5CelVFUTJCUE9US2ZyU01RYUw5VEFsU2NRVGh6d2J1ZEdwREhYUjNzV3dtYkJJTUZfRUFEcHJ6WmwtcUVtX1N4cXhFRHNiTHA5eUVxMmEtcHNab3pxend0ZHZSSHdoMXhoeTBLejVrYUZzUUREVTNSSU8yaUdWbFZwRldHY0t3c3BWM2labHJf?oc=5",
+          "published": "Thu, 10 Dec 2026 13:47:32 GMT"
+        },
+        {
           "title": "Gold price below $3,800/oz after U.S. weekly jobless claims rise to 193k - Kitco",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlA2N29MWFNibThJcGppVDVNYkRFQjhXRDhMUmRqQk1ZaTVSTzZicXNjOGdjbDVqNUQ0bU83ZTVhMmIydXZZUFRMSHFmOVg4N3drUVNYMjh0S0liQnlIYm5WeE0zVnYwcHg0Qmo3eTlFdG53OXc4TE5uczRsNTdZR3hGeGQ2NXZreFI1dGE5cFVQQWtMNWVjZjl3dmpQTENOVU5UZFpQZnAydUdrQXZZ?oc=5",
           "published": "Thu, 10 Dec 2026 13:31:01 GMT"
-        },
-        {
-          "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFBXQlJUeDhRUnViVjZPbUVENnhJZHljNmR6SnI0Z0VsTkg5TE4tQWU1dzhmUDFyREpob2pVblBnQnQtdFVFRWxkUGpQdlFIdG94eDhuTkVSOXhBZ2czTUFmRU51RGVydWsxX1dTNVRfZHFvQlVjZ09jZjZjbVJpSU04emU5LTYzOFJUenh3?oc=5",
-          "published": "Thu, 03 Dec 2026 08:00:00 GMT"
         }
       ]
     }
@@ -79,10 +79,10 @@
       "release_date": "December 17, 2026",
       "release_time": "8:30 AM ET",
       "release_iso": "2026-12-17T08:30:00-05:00",
-      "hours_until_release": 124,
+      "hours_until_release": 53,
       "schedule_source": "weekly_rule",
       "house_forecast": "204,475",
-      "kalshi_consensus": "190,225",
+      "kalshi_consensus": "190,400",
       "last_release": "Week ending Oct 31, 2026: 189,000",
       "risk": "normal surprise risk",
       "status": "review",
@@ -92,13 +92,13 @@
       "release_source_url": "https://www.dol.gov/ui/data.pdf",
       "consensus_review": {
         "required": true,
-        "gap_value": 14249.651619218057,
-        "gap_display": "+14,250",
+        "gap_value": 14074.651619218057,
+        "gap_display": "+14,075",
         "threshold": 10000.0,
         "threshold_display": "10,000",
         "house_side": "above Kalshi",
         "label": "Review required",
-        "message": "Weekly Claims house forecast is +14,250 above Kalshi; threshold is 10,000. Check official guidance and news before using the forecast.",
+        "message": "Weekly Claims house forecast is +14,075 above Kalshi; threshold is 10,000. Check official guidance and news before using the forecast.",
         "news_query": "Week ending December 12, 2026 jobless claims forecast seasonal adjustment",
         "news_search_url": "https://news.google.com/search?q=Week+ending+December+12%2C+2026+jobless+claims+forecast+seasonal+adjustment",
         "official_guidance": [
@@ -112,24 +112,24 @@
         "guidance_hit_count": 0,
         "news_headlines": [
           {
-            "title": "Initial Jobless Claims Up 12K, Higher Than Expected - Advisor Perspectives",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZjJpTm9TUzZ0UVF3YXpaUi1WUmk0b3B4SjFVcTZoc2diUUdHNWdZYjg1dTR0Wmx2M2laZjlGLWZFWVdzb1VzN05aY1dVUWUxcHMxanA3aUhJQWZoakdWQ3BFNTZsb250RTdMWEI2eW95SXRwdUdZSnNHeHZVWWhHamRTc2NfNlBlRkw5MDZMYWVpVEdpNlJHcjF4SVJ6YjBqY2pqWXNIQUltOUtqNU9jRlN3?oc=5",
-            "published": "Thu, 10 Dec 2026 08:00:00 GMT"
-          },
-          {
             "title": "US weekly jobless claims increase moderately - Reuters",
             "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWcwaXk4aVBXUlNVSVlyWGxIXzQza1RPYVlfbUVUTlZuMlp3MnlsZVBFa2l2SXZISVlDTml0UGFHaGJQSjRrTG50eHQzUXBPTl9SSVVTN0pGMGNVZGJXOVYyVnRVQVNYcVlNNnZISDUtQ285UnhOWUFHOUZRTVRmQk1VU3lqa3BpSnZGbkxuUDdzVzA?oc=5",
             "published": "Thu, 10 Dec 2026 13:47:46 GMT"
           },
           {
+            "title": "Initial Jobless Claims Up 12K, Higher Than Expected - Advisor Perspectives",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZjJpTm9TUzZ0UVF3YXpaUi1WUmk0b3B4SjFVcTZoc2diUUdHNWdZYjg1dTR0Wmx2M2laZjlGLWZFWVdzb1VzN05aY1dVUWUxcHMxanA3aUhJQWZoakdWQ3BFNTZsb250RTdMWEI2eW95SXRwdUdZSnNHeHZVWWhHamRTc2NfNlBlRkw5MDZMYWVpVEdpNlJHcjF4SVJ6YjBqY2pqWXNIQUltOUtqNU9jRlN3?oc=5",
+            "published": "Thu, 10 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "US weekly jobless claims increase moderately - The Lufkin Daily News",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTENoWDVoUTkybHVPWHRXLV8wVnZjQlVRbFJtZnFyV0h6OTc3UHE0emNqeTFGUzA2cTVFMlJoNk5fS3dRNS1YTjJQSGZQUEJVZ051QW5CelVFUTJCUE9US2ZyU01RYUw5VEFsU2NRVGh6d2J1ZEdwREhYUjNzV3dtYkJJTUZfRUFEcHJ6WmwtcUVtX1N4cXhFRHNiTHA5eUVxMmEtcHNab3pxend0ZHZSSHdoMXhoeTBLejVrYUZzUUREVTNSSU8yaUdWbFZwRldHY0t3c3BWM2labHJf?oc=5",
+            "published": "Thu, 10 Dec 2026 13:47:32 GMT"
+          },
+          {
             "title": "Gold price below $3,800/oz after U.S. weekly jobless claims rise to 193k - Kitco",
             "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlA2N29MWFNibThJcGppVDVNYkRFQjhXRDhMUmRqQk1ZaTVSTzZicXNjOGdjbDVqNUQ0bU83ZTVhMmIydXZZUFRMSHFmOVg4N3drUVNYMjh0S0liQnlIYm5WeE0zVnYwcHg0Qmo3eTlFdG53OXc4TE5uczRsNTdZR3hGeGQ2NXZreFI1dGE5cFVQQWtMNWVjZjl3dmpQTENOVU5UZFpQZnAydUdrQXZZ?oc=5",
             "published": "Thu, 10 Dec 2026 13:31:01 GMT"
-          },
-          {
-            "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low - Reuters",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFBXQlJUeDhRUnViVjZPbUVENnhJZHljNmR6SnI0Z0VsTkg5TE4tQWU1dzhmUDFyREpob2pVblBnQnQtdFVFRWxkUGpQdlFIdG94eDhuTkVSOXhBZ2czTUFmRU51RGVydWsxX1dTNVRfZHFvQlVjZ09jZjZjbVJpSU04emU5LTYzOFJUenh3?oc=5",
-            "published": "Thu, 03 Dec 2026 08:00:00 GMT"
           }
         ]
       }
@@ -143,7 +143,7 @@
       "release_date": "December 23, 2026",
       "release_time": "8:30 AM ET",
       "release_iso": "2026-12-23T08:30:00-05:00",
-      "hours_until_release": 268,
+      "hours_until_release": 197,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "0.287% m/m | 3.40% y/y",
       "kalshi_consensus": "no live Kalshi market found",
@@ -165,7 +165,7 @@
       "release_date": "January 06, 2027",
       "release_time": "8:15 AM ET",
       "release_iso": "2027-01-06T08:15:00-05:00",
-      "hours_until_release": 604,
+      "hours_until_release": 532,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "87k",
       "kalshi_consensus": "54k",
@@ -178,7 +178,7 @@
       "release_source_url": "https://adpemploymentreport.com/",
       "consensus_review": {
         "required": false,
-        "gap_value": 33.492723976890844,
+        "gap_value": 33.36772397689085,
         "gap_display": "+33k",
         "threshold": 35.0,
         "threshold_display": "35k",
@@ -194,10 +194,10 @@
       "release_date": "January 08, 2027",
       "release_time": "8:30 AM ET",
       "release_iso": "2027-01-08T08:30:00-05:00",
-      "hours_until_release": 652,
+      "hours_until_release": 581,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "63k",
-      "kalshi_consensus": "82k",
+      "kalshi_consensus": "80k",
       "last_release": "November 2026: -6k",
       "risk": "elevated surprise risk",
       "status": "live",
@@ -207,8 +207,8 @@
       "release_source_url": "https://www.bls.gov/news.release/empsit.toc.htm",
       "consensus_review": {
         "required": false,
-        "gap_value": -18.833333333333336,
-        "gap_display": "-19k",
+        "gap_value": -17.333333333333336,
+        "gap_display": "-17k",
         "threshold": 40.0,
         "threshold_display": "40k",
         "house_side": "below Kalshi"
@@ -223,7 +223,7 @@
       "release_date": "January 08, 2027",
       "release_time": "8:30 AM ET",
       "release_iso": "2027-01-08T08:30:00-05:00",
-      "hours_until_release": 652,
+      "hours_until_release": 581,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "4.00%",
       "kalshi_consensus": "no live Kalshi market found",
@@ -245,7 +245,7 @@
       "release_date": "January 13, 2027",
       "release_time": "8:30 AM ET",
       "release_iso": "2027-01-13T08:30:00-05:00",
-      "hours_until_release": 772,
+      "hours_until_release": 701,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "0.188% m/m | 2.88% y/y",
       "kalshi_consensus": "2.82% y/y",
@@ -11169,7 +11169,7 @@
     "period": "November 2026",
     "data_month": "2026-11-01",
     "generated_at": "2026-12-10T18:30:03",
-    "updated_display": "Saturday, December 12, 2026 03:40 AM ET",
+    "updated_display": "Tuesday, December 15, 2026 03:29 AM ET",
     "source_path": "macro_forecasting/output/core_pce_bridge_latest.json",
     "model_source": "macro_forecasting/cpi_to_pce_bridge.py",
     "core_cpi_mom": 0.2448,
