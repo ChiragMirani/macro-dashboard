@@ -1,0 +1,97 @@
+{
+  "captured_at_et": "2026-12-15T08:38:36.978802-05:00",
+  "reference_month": "2026-11",
+  "mechanical_mom_pct": 0.39445640554322337,
+  "status": "mapping review required; not a validated house call",
+  "banking_held_at_frozen_contribution_sensitivity_pct": 0.3042936452816542,
+  "kalshi": {
+    "mean_pct": 0.22349999999999998,
+    "median_pct": 0.2,
+    "mode_pct": 0.2,
+    "tied_modes_pct": [
+      0.2
+    ],
+    "buckets": [
+      {
+        "outcome": 0.0,
+        "probability": 0.020000000000000018
+      },
+      {
+        "outcome": 0.1,
+        "probability": 0.030000000000000027
+      },
+      {
+        "outcome": 0.2,
+        "probability": 0.6649999999999999
+      },
+      {
+        "outcome": 0.3,
+        "probability": 0.27
+      },
+      {
+        "outcome": 0.4,
+        "probability": 0.009999999999999998
+      },
+      {
+        "outcome": 0.5,
+        "probability": 0.005
+      }
+    ],
+    "survival_probabilities": [
+      0.98,
+      0.95,
+      0.28500000000000003,
+      0.015,
+      0.005
+    ],
+    "strikes": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "max_monotonic_repair_probability": 0.0,
+    "quotes_jointly_feasible": true,
+    "mean_bid_bound_pct": 0.219,
+    "mean_ask_bound_pct": 0.22799999999999998,
+    "left_tail_probability": 0.020000000000000018,
+    "right_tail_probability": 0.005
+  },
+  "quotes": [
+    {
+      "strike": 0.1,
+      "bid": 0.93,
+      "ask": 0.97,
+      "ticker": "KXPCECORE-26NOV-T0.1"
+    },
+    {
+      "strike": 0.4,
+      "bid": 0.0,
+      "ask": 0.01,
+      "ticker": "KXPCECORE-26NOV-T0.4"
+    },
+    {
+      "strike": 0.3,
+      "bid": 0.01,
+      "ask": 0.02,
+      "ticker": "KXPCECORE-26NOV-T0.3"
+    },
+    {
+      "strike": 0.2,
+      "bid": 0.28,
+      "ask": 0.29,
+      "ticker": "KXPCECORE-26NOV-T0.2"
+    },
+    {
+      "strike": 0.0,
+      "bid": 0.97,
+      "ask": 0.99,
+      "ticker": "KXPCECORE-26NOV-T0.0"
+    }
+  ],
+  "portfolio_method_audit": "CES AHE is a model proxy, not the official BEA implicit deflator. BEA uses nominal spending divided by CES employment-and-hours-based real services. November proxy input remains forecast.",
+  "banking_audit": "Broad WPU39 cannot be substituted for all banking services. Explicit fee services use checking-account CPI; implicit services have separate methods.",
+  "residual_audit": "Unobserved remaining PCE basket receives inferred CPI residual growth; 18.91055533676533 bp contribution.",
+  "source": "https://www.bea.gov/resources/methodologies/nipa-handbook/pdf/chapter-05.pdf"
+}

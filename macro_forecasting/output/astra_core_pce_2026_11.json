@@ -1,0 +1,480 @@
+{
+  "reference_month": "2026-11",
+  "forecast_mom_pct": 0.31136624544083025,
+  "forecast_bps": 31.136624544083027,
+  "aggregation_adjustment_bp": -0.04042525604146441,
+  "unmatched_weight_pct": 0.0648329518300983,
+  "components": [
+    {
+      "date": "2026-11",
+      "group": "used",
+      "lag_weight_pct": 1.1611404697006527,
+      "predicted_mom_pct": -1.5650527904800373,
+      "predicted_bp": -1.8172461322443076
+    },
+    {
+      "date": "2026-11",
+      "group": "new",
+      "lag_weight_pct": 2.0543296646673226,
+      "predicted_mom_pct": 0.20817332678489672,
+      "predicted_bp": 0.42765664060669784
+    },
+    {
+      "date": "2026-11",
+      "group": "clothing",
+      "lag_weight_pct": 3.0555937202817813,
+      "predicted_mom_pct": -0.1051350411307369,
+      "predicted_bp": -0.3212499714606465
+    },
+    {
+      "date": "2026-11",
+      "group": "software",
+      "lag_weight_pct": 1.285123208033164,
+      "predicted_mom_pct": -0.02021578523685621,
+      "predicted_bp": -0.02597977477649813
+    },
+    {
+      "date": "2026-11",
+      "group": "drugs",
+      "lag_weight_pct": 3.897330328102096,
+      "predicted_mom_pct": 0.3075871668440405,
+      "predicted_bp": 1.1987687938762785
+    },
+    {
+      "date": "2026-11",
+      "group": "other_goods",
+      "lag_weight_pct": 12.98477150983357,
+      "predicted_mom_pct": 0.3578203315954921,
+      "predicted_bp": 4.646215247340346
+    },
+    {
+      "date": "2026-11",
+      "group": "housing",
+      "lag_weight_pct": 17.533906063458822,
+      "predicted_mom_pct": 0.24870936119796774,
+      "predicted_bp": 4.360846576348017
+    },
+    {
+      "date": "2026-11",
+      "group": "physician",
+      "lag_weight_pct": 4.409587918667324,
+      "predicted_mom_pct": 0.07514119753077285,
+      "predicted_bp": 0.33134171682589086
+    },
+    {
+      "date": "2026-11",
+      "group": "hospital",
+      "lag_weight_pct": 8.686653395312407,
+      "predicted_mom_pct": 0.20786595140027214,
+      "predicted_bp": 1.8056594725010178
+    },
+    {
+      "date": "2026-11",
+      "group": "nursing",
+      "lag_weight_pct": 1.4193655553519364,
+      "predicted_mom_pct": 0.17515705949315843,
+      "predicted_bp": 0.248611897021319
+    },
+    {
+      "date": "2026-11",
+      "group": "other_health",
+      "lag_weight_pct": 4.604061847993872,
+      "predicted_mom_pct": 0.14296843729555186,
+      "predicted_bp": 0.6582355276197546
+    },
+    {
+      "date": "2026-11",
+      "group": "air",
+      "lag_weight_pct": 1.1482985101532242,
+      "predicted_mom_pct": 1.4154160954526314,
+      "predicted_bp": 1.6253201936551502
+    },
+    {
+      "date": "2026-11",
+      "group": "meals",
+      "lag_weight_pct": 6.938506755289482,
+      "predicted_mom_pct": 0.3195704997107481,
+      "predicted_bp": 2.217342071034261
+    },
+    {
+      "date": "2026-11",
+      "group": "lodging",
+      "lag_weight_pct": 1.070469056560656,
+      "predicted_mom_pct": 3.908299308242091,
+      "predicted_bp": 4.183713473250576
+    },
+    {
+      "date": "2026-11",
+      "group": "finance",
+      "lag_weight_pct": 6.1780693230512576,
+      "predicted_mom_pct": 0.3282121341702708,
+      "predicted_bp": 2.0277173175705334
+    },
+    {
+      "date": "2026-11",
+      "group": "insurance",
+      "lag_weight_pct": 2.8348924814913263,
+      "predicted_mom_pct": 0.26537753383033197,
+      "predicted_bp": 0.7523167754123182
+    },
+    {
+      "date": "2026-11",
+      "group": "recreation",
+      "lag_weight_pct": 4.311084704887183,
+      "predicted_mom_pct": 0.08844451384822594,
+      "predicted_bp": 0.3812917908822695
+    },
+    {
+      "date": "2026-11",
+      "group": "other_services",
+      "lag_weight_pct": 12.800811436363205,
+      "predicted_mom_pct": 0.4751439992711841,
+      "predicted_bp": 6.082228739789924
+    },
+    {
+      "date": "2026-11",
+      "group": "nonprofit",
+      "lag_weight_pct": 3.5611710989706293,
+      "predicted_mom_pct": 0.6723236200483762,
+      "predicted_bp": 2.394259444871588
+    }
+  ],
+  "monthly_inputs_pct": {
+    "core": 0.24477787584584743,
+    "clothing": -0.08249078366244778,
+    "edu": 0.3582395087001089,
+    "drugs": 0.390685774543198,
+    "med": -0.12063276678020429,
+    "rec": 0.09243651786201568,
+    "meals": 0.3275539478607925,
+    "rent": 0.21668952467890357,
+    "lodging": 4.268317642243158,
+    "oer": 0.2596896708433327,
+    "new": 0.217313977012501,
+    "used": -1.5665810854367357,
+    "airfare": -0.00030458275207534413,
+    "air": 3.0023544179615995,
+    "home": 0.21431727321080274,
+    "hospital": 0.22445546500637895,
+    "nursing": 0.11633692533454458,
+    "insurance": 0.3194118734865616,
+    "physician": 0.13243903603388243,
+    "housing": 0.24979963722551402,
+    "remainder": 0.630562031902812
+  },
+  "vintage": "BEA_FlatFiles_2026-11-25.zip",
+  "frozen_inputs_stamp": "2026-12-15_085757",
+  "cpi_remainder_sensitivity": {
+    "fixed_proxy_pct": 0.630562031902812,
+    "release_weights_pct": 0.4279393851358325,
+    "change_bp": {
+      "other_goods": -0.7998116217149102,
+      "other_services": -0.6073741944990071
+    },
+    "alternative_mom_pct": 0.29729438727869106,
+    "caution": "Live-only feature change. Historical training used constant CPI proxy shares."
+  },
+  "source_mapping": {
+    "used": "DNPVR",
+    "new": "DNMVR",
+    "clothing": "DCLOR",
+    "software": "DCPSR",
+    "drugs": "DPHMR",
+    "other_goods": "DMVPR DFDHR DREQR -DCPSR DODGR DREIR DHOUR DOPCR DTOBR DNEWR",
+    "housing": "DHSGR",
+    "physician": "DPHYR",
+    "hospital": "DHSPR",
+    "nursing": "DNRSR",
+    "other_health": "DDENR DPMSR",
+    "air": "DAITR",
+    "meals": "DFSER",
+    "lodging": "DACCR",
+    "finance": "DFNLR",
+    "insurance": "DINSR",
+    "recreation": "DRCAR",
+    "other_services": "DWRSR DMVSR DPUBR -DAITR DOTSR",
+    "nonprofit": "DNPIR"
+  },
+  "features": {
+    "used": "used",
+    "new": "new",
+    "clothing": "clothing",
+    "housing": "housing",
+    "lodging": "lodging",
+    "meals": "meals",
+    "drugs": "drugs",
+    "other_goods": "remainder rec edu",
+    "software": "edu",
+    "hospital": "hospital",
+    "physician": "physician",
+    "nursing": "nursing",
+    "other_health": "med home",
+    "air": "air",
+    "insurance": "insurance",
+    "recreation": "rec",
+    "other_services": "remainder edu",
+    "nonprofit": ""
+  },
+  "validation": {
+    "2018-01": {
+      "astra_bp": {
+        "n": 104,
+        "mae_bp": 5.013062218504227,
+        "rmse_bp": 6.407745425039826,
+        "actual_minus_forecast_bp": 1.91633908020315,
+        "error_p10_p90_bp": [
+          -5.839406293821114,
+          8.654594988295754
+        ]
+      },
+      "historical_proxy_bridge_bp": {
+        "n": 104,
+        "mae_bp": 6.818723912132669,
+        "rmse_bp": 9.256945235334161,
+        "actual_minus_forecast_bp": -0.4854946652369474,
+        "error_p10_p90_bp": [
+          -9.757644555156137,
+          10.61360620186403
+        ]
+      },
+      "core_cpi_bp": {
+        "n": 104,
+        "mae_bp": 8.005579249983331,
+        "rmse_bp": 10.243965804086555,
+        "actual_minus_forecast_bp": -2.4944686710397983,
+        "error_p10_p90_bp": [
+          -14.571672258711697,
+          10.315366577318352
+        ]
+      },
+      "trailing6_bp": {
+        "n": 104,
+        "mae_bp": 8.958141400421372,
+        "rmse_bp": 11.791410912845468,
+        "actual_minus_forecast_bp": 0.55006207055324,
+        "error_p10_p90_bp": [
+          -13.911998643163168,
+          12.299801171297878
+        ]
+      },
+      "fixed_minus3_bp": {
+        "n": 104,
+        "mae_bp": 6.103617709796205,
+        "rmse_bp": 7.7432911498302595,
+        "actual_minus_forecast_bp": 4.746686914459834,
+        "error_p10_p90_bp": [
+          -2.9988871357507567,
+          11.365472917401874
+        ]
+      },
+      "no_adjustment_bp": {
+        "n": 104,
+        "mae_bp": 4.975560187284202,
+        "rmse_bp": 6.362266604307039,
+        "actual_minus_forecast_bp": 1.7466869144598336,
+        "error_p10_p90_bp": [
+          -5.998887135750756,
+          8.365472917401874
+        ]
+      }
+    },
+    "2022-01": {
+      "astra_bp": {
+        "n": 56,
+        "mae_bp": 5.205095278784045,
+        "rmse_bp": 6.435877603665451,
+        "actual_minus_forecast_bp": 1.1445818285442155,
+        "error_p10_p90_bp": [
+          -6.337325580601405,
+          8.985853659000194
+        ]
+      },
+      "historical_proxy_bridge_bp": {
+        "n": 56,
+        "mae_bp": 6.44738904741825,
+        "rmse_bp": 8.407694716125825,
+        "actual_minus_forecast_bp": -0.24312188401558954,
+        "error_p10_p90_bp": [
+          -9.555979007416358,
+          11.241018043260675
+        ]
+      },
+      "core_cpi_bp": {
+        "n": 56,
+        "mae_bp": 6.921804437444882,
+        "rmse_bp": 8.500514733264207,
+        "actual_minus_forecast_bp": -2.0519192345517885,
+        "error_p10_p90_bp": [
+          -13.367053701248686,
+          10.10102180482031
+        ]
+      },
+      "trailing6_bp": {
+        "n": 56,
+        "mae_bp": 8.06070706736335,
+        "rmse_bp": 9.82732643889376,
+        "actual_minus_forecast_bp": -0.9996894511698393,
+        "error_p10_p90_bp": [
+          -14.37812638275711,
+          9.95220554142991
+        ]
+      },
+      "fixed_minus3_bp": {
+        "n": 56,
+        "mae_bp": 5.89592115458472,
+        "rmse_bp": 7.475178631935706,
+        "actual_minus_forecast_bp": 3.9462477853273055,
+        "error_p10_p90_bp": [
+          -3.4468810244196604,
+          11.70943020308864
+        ]
+      },
+      "no_adjustment_bp": {
+        "n": 56,
+        "mae_bp": 5.196690800877961,
+        "rmse_bp": 6.41878562248221,
+        "actual_minus_forecast_bp": 0.946247785327306,
+        "error_p10_p90_bp": [
+          -6.44688102441966,
+          8.70943020308864
+        ]
+      }
+    },
+    "2024-01": {
+      "astra_bp": {
+        "n": 32,
+        "mae_bp": 5.635127582329438,
+        "rmse_bp": 6.926094821348151,
+        "actual_minus_forecast_bp": 2.2473678737875646,
+        "error_p10_p90_bp": [
+          -6.142983600233133,
+          9.391120810750312
+        ]
+      },
+      "historical_proxy_bridge_bp": {
+        "n": 32,
+        "mae_bp": 6.545507923842003,
+        "rmse_bp": 8.550195081832918,
+        "actual_minus_forecast_bp": 2.4695852022058418,
+        "error_p10_p90_bp": [
+          -7.29738513803758,
+          14.696472656635942
+        ]
+      },
+      "core_cpi_bp": {
+        "n": 32,
+        "mae_bp": 6.550915444329188,
+        "rmse_bp": 7.845440416768522,
+        "actual_minus_forecast_bp": 0.32906741013090324,
+        "error_p10_p90_bp": [
+          -9.338685007854068,
+          10.353804646158649
+        ]
+      },
+      "trailing6_bp": {
+        "n": 32,
+        "mae_bp": 7.824890989797464,
+        "rmse_bp": 9.683600113689444,
+        "actual_minus_forecast_bp": 1.1714683986286882,
+        "error_p10_p90_bp": [
+          -13.414941386400496,
+          11.108764813332453
+        ]
+      },
+      "fixed_minus3_bp": {
+        "n": 32,
+        "mae_bp": 6.581042407139485,
+        "rmse_bp": 8.333966232173607,
+        "actual_minus_forecast_bp": 5.145306060436491,
+        "error_p10_p90_bp": [
+          -3.219053502557287,
+          12.321971142755032
+        ]
+      },
+      "no_adjustment_bp": {
+        "n": 32,
+        "mae_bp": 5.610126031288978,
+        "rmse_bp": 6.898054566063608,
+        "actual_minus_forecast_bp": 2.145306060436492,
+        "error_p10_p90_bp": [
+          -6.219053502557287,
+          9.321971142755032
+        ]
+      }
+    },
+    "2026-01": {
+      "astra_bp": {
+        "n": 10,
+        "mae_bp": 6.230065682812906,
+        "rmse_bp": 8.100894917254747,
+        "actual_minus_forecast_bp": 3.595345490660452,
+        "error_p10_p90_bp": [
+          -4.20367520424289,
+          14.160846379777777
+        ]
+      },
+      "historical_proxy_bridge_bp": {
+        "n": 10,
+        "mae_bp": 8.742528846064028,
+        "rmse_bp": 11.454972702249478,
+        "actual_minus_forecast_bp": 7.821237535210344,
+        "error_p10_p90_bp": [
+          -0.28614528971791015,
+          18.158122278138556
+        ]
+      },
+      "core_cpi_bp": {
+        "n": 10,
+        "mae_bp": 7.322334400736709,
+        "rmse_bp": 8.718447442791778,
+        "actual_minus_forecast_bp": 3.312928793409052,
+        "error_p10_p90_bp": [
+          -7.929650588958781,
+          12.295846004716223
+        ]
+      },
+      "trailing6_bp": {
+        "n": 10,
+        "mae_bp": 8.132192118400548,
+        "rmse_bp": 10.385899892727302,
+        "actual_minus_forecast_bp": 1.2641128837732238,
+        "error_p10_p90_bp": [
+          -15.125254005580656,
+          10.141831680661511
+        ]
+      },
+      "fixed_minus3_bp": {
+        "n": 10,
+        "mae_bp": 7.424855047768029,
+        "rmse_bp": 9.772765869182981,
+        "actual_minus_forecast_bp": 6.540483547272357,
+        "error_p10_p90_bp": [
+          -1.2599587358678774,
+          17.118397779458007
+        ]
+      },
+      "no_adjustment_bp": {
+        "n": 10,
+        "mae_bp": 6.2211055981647085,
+        "rmse_bp": 8.07861692681573,
+        "actual_minus_forecast_bp": 3.5404835472723577,
+        "error_p10_p90_bp": [
+          -4.259958735867878,
+          14.118397779458006
+        ]
+      }
+    }
+  },
+  "omitted_months": [
+    "2025-10",
+    "2025-11"
+  ],
+  "notes": [
+    "Revised BEA and BLS data with rolling past-only estimation. Not release-vintage scoring.",
+    "Historical bridge uses fixed historical CPI proxy shares and archived financial forecasts. Not the exact live December forecast.",
+    "The CPI remainder is an explanatory feature only. No unmodeled basket receives it mechanically.",
+    "A trailing 36-month median of aggregation discrepancies includes net spending abroad and chain effects.",
+    "Forecasts use contemporaneous CPI and one-sided STL-adjusted PPI. Historical financial predictions use frozen past-only selection.",
+    "Component shares are prior-month nominal approximations. No tuning to market prices."
+  ]
+}

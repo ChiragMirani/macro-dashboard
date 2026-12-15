@@ -1,0 +1,243 @@
+{
+  "status": "REQUEST_SUCCEEDED",
+  "responseTime": 11,
+  "message": [],
+  "Results": {
+    "series": [
+      {
+        "seriesID": "WPSFD49113",
+        "data": [
+          {
+            "year": "2026",
+            "period": "M11",
+            "periodName": "November",
+            "latest": "true",
+            "value": "152.789",
+            "footnotes": [
+              {
+                "code": "P",
+                "text": "Preliminary. All indexes are subject to monthly revisions up to four months after original publication."
+              }
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M10",
+            "periodName": "October",
+            "value": "152.268",
+            "footnotes": [
+              {
+                "code": "P",
+                "text": "Preliminary. All indexes are subject to monthly revisions up to four months after original publication."
+              }
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M09",
+            "periodName": "September",
+            "value": "151.932",
+            "footnotes": [
+              {
+                "code": "P",
+                "text": "Preliminary. All indexes are subject to monthly revisions up to four months after original publication."
+              }
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M08",
+            "periodName": "August",
+            "value": "151.088",
+            "footnotes": [
+              {
+                "code": "P",
+                "text": "Preliminary. All indexes are subject to monthly revisions up to four months after original publication."
+              }
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M07",
+            "periodName": "July",
+            "value": "150.627",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M06",
+            "periodName": "June",
+            "value": "149.935",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M05",
+            "periodName": "May",
+            "value": "149.638",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M04",
+            "periodName": "April",
+            "value": "148.424",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M03",
+            "periodName": "March",
+            "value": "147.692",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M02",
+            "periodName": "February",
+            "value": "147.411",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M01",
+            "periodName": "January",
+            "value": "146.653",
+            "footnotes": [
+              {}
+            ]
+          }
+        ]
+      },
+      {
+        "seriesID": "WPSFD421",
+        "data": [
+          {
+            "year": "2026",
+            "period": "M11",
+            "periodName": "November",
+            "latest": "true",
+            "value": "151.056",
+            "footnotes": [
+              {
+                "code": "P",
+                "text": "Preliminary. All indexes are subject to monthly revisions up to four months after original publication."
+              }
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M10",
+            "periodName": "October",
+            "value": "150.638",
+            "footnotes": [
+              {
+                "code": "P",
+                "text": "Preliminary. All indexes are subject to monthly revisions up to four months after original publication."
+              }
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M09",
+            "periodName": "September",
+            "value": "150.515",
+            "footnotes": [
+              {
+                "code": "P",
+                "text": "Preliminary. All indexes are subject to monthly revisions up to four months after original publication."
+              }
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M08",
+            "periodName": "August",
+            "value": "150.183",
+            "footnotes": [
+              {
+                "code": "P",
+                "text": "Preliminary. All indexes are subject to monthly revisions up to four months after original publication."
+              }
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M07",
+            "periodName": "July",
+            "value": "150.050",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M06",
+            "periodName": "June",
+            "value": "149.093",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M05",
+            "periodName": "May",
+            "value": "148.717",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M04",
+            "periodName": "April",
+            "value": "147.736",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M03",
+            "periodName": "March",
+            "value": "147.549",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M02",
+            "periodName": "February",
+            "value": "147.593",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "2026",
+            "period": "M01",
+            "periodName": "January",
+            "value": "146.872",
+            "footnotes": [
+              {}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

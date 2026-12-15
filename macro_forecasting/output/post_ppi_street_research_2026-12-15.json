@@ -1,0 +1,233 @@
+{
+  "researched_at_et": "2026-12-15T09:06:18.468864-05:00",
+  "target_month": "2026-11",
+  "post_ppi_dealer_forecasts_verified": [],
+  "finding": "No verifiable numerical dealer forecast explicitly updated after the December 15 08:30 ET PPI release was found in this search. Pre-PPI estimates below are context only, not a post-PPI consensus.",
+  "outside_forecasts": [
+    {
+      "name": "Barclays",
+      "mom_pct": 0.16,
+      "yoy_pct": 3.3,
+      "as_of": "2026-12-14 20:07 UTC",
+      "stage": "PRE-PPI",
+      "quality": "Named-bank estimate reported by Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/primer-november-us-ppi-due-tuesday-15th-december-at-1330gmt0830est"
+    },
+    {
+      "name": "Deutsche Bank",
+      "mom_pct": 0.17,
+      "yoy_pct": 3.28,
+      "as_of": "2026-12-14",
+      "stage": "PRE-PPI",
+      "quality": "Secondary reproduction; explicitly conditional on next day PPI",
+      "url": "https://squawknews.com/news/1056906-deutsche-bank-s-view-on-ppi-and-fed"
+    },
+    {
+      "name": "Goldman Sachs",
+      "mom_pct": 0.18,
+      "yoy_pct": null,
+      "as_of": "2026-12-12",
+      "stage": "PRE-PPI / post-CPI",
+      "quality": "Secondary summary, original bank note not independently obtained",
+      "url": "https://unhidea.com/en/special/inflation"
+    },
+    {
+      "name": "Pantheon",
+      "mom_pct": 0.22,
+      "yoy_pct": null,
+      "as_of": "Post-CPI, before next week PPI; exact timestamp not verified",
+      "stage": "PRE-PPI",
+      "quality": "Economist public LinkedIn excerpt; explicitly says PPI refinement pending",
+      "url": "https://uk.linkedin.com/in/toby-ashton-183a439"
+    },
+    {
+      "name": "Nomura",
+      "mom_pct": 0.248,
+      "yoy_pct": 3.4,
+      "as_of": "2026-12-12",
+      "stage": "PRE-PPI / post-CPI",
+      "quality": "Secondary summary, original bank note not independently obtained",
+      "url": "https://unhidea.com/en/special/inflation"
+    },
+    {
+      "name": "Cleveland Fed",
+      "mom_pct": 0.25,
+      "yoy_pct": 3.36,
+      "as_of": "2026-12-14",
+      "stage": "PRE-PPI",
+      "quality": "Primary nowcast page still dated 12/14",
+      "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+    },
+    {
+      "name": "Econvitals",
+      "mom_pct": 0.25,
+      "yoy_pct": 3.3,
+      "as_of": "2026-12-11",
+      "stage": "PRE-PPI",
+      "quality": "Primary weekly briefing explicitly says CPI-only and update after PPI/import prices",
+      "url": "https://econvitals.org/data/briefings/weekly-economic-briefing-2026-12-11.pdf"
+    }
+  ],
+  "kalshi": {
+    "captured_at_et": "2026-12-15T09:03:21.456230-05:00",
+    "event_ticker": "KXPCECORE-26NOV",
+    "distribution": {
+      "mean_pct": 0.22799999999999998,
+      "median_pct": 0.2,
+      "mode_pct": 0.2,
+      "tied_modes_pct": [
+        0.2
+      ],
+      "buckets": [
+        {
+          "outcome": 0.0,
+          "probability": 0.020000000000000018
+        },
+        {
+          "outcome": 0.1,
+          "probability": 0.025000000000000022
+        },
+        {
+          "outcome": 0.2,
+          "probability": 0.63
+        },
+        {
+          "outcome": 0.3,
+          "probability": 0.30999999999999994
+        },
+        {
+          "outcome": 0.4,
+          "probability": 0.009999999999999998
+        },
+        {
+          "outcome": 0.5,
+          "probability": 0.005
+        }
+      ],
+      "survival_probabilities": [
+        0.98,
+        0.955,
+        0.32499999999999996,
+        0.015,
+        0.005
+      ],
+      "strikes": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4
+      ],
+      "max_monotonic_repair_probability": 0.0,
+      "quotes_jointly_feasible": true,
+      "mean_bid_bound_pct": 0.22199999999999998,
+      "mean_ask_bound_pct": 0.23399999999999999,
+      "left_tail_probability": 0.020000000000000018,
+      "right_tail_probability": 0.005
+    },
+    "quotes": [
+      {
+        "strike": 0.1,
+        "bid": 0.94,
+        "ask": 0.97,
+        "ticker": "KXPCECORE-26NOV-T0.1"
+      },
+      {
+        "strike": 0.4,
+        "bid": 0.0,
+        "ask": 0.01,
+        "ticker": "KXPCECORE-26NOV-T0.4"
+      },
+      {
+        "strike": 0.3,
+        "bid": 0.01,
+        "ask": 0.02,
+        "ticker": "KXPCECORE-26NOV-T0.3"
+      },
+      {
+        "strike": 0.2,
+        "bid": 0.3,
+        "ask": 0.35,
+        "ticker": "KXPCECORE-26NOV-T0.2"
+      },
+      {
+        "strike": 0.0,
+        "bid": 0.97,
+        "ask": 0.99,
+        "ticker": "KXPCECORE-26NOV-T0.0"
+      }
+    ]
+  },
+  "polymarket": {
+    "captured_at_et": "2026-12-15T09:03:29.249044-05:00",
+    "event_id": "1460857",
+    "event_slug": "core-pce-mom-november-2026",
+    "comment_count_metadata": 0,
+    "comment_feed": [],
+    "raw_midpoint_sum": 1.0295,
+    "mean_pct": 0.22460000000000008,
+    "mean_bidask_bounds_pct": [
+      0.21540000000000004,
+      0.23239999999999994
+    ],
+    "projection_method": "Euclidean projection of bid/ask midpoints onto probabilities summing to one, constrained within each bid/ask",
+    "tail_assumption": "0.0% for <=0.0 and 0.6% for >=0.6; true unrounded expectation not identified",
+    "rows": [
+      {
+        "outcome": "\u00e2\u2030\u00a40.0%",
+        "bid": 0.003,
+        "ask": 0.024,
+        "midpoint": 0.0135,
+        "projected_probability": 0.009166666666666712
+      },
+      {
+        "outcome": "0.1%",
+        "bid": 0.01,
+        "ask": 0.022,
+        "midpoint": 0.016,
+        "projected_probability": 0.011666666666666712
+      },
+      {
+        "outcome": "0.2%",
+        "bid": 0.74,
+        "ask": 0.76,
+        "midpoint": 0.75,
+        "projected_probability": 0.7456666666666667
+      },
+      {
+        "outcome": "0.3%",
+        "bid": 0.19,
+        "ask": 0.22,
+        "midpoint": 0.20500000000000002,
+        "projected_probability": 0.20066666666666672
+      },
+      {
+        "outcome": "0.4%",
+        "bid": 0.01,
+        "ask": 0.049,
+        "midpoint": 0.029500000000000002,
+        "projected_probability": 0.025166666666666712
+      },
+      {
+        "outcome": "0.5%",
+        "bid": 0.002,
+        "ask": 0.018,
+        "midpoint": 0.009999999999999998,
+        "projected_probability": 0.0056666666666667104
+      },
+      {
+        "outcome": "0.6%+",
+        "bid": 0.002,
+        "ask": 0.009,
+        "midpoint": 0.0055,
+        "projected_probability": 0.002
+      }
+    ],
+    "volume": 19873.929456,
+    "liquidity": 7424.12059416
+  },
+  "discussion_findings": {
+    "polymarket": "Event metadata reports zero comments; direct Gamma comment-feed request returned an empty list.",
+    "kalshi": "Public market page and indexed searches provided prices and guides, but no verifiable event-specific post-PPI discussion. This does not establish that no private or logged-in discussion exists."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "subject": "November core PCE forecast: +0.249473% m/m, +3.357795% y/y \u2014 post-PPI update",
+  "html_path": "C:\\Users\\chira\\PycharmProjects\\BloombergFlyProject\\macro_forecasting\\output\\november_2026_post_ppi_email.html",
+  "text_path": "C:\\Users\\chira\\PycharmProjects\\BloombergFlyProject\\macro_forecasting\\output\\november_2026_post_ppi_email.txt",
+  "status": "local_review_copy_not_sent",
+  "template_reference": {
+    "sent_message_id": "1a1d52a29321835c",
+    "sent_at": "2026-11-13T13:47:53Z",
+    "subject": "October Core PCE estimate at 0.28% m/m"
+  },
+  "revision_contributions_bps": {
+    "Released PPI inputs, holding the old model fixed": 10.694615207423844,
+    "Correct CPI weights used in residual calculation": -6.076653176541704,
+    "Replace financial mapping and remove overlapping residual coverage": -8.421675343788646
+  },
+  "net_revision_bps": -3.803713312906506,
+  "postmortem_reference": "core_pce_2026-10_postmortem.json",
+  "postmortem_focus": [
+    "offsetting goods/residual misses",
+    "airline seasonal adjustment",
+    "seven financial components",
+    "residual coverage",
+    "fixed formula adjustment"
+  ]
+}

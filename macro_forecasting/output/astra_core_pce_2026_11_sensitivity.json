@@ -1,0 +1,44 @@
+{
+  "reference_month": "2026-11",
+  "scenarios": {
+    "fixed": {
+      "remainder_pct": 0.630562031902812,
+      "change_by_group_bp": {
+        "other_goods": 0.0,
+        "other_services": 0.0
+      },
+      "total_change_bp": 0.0,
+      "forecast_mom_pct": 0.31136624544083025
+    },
+    "release": {
+      "remainder_pct": 0.4279393851358325,
+      "change_by_group_bp": {
+        "other_goods": -0.7998116217149102,
+        "other_services": -0.6073741944990071
+      },
+      "total_change_bp": -1.4071858162139173,
+      "forecast_mom_pct": 0.29729438727869106
+    },
+    "neutral_6m": {
+      "remainder_pct": 0.09311032348125203,
+      "change_by_group_bp": {
+        "other_goods": -2.121481134339567,
+        "other_services": -1.61104547637297
+      },
+      "total_change_bp": -3.7325266107125374,
+      "forecast_mom_pct": 0.2740409793337049
+    },
+    "neutral_12_observations": {
+      "remainder_pct": 0.20097871547855753,
+      "change_by_group_bp": {
+        "other_goods": -1.6956926308739995,
+        "other_services": -1.2877031513829502
+      },
+      "total_change_bp": -2.9833957822569497,
+      "forecast_mom_pct": 0.28153228761826077
+    }
+  },
+  "checks": "passed",
+  "description": "Only November CPI feature varied. Prior fits and October BEA expenditure weights unchanged. Neutral uses prior arithmetic mean of fixed-feature observations.",
+  "limitations": "No historical monthly release weights for comparable validation. Alternative scenarios are not independently validated."
+}

@@ -1,0 +1,1000 @@
+{
+  "snapshot_type": "immutable_pre_release_forecast_vintage",
+  "status": "post_PPI_mechanical_diagnostic_mapping_review_required",
+  "reference_month": "2026-11",
+  "forecast_frozen_at_et": "2026-12-15T08:45:54.355980-05:00",
+  "release": {
+    "scheduled_at_et": "2026-12-23T08:30:00-05:00",
+    "agency": "U.S. Bureau of Economic Analysis",
+    "release_name": "Personal Income and Outlays, November 2026",
+    "annual_update_release": false
+  },
+  "next_input_release": null,
+  "published_forecast": {
+    "core_pce_mom_pct": 0.33368987377780635,
+    "core_pce_mom_bps": 33.368987377780634,
+    "core_pce_yoy_pct": 3.444622729564406,
+    "core_pce_yoy_display_pct": 3.444622729564406,
+    "core_pce_mom_range_pct": null,
+    "core_pce_yoy_range_pct": null,
+    "bea_one_decimal_mom_call_pct": 0.3,
+    "bea_one_decimal_yoy_call_pct": 3.4,
+    "point_label": "Unchanged mechanical bridge; banking mapping unresolved",
+    "forecast_range_interpretation": "No calibrated confidence interval assigned"
+  },
+  "index_arithmetic": {
+    "previous_month_index": 131.312,
+    "year_ago_index": 127.363,
+    "projected_target_index": 131.75017484705512,
+    "index_source": "FRED API"
+  },
+  "model_inputs": {
+    "release_stage": "November PPI complete; portfolio CES forecast through October",
+    "stale_inputs": [
+      {
+        "name": "Portfolio Mgmt",
+        "series_id": "CES5552390003",
+        "data_month": "2026-10"
+      }
+    ],
+    "pce_weights_reference": "2026-05",
+    "formula_effect_bps": -3.0,
+    "historical_calibration_bps": 0.0,
+    "software_treatment": "No separate software forecast; broad proxies/residual only"
+  },
+  "component_contributions": [
+    {
+      "component": "Rent, OER and other shelter",
+      "forecast_contribution_bps": 8.749231059683215,
+      "principal_source": "CPI rent, OER and lodging, PCE-weighted"
+    },
+    {
+      "component": "Core goods excluding medical goods",
+      "forecast_contribution_bps": -4.347813120932393,
+      "principal_source": "Selected goods proxies; remaining goods are in the residual"
+    },
+    {
+      "component": "Air transportation",
+      "forecast_contribution_bps": 2.5520012552673594,
+      "principal_source": "November NSA airline PPI, model STL seasonal adjustment"
+    },
+    {
+      "component": "Portfolio management",
+      "forecast_contribution_bps": 0.3638946995961168,
+      "principal_source": "CES earnings forecast through October under the existing annual-update proxy"
+    },
+    {
+      "component": "Healthcare, including medical goods",
+      "forecast_contribution_bps": 2.040756359366625,
+      "principal_source": "November medical CPI and PPI; detailed PPIs adjusted by model STL"
+    },
+    {
+      "component": "Other services and residual mapping",
+      "forecast_contribution_bps": 27.010917124799708,
+      "principal_source": "November financial PPIs (banking mapping unresolved), broad CPI proxies and residual"
+    },
+    {
+      "component": "Fisher-chain formula adjustment",
+      "forecast_contribution_bps": -3.0,
+      "principal_source": "Existing fixed bridge adjustment"
+    },
+    {
+      "component": "Historical model calibration",
+      "forecast_contribution_bps": 0.0,
+      "principal_source": "Disabled: only three realized months in the new portfolio regime"
+    }
+  ],
+  "component_sum_unrounded_bps": 33.36898737778063,
+  "kalshi_snapshot": {
+    "captured_at_et": "2026-12-15T08:38:36.978802-05:00",
+    "event_ticker": "KXPCECORE-26NOV",
+    "order_book_midpoint_implied_mean_pct": 0.22349999999999998,
+    "distribution": {
+      "mean_pct": 0.22349999999999998,
+      "median_pct": 0.2,
+      "mode_pct": 0.2,
+      "tied_modes_pct": [
+        0.2
+      ],
+      "buckets": [
+        {
+          "outcome": 0.0,
+          "probability": 0.020000000000000018
+        },
+        {
+          "outcome": 0.1,
+          "probability": 0.030000000000000027
+        },
+        {
+          "outcome": 0.2,
+          "probability": 0.6649999999999999
+        },
+        {
+          "outcome": 0.3,
+          "probability": 0.27
+        },
+        {
+          "outcome": 0.4,
+          "probability": 0.009999999999999998
+        },
+        {
+          "outcome": 0.5,
+          "probability": 0.005
+        }
+      ],
+      "survival_probabilities": [
+        0.98,
+        0.95,
+        0.28500000000000003,
+        0.015,
+        0.005
+      ],
+      "strikes": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4
+      ],
+      "max_monotonic_repair_probability": 0.0,
+      "quotes_jointly_feasible": true,
+      "mean_bid_bound_pct": 0.219,
+      "mean_ask_bound_pct": 0.22799999999999998,
+      "left_tail_probability": 0.020000000000000018,
+      "right_tail_probability": 0.005
+    },
+    "quotes": [
+      {
+        "strike": 0.1,
+        "bid": 0.93,
+        "ask": 0.97,
+        "ticker": "KXPCECORE-26NOV-T0.1"
+      },
+      {
+        "strike": 0.4,
+        "bid": 0.0,
+        "ask": 0.01,
+        "ticker": "KXPCECORE-26NOV-T0.4"
+      },
+      {
+        "strike": 0.3,
+        "bid": 0.01,
+        "ask": 0.02,
+        "ticker": "KXPCECORE-26NOV-T0.3"
+      },
+      {
+        "strike": 0.2,
+        "bid": 0.28,
+        "ask": 0.29,
+        "ticker": "KXPCECORE-26NOV-T0.2"
+      },
+      {
+        "strike": 0.0,
+        "bid": 0.97,
+        "ask": 0.99,
+        "ticker": "KXPCECORE-26NOV-T0.0"
+      }
+    ],
+    "quality": "Thin quotes; monotonic repair required; tails capped at boundary outcomes"
+  },
+  "external_forecasts": [
+    {
+      "source": "Cleveland Fed",
+      "as_of": "2026-12-14",
+      "mom_pct": 0.25,
+      "yoy_pct": 3.36,
+      "stage": "pre-PPI",
+      "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+    }
+  ],
+  "bridge_export": {
+    "generated_at": "2026-12-15T08:44:53",
+    "runtime_seconds": 9.727,
+    "date": "November 2026",
+    "reporting_month": "November 2026",
+    "data_month": "2026-11-01",
+    "release_status": {
+      "stage": "CPI-only / partial PPI",
+      "ppi_release_complete": false,
+      "stale_ppi_inputs": [
+        {
+          "name": "Portfolio Mgmt",
+          "series_id": "CES5552390003",
+          "data_month": "2026-10"
+        }
+      ]
+    },
+    "methodology": {
+      "reference": "McCully, Moyer & Stewart (2007), BEA NIPA Ch.5, BLS PCE-CPI Mapping",
+      "table_9_1u": "https://www.bea.gov/help/faq/555",
+      "bls_mapping": "https://www.bls.gov/cpi/additional-resources/pce-cpi-code-mapping.htm",
+      "formula_effect_bps": -3.0,
+      "historical_release_calibration": {
+        "adjustment_bps": 0.0,
+        "n": 3,
+        "method": "insufficient_history",
+        "portfolio_method_regime_start": "2026-08"
+      },
+      "pce_weights_as_of": "2026-05",
+      "cpi_weight_metadata": {
+        "method": "release_relative_importance_normalized_to_core",
+        "release_month": "2026-11",
+        "relative_importance_month": "2026-10",
+        "core_all_items_weight_pct": 78.919,
+        "source_path": "C:\\Users\\chira\\PycharmProjects\\BloombergFlyProject\\macro_forecasting\\output\\kalshi_accuracy\\cpi_nov2026_weights.json"
+      },
+      "detailed_ppi_seasonal_adjustment": {
+        "method": "robust STL on log levels through the target month",
+        "lookahead_safe": true,
+        "history_start_year": 2012,
+        "source_series_are_nsa": true
+      },
+      "portfolio_management_method": {
+        "description": "Uses seasonally adjusted WPU402 through July 2026; starting with August 2026, uses CES average hourly earnings as the preliminary price proxy implied by BEA's CES quantity-extrapolation method.",
+        "active_series": "CES5552390003",
+        "pce_core_weight_pct": 1.96,
+        "new_method_start_month": "2026-08",
+        "old_deflator_series": "WPU402",
+        "quantity_series": "CES5552390001",
+        "preliminary_price_proxy_series": "CES5552390003",
+        "clamp_bands_pct": [
+          -2.0,
+          2.0
+        ]
+      }
+    },
+    "core_cpi_sa": {
+      "mom_bps": 24.5,
+      "mom_pct": 0.2448,
+      "yoy_pct": 2.93,
+      "series_id": "CUSR0000SA0L1E"
+    },
+    "implied_core_pce": {
+      "uncalibrated_mom_bps": 33.4,
+      "calibration_bps": 0.0,
+      "mom_bps": 33.4,
+      "mom_pct": 0.3337,
+      "annualized_pct": 4.0
+    },
+    "expected_core_pce": {
+      "yoy_pct": 3.44,
+      "index_source": "FRED API",
+      "previous_month_index": 131.312,
+      "year_ago_index": 127.363,
+      "projected_index": 131.75
+    },
+    "wedge_decomposition_bps": {
+      "total": 8.9,
+      "shelter": -9.1,
+      "medical_scope_weight": 2.4,
+      "financial_services": 10.0,
+      "airfare_scope_swap": 2.6,
+      "food_services": 2.1,
+      "formula_effect": -3.0,
+      "historical_calibration": 0.0,
+      "other": 4.7
+    },
+    "translation_table": {
+      "cpi_reweighting": [
+        {
+          "component": "Rent",
+          "series_id": "CUSR0000SEHA",
+          "mom_pct": 0.21668952467890357,
+          "cpi_weight_pct": 9.773311876734374,
+          "pce_weight_pct": 4.5,
+          "cpi_contribution_bps": 2.1177743051082545,
+          "pce_contribution_bps": 0.975102861055066,
+          "translation_bps": -1.1426714440531884,
+          "treatment": "CPI reweighted"
+        },
+        {
+          "component": "OER",
+          "series_id": "CUSR0000SEHC",
+          "mom_pct": 0.2596896708433327,
+          "cpi_weight_pct": 32.808322457202955,
+          "pce_weight_pct": 13.5,
+          "cpi_contribution_bps": 8.519982459832956,
+          "pce_contribution_bps": 3.5058105563849917,
+          "translation_bps": -5.014171903447965,
+          "treatment": "CPI reweighted"
+        },
+        {
+          "component": "Lodging",
+          "series_id": "CUSR0000SEHB",
+          "mom_pct": 4.268317642243158,
+          "cpi_weight_pct": 1.699210583002826,
+          "pce_weight_pct": 1.0,
+          "cpi_contribution_bps": 7.252770509317243,
+          "pce_contribution_bps": 4.268317642243158,
+          "translation_bps": -2.9844528670740855,
+          "treatment": "CPI reweighted"
+        },
+        {
+          "component": "Used Cars",
+          "series_id": "CUSR0000SETA02",
+          "mom_pct": -1.5665810854367357,
+          "cpi_weight_pct": 3.310989748983135,
+          "pce_weight_pct": 3.2,
+          "cpi_contribution_bps": -5.186933914831904,
+          "pce_contribution_bps": -5.013059473397554,
+          "translation_bps": 0.17387444143435005,
+          "treatment": "CPI reweighted"
+        },
+        {
+          "component": "New Vehicles",
+          "series_id": "CUSR0000SETA01",
+          "mom_pct": 0.217313977012501,
+          "cpi_weight_pct": 4.721296519215905,
+          "pce_weight_pct": 4.2,
+          "cpi_contribution_bps": 1.0260037232460861,
+          "pce_contribution_bps": 0.9127187034525042,
+          "translation_bps": -0.11328501979358196,
+          "treatment": "CPI reweighted"
+        },
+        {
+          "component": "Med Svcs OOP",
+          "series_id": "CUSR0000SAM2",
+          "mom_pct": -0.12063276678020429,
+          "cpi_weight_pct": 8.640504821399157,
+          "pce_weight_pct": 4.8,
+          "cpi_contribution_bps": -1.0423280029830753,
+          "pce_contribution_bps": -0.5790372805449806,
+          "translation_bps": 0.46329072243809466,
+          "treatment": "CPI reweighted"
+        },
+        {
+          "component": "Med Goods OOP",
+          "series_id": "CUSR0000SAM1",
+          "mom_pct": 0.390685774543198,
+          "cpi_weight_pct": 1.7524297064078358,
+          "pce_weight_pct": 1.5,
+          "cpi_contribution_bps": 0.6846493571804544,
+          "pce_contribution_bps": 0.586028661814797,
+          "translation_bps": -0.09862069536565743,
+          "treatment": "CPI reweighted"
+        },
+        {
+          "component": "Apparel",
+          "series_id": "CUSR0000SAA",
+          "mom_pct": -0.08249078366244778,
+          "cpi_weight_pct": 3.1120515972072633,
+          "pce_weight_pct": 3.0,
+          "cpi_contribution_bps": -0.2567155750515994,
+          "pce_contribution_bps": -0.24747235098734333,
+          "translation_bps": 0.009243224064256095,
+          "treatment": "CPI reweighted"
+        },
+        {
+          "component": "Recreation",
+          "series_id": "CUSR0000SAR",
+          "mom_pct": 0.09243651786201568,
+          "cpi_weight_pct": 6.440781053992069,
+          "pce_weight_pct": 5.0,
+          "cpi_contribution_bps": 0.59536337294267,
+          "pce_contribution_bps": 0.4621825893100784,
+          "translation_bps": -0.13318078363259167,
+          "treatment": "CPI reweighted"
+        },
+        {
+          "component": "Edu/Comm",
+          "series_id": "CUSR0000SAE",
+          "mom_pct": 0.3582395087001089,
+          "cpi_weight_pct": 7.33410205400474,
+          "pce_weight_pct": 5.5,
+          "cpi_contribution_bps": 2.6273651165831176,
+          "pce_contribution_bps": 1.970317297850599,
+          "translation_bps": -0.6570478187325186,
+          "treatment": "CPI reweighted"
+        },
+        {
+          "component": "Airfares CPI",
+          "series_id": "CUSR0000SETG01",
+          "mom_pct": -0.00030458275207534413,
+          "cpi_weight_pct": 1.3849643305160988,
+          "pce_weight_pct": 0.0,
+          "cpi_contribution_bps": -0.0004218362473147799,
+          "pce_contribution_bps": 0.0,
+          "translation_bps": 0.0004218362473147799,
+          "treatment": "Removed / replaced"
+        },
+        {
+          "component": "Food Svcs",
+          "series_id": "CUSR0000SEFV",
+          "mom_pct": 0.3275539478607925,
+          "cpi_weight_pct": 0.0,
+          "pce_weight_pct": 6.5,
+          "cpi_contribution_bps": 0.0,
+          "pce_contribution_bps": 2.1291006610951513,
+          "translation_bps": 2.1291006610951513,
+          "treatment": "Added PCE scope"
+        }
+      ],
+      "ppi_pce_only": [
+        {
+          "component": "Portfolio Mgmt",
+          "series_id": "CES5552390003",
+          "data_month": "2026-10",
+          "raw_mom_pct": 0.18566056101842696,
+          "bridge_mom_pct": 0.18566056101842696,
+          "pce_weight_pct": 1.96,
+          "pce_contribution_bps": 0.3638946995961168,
+          "treatment": "CES AHE proxy"
+        },
+        {
+          "component": "Hospitals",
+          "series_id": "PCU622110622110",
+          "data_month": "2026-11",
+          "raw_mom_pct": -0.07671322950955073,
+          "bridge_mom_pct": 0.22445546500637895,
+          "pce_weight_pct": 6.0,
+          "pce_contribution_bps": 1.3467327900382737,
+          "treatment": "NSA to STL-SA"
+        },
+        {
+          "component": "Physicians",
+          "series_id": "WPU511101",
+          "data_month": "2026-11",
+          "raw_mom_pct": 0.010598574899312041,
+          "bridge_mom_pct": 0.13243903603388243,
+          "pce_weight_pct": 3.5,
+          "pce_contribution_bps": 0.46353662611858854,
+          "treatment": "NSA to STL-SA"
+        },
+        {
+          "component": "Nursing",
+          "series_id": "PCU6231106231101",
+          "data_month": "2026-11",
+          "raw_mom_pct": 0.00677229184513628,
+          "bridge_mom_pct": 0.11633692533454458,
+          "pce_weight_pct": 1.0,
+          "pce_contribution_bps": 0.11633692533454458,
+          "treatment": "NSA to STL-SA"
+        },
+        {
+          "component": "Home Health",
+          "series_id": "PCU621610621610",
+          "data_month": "2026-11",
+          "raw_mom_pct": 0.0005743792396373237,
+          "bridge_mom_pct": 0.21431727321080274,
+          "pce_weight_pct": 0.5,
+          "pce_contribution_bps": 0.10715863660540137,
+          "treatment": "NSA to STL-SA"
+        },
+        {
+          "component": "Banking",
+          "series_id": "WPU39",
+          "data_month": "2026-11",
+          "raw_mom_pct": 3.6718003875789273,
+          "bridge_mom_pct": 4.568148303045208,
+          "pce_weight_pct": 2.0,
+          "pce_contribution_bps": 9.136296606090417,
+          "treatment": "NSA to STL-SA"
+        },
+        {
+          "component": "Insurance",
+          "series_id": "WPU4111",
+          "data_month": "2026-11",
+          "raw_mom_pct": -0.021810683269218867,
+          "bridge_mom_pct": 0.3194118734865616,
+          "pce_weight_pct": 1.5,
+          "pce_contribution_bps": 0.47911781022984234,
+          "treatment": "NSA to STL-SA"
+        },
+        {
+          "component": "Airlines PPI",
+          "series_id": "PCU481111481111",
+          "data_month": "2026-11",
+          "raw_mom_pct": -0.8602562126853619,
+          "bridge_mom_pct": 3.0023544179615995,
+          "pce_weight_pct": 0.85,
+          "pce_contribution_bps": 2.5520012552673594,
+          "treatment": "NSA to STL-SA"
+        }
+      ],
+      "assembly_bps": [
+        {
+          "line": "Core CPI reference (not additive)",
+          "bps": 24.477787584584743
+        },
+        {
+          "line": "CPI-derived mapped components",
+          "bps": 8.970009868276467
+        },
+        {
+          "line": "PPI / PCE-only components",
+          "bps": 14.565075349280544
+        },
+        {
+          "line": "Residual CPI mapped to remaining PCE",
+          "bps": 12.833902160223623
+        },
+        {
+          "line": "Fisher / formula adjustment",
+          "bps": -3.0
+        },
+        {
+          "line": "Uncalibrated bridge",
+          "bps": 33.368987377780634
+        },
+        {
+          "line": "Historical calibration",
+          "bps": 0.0
+        },
+        {
+          "line": "FINAL CORE PCE",
+          "bps": 33.368987377780634
+        }
+      ]
+    },
+    "cpi_components": [
+      {
+        "name": "Rent",
+        "series_id": "CUSR0000SEHA",
+        "category": "shelter",
+        "source": "CPI",
+        "mom_pct": 0.2167,
+        "cpi_wt": 9.77,
+        "pce_wt": 4.5,
+        "cpi_bps": 2.1,
+        "pce_bps": 1.0
+      },
+      {
+        "name": "OER",
+        "series_id": "CUSR0000SEHC",
+        "category": "shelter",
+        "source": "CPI",
+        "mom_pct": 0.2597,
+        "cpi_wt": 32.81,
+        "pce_wt": 13.5,
+        "cpi_bps": 8.5,
+        "pce_bps": 3.5
+      },
+      {
+        "name": "Lodging",
+        "series_id": "CUSR0000SEHB",
+        "category": "shelter",
+        "source": "CPI",
+        "mom_pct": 4.2683,
+        "cpi_wt": 1.7,
+        "pce_wt": 1.0,
+        "cpi_bps": 7.3,
+        "pce_bps": 4.3
+      },
+      {
+        "name": "Used Cars",
+        "series_id": "CUSR0000SETA02",
+        "category": "goods",
+        "source": "CPI",
+        "mom_pct": -1.5666,
+        "cpi_wt": 3.31,
+        "pce_wt": 3.2,
+        "cpi_bps": -5.2,
+        "pce_bps": -5.0
+      },
+      {
+        "name": "New Vehicles",
+        "series_id": "CUSR0000SETA01",
+        "category": "goods",
+        "source": "CPI",
+        "mom_pct": 0.2173,
+        "cpi_wt": 4.72,
+        "pce_wt": 4.2,
+        "cpi_bps": 1.0,
+        "pce_bps": 0.9
+      },
+      {
+        "name": "Med Svcs OOP",
+        "series_id": "CUSR0000SAM2",
+        "category": "medical_oop",
+        "source": "CPI",
+        "mom_pct": -0.1206,
+        "cpi_wt": 8.64,
+        "pce_wt": 4.8,
+        "cpi_bps": -1.0,
+        "pce_bps": -0.6
+      },
+      {
+        "name": "Med Goods OOP",
+        "series_id": "CUSR0000SAM1",
+        "category": "medical_oop",
+        "source": "CPI",
+        "mom_pct": 0.3907,
+        "cpi_wt": 1.75,
+        "pce_wt": 1.5,
+        "cpi_bps": 0.7,
+        "pce_bps": 0.6
+      },
+      {
+        "name": "Apparel",
+        "series_id": "CUSR0000SAA",
+        "category": "goods",
+        "source": "CPI",
+        "mom_pct": -0.0825,
+        "cpi_wt": 3.11,
+        "pce_wt": 3.0,
+        "cpi_bps": -0.3,
+        "pce_bps": -0.2
+      },
+      {
+        "name": "Recreation",
+        "series_id": "CUSR0000SAR",
+        "category": "services",
+        "source": "CPI",
+        "mom_pct": 0.0924,
+        "cpi_wt": 6.44,
+        "pce_wt": 5.0,
+        "cpi_bps": 0.6,
+        "pce_bps": 0.5
+      },
+      {
+        "name": "Edu/Comm",
+        "series_id": "CUSR0000SAE",
+        "category": "services",
+        "source": "CPI",
+        "mom_pct": 0.3582,
+        "cpi_wt": 7.33,
+        "pce_wt": 5.5,
+        "cpi_bps": 2.6,
+        "pce_bps": 2.0
+      },
+      {
+        "name": "Airfares CPI",
+        "series_id": "CUSR0000SETG01",
+        "category": "transport",
+        "source": "CPI",
+        "mom_pct": -0.0003,
+        "cpi_wt": 1.38,
+        "pce_wt": 0.0,
+        "cpi_bps": -0.0,
+        "pce_bps": 0.0
+      },
+      {
+        "name": "Food Svcs",
+        "series_id": "CUSR0000SEFV",
+        "category": "food_services",
+        "source": "CPI",
+        "mom_pct": 0.3276,
+        "cpi_wt": 0.0,
+        "pce_wt": 6.5,
+        "cpi_bps": 0.0,
+        "pce_bps": 2.1
+      }
+    ],
+    "ppi_components": [
+      {
+        "name": "Portfolio Mgmt",
+        "series_id": "CES5552390003",
+        "category": "financial",
+        "source": "CES average hourly earnings forecast",
+        "data_month": "2026-10",
+        "mom_pct": 0.1857,
+        "raw_nsa_mom_pct": 0.1857,
+        "seasonal_adjustment_method": "preliminary_ces_ahe_proxy",
+        "pce_wt": 1.96,
+        "pce_bps": 0.4,
+        "note": "New BEA annual-update release proxy: CES average hourly earnings; employment quantity and WPU402 retained as diagnostics",
+        "method_meta": {
+          "mom_pct": 0.18566056101842696,
+          "raw_mom_pct": 0.18566056101842696,
+          "method": "preliminary_ces_ahe_proxy",
+          "source": "CES average hourly earnings forecast",
+          "price_proxy_series_id": "CES5552390003",
+          "price_proxy_data_month": "2026-10",
+          "price_proxy_mom_pct": 0.18566056101842696,
+          "quantity_mom_pct": 0.439027658810465,
+          "quantity_source": "CES quantity forecast",
+          "quantity_series_id": "CES5552390001",
+          "quantity_data_month": "2026-10",
+          "clamp_bands_pct": [
+            -2.0,
+            2.0
+          ],
+          "old_ppi_series_id": "WPU402",
+          "old_ppi_mom_pct": 1.3449779054783495,
+          "old_ppi_raw_mom_pct": -0.12613293972699724,
+          "old_ppi_sa_method": "robust_stl_sa",
+          "old_ppi_data_month": "2026-11",
+          "old_ppi_bps": 2.636156694737565
+        }
+      },
+      {
+        "name": "Hospitals",
+        "series_id": "PCU622110622110",
+        "category": "medical_nonoop",
+        "source": "PPI STL-SA",
+        "data_month": "2026-11",
+        "mom_pct": 0.2245,
+        "raw_nsa_mom_pct": -0.0767,
+        "seasonal_adjustment_method": "robust_stl_sa",
+        "pce_wt": 6.0,
+        "pce_bps": 1.3,
+        "note": "Correct BLS hospital aggregate; detailed PPI is NSA and is seasonally adjusted in the bridge",
+        "method_meta": {
+          "raw_mom_pct": -0.07671322950955073,
+          "data_month": "2026-11",
+          "is_current": true,
+          "seasonality": "Not Seasonally Adjusted at source",
+          "method": "robust_stl_sa",
+          "model_mom_pct": 0.22445546500637895,
+          "seasonal_wedge_pct": -0.30116869451592965,
+          "history_start": "2012-01",
+          "observations": 179
+        }
+      },
+      {
+        "name": "Physicians",
+        "series_id": "WPU511101",
+        "category": "medical_nonoop",
+        "source": "PPI STL-SA",
+        "data_month": "2026-11",
+        "mom_pct": 0.1324,
+        "raw_nsa_mom_pct": 0.0106,
+        "seasonal_adjustment_method": "robust_stl_sa",
+        "pce_wt": 3.5,
+        "pce_bps": 0.5,
+        "note": "BLS physician-care commodity index; NSA, seasonally adjusted in the bridge",
+        "method_meta": {
+          "raw_mom_pct": 0.010598574899312041,
+          "data_month": "2026-11",
+          "is_current": true,
+          "seasonality": "Not Seasonally Adjusted at source",
+          "method": "robust_stl_sa",
+          "model_mom_pct": 0.13243903603388243,
+          "seasonal_wedge_pct": -0.1218404611345704,
+          "history_start": "2012-01",
+          "observations": 179
+        }
+      },
+      {
+        "name": "Nursing",
+        "series_id": "PCU6231106231101",
+        "category": "medical_nonoop",
+        "source": "PPI STL-SA",
+        "data_month": "2026-11",
+        "mom_pct": 0.1163,
+        "raw_nsa_mom_pct": 0.0068,
+        "seasonal_adjustment_method": "robust_stl_sa",
+        "pce_wt": 1.0,
+        "pce_bps": 0.1,
+        "note": "Medicare and Medicaid nursing-care index; NSA, seasonally adjusted in the bridge",
+        "method_meta": {
+          "raw_mom_pct": 0.00677229184513628,
+          "data_month": "2026-11",
+          "is_current": true,
+          "seasonality": "Not Seasonally Adjusted at source",
+          "method": "robust_stl_sa",
+          "model_mom_pct": 0.11633692533454458,
+          "seasonal_wedge_pct": -0.1095646334894083,
+          "history_start": "2012-01",
+          "observations": 179
+        }
+      },
+      {
+        "name": "Home Health",
+        "series_id": "PCU621610621610",
+        "category": "medical_nonoop",
+        "source": "PPI STL-SA",
+        "data_month": "2026-11",
+        "mom_pct": 0.2143,
+        "raw_nsa_mom_pct": 0.0006,
+        "seasonal_adjustment_method": "robust_stl_sa",
+        "pce_wt": 0.5,
+        "pce_bps": 0.1,
+        "note": "Home-health-care industry index; NSA, seasonally adjusted in the bridge",
+        "method_meta": {
+          "raw_mom_pct": 0.0005743792396373237,
+          "data_month": "2026-11",
+          "is_current": true,
+          "seasonality": "Not Seasonally Adjusted at source",
+          "method": "robust_stl_sa",
+          "model_mom_pct": 0.21431727321080274,
+          "seasonal_wedge_pct": -0.21374289397116542,
+          "history_start": "2012-01",
+          "observations": 179
+        }
+      },
+      {
+        "name": "Banking",
+        "series_id": "WPU39",
+        "category": "financial",
+        "source": "PPI STL-SA",
+        "data_month": "2026-11",
+        "mom_pct": 4.5681,
+        "raw_nsa_mom_pct": 3.6718,
+        "seasonal_adjustment_method": "robust_stl_sa",
+        "pce_wt": 2.0,
+        "pce_bps": 9.1,
+        "note": "Correct banking proxy; replaces mislabeled securities-brokerage series WPU4011",
+        "method_meta": {
+          "raw_mom_pct": 3.6718003875789273,
+          "data_month": "2026-11",
+          "is_current": true,
+          "seasonality": "Not Seasonally Adjusted at source",
+          "method": "robust_stl_sa",
+          "model_mom_pct": 4.568148303045208,
+          "seasonal_wedge_pct": -0.896347915466281,
+          "history_start": "2012-01",
+          "observations": 179
+        }
+      },
+      {
+        "name": "Insurance",
+        "series_id": "WPU4111",
+        "category": "financial",
+        "source": "PPI STL-SA",
+        "data_month": "2026-11",
+        "mom_pct": 0.3194,
+        "raw_nsa_mom_pct": -0.0218,
+        "seasonal_adjustment_method": "robust_stl_sa",
+        "pce_wt": 1.5,
+        "pce_bps": 0.5,
+        "note": "Correct insurance series; replaces mislabeled investment-banking series WPU4031",
+        "method_meta": {
+          "raw_mom_pct": -0.021810683269218867,
+          "data_month": "2026-11",
+          "is_current": true,
+          "seasonality": "Not Seasonally Adjusted at source",
+          "method": "robust_stl_sa",
+          "model_mom_pct": 0.3194118734865616,
+          "seasonal_wedge_pct": -0.34122255675578045,
+          "history_start": "2012-01",
+          "observations": 179
+        }
+      },
+      {
+        "name": "Airlines PPI",
+        "series_id": "PCU481111481111",
+        "category": "transport",
+        "source": "PPI STL-SA",
+        "data_month": "2026-11",
+        "mom_pct": 3.0024,
+        "raw_nsa_mom_pct": -0.8603,
+        "seasonal_adjustment_method": "robust_stl_sa",
+        "pce_wt": 0.85,
+        "pce_bps": 2.6,
+        "note": "PCE air transport uses this PPI rather than CPI airfares; NSA, seasonally adjusted in the bridge",
+        "method_meta": {
+          "raw_mom_pct": -0.8602562126853619,
+          "data_month": "2026-11",
+          "is_current": true,
+          "seasonality": "Not Seasonally Adjusted at source",
+          "method": "robust_stl_sa",
+          "model_mom_pct": 3.0023544179615995,
+          "seasonal_wedge_pct": -3.8626106306469614,
+          "history_start": "2012-01",
+          "observations": 179
+        }
+      }
+    ],
+    "kalshi_snapshot": {
+      "mom_event": "KXPCECORE-26NOV",
+      "mom_expected_value": 0.224,
+      "mom_modal_value": 0.2,
+      "mom_modal_probability": 0.665,
+      "mom_coinflip_range": "0.2%-0.3%",
+      "yoy_event": null,
+      "yoy_expected_value": null,
+      "yoy_coinflip_range": null
+    }
+  },
+  "post_ppi_revision": {
+    "benchmark_path": "C:\\Users\\chira\\PycharmProjects\\BloombergFlyProject\\macro_forecasting\\vintages\\core_pce_2026-11_prerelease_2026-12-10_101518.json",
+    "revision_bps": 4.61796203088214,
+    "components": [
+      {
+        "component": "Banking",
+        "series_id": "WPU39",
+        "data_month": "2026-11",
+        "raw_mom_pct": 3.6718003875789273,
+        "bridge_mom_pct": 4.568148303045208,
+        "pce_weight_pct": 2.0,
+        "pce_contribution_bps": 9.136296606090417,
+        "treatment": "NSA to STL-SA",
+        "prior_model_mom_pct": 0.060010289966751514,
+        "prior_contribution_bps": 0.12002057993350303,
+        "revision_bps": 9.016276026156914
+      },
+      {
+        "component": "Airlines PPI",
+        "series_id": "PCU481111481111",
+        "data_month": "2026-11",
+        "raw_mom_pct": -0.8602562126853619,
+        "bridge_mom_pct": 3.0023544179615995,
+        "pce_weight_pct": 0.85,
+        "pce_contribution_bps": 2.5520012552673594,
+        "treatment": "NSA to STL-SA",
+        "prior_model_mom_pct": 1.0295145071289267,
+        "prior_contribution_bps": 0.8750873310595877,
+        "revision_bps": 1.6769139242077717
+      },
+      {
+        "component": "Hospitals",
+        "series_id": "PCU622110622110",
+        "data_month": "2026-11",
+        "raw_mom_pct": -0.07671322950955073,
+        "bridge_mom_pct": 0.22445546500637895,
+        "pce_weight_pct": 6.0,
+        "pce_contribution_bps": 1.3467327900382737,
+        "treatment": "NSA to STL-SA",
+        "prior_model_mom_pct": 0.3042383419277163,
+        "prior_contribution_bps": 1.8254300515662978,
+        "revision_bps": -0.47869726152802405
+      },
+      {
+        "component": "Insurance",
+        "series_id": "WPU4111",
+        "data_month": "2026-11",
+        "raw_mom_pct": -0.021810683269218867,
+        "bridge_mom_pct": 0.3194118734865616,
+        "pce_weight_pct": 1.5,
+        "pce_contribution_bps": 0.47911781022984234,
+        "treatment": "NSA to STL-SA",
+        "prior_model_mom_pct": 0.10734780148142685,
+        "prior_contribution_bps": 0.16102170222214027,
+        "revision_bps": 0.31809610800770205
+      },
+      {
+        "component": "Physicians",
+        "series_id": "WPU511101",
+        "data_month": "2026-11",
+        "raw_mom_pct": 0.010598574899312041,
+        "bridge_mom_pct": 0.13243903603388243,
+        "pce_weight_pct": 3.5,
+        "pce_contribution_bps": 0.46353662611858854,
+        "treatment": "NSA to STL-SA",
+        "prior_model_mom_pct": 0.09205408690222379,
+        "prior_contribution_bps": 0.32218930415778324,
+        "revision_bps": 0.1413473219608053
+      },
+      {
+        "component": "Home Health",
+        "series_id": "PCU621610621610",
+        "data_month": "2026-11",
+        "raw_mom_pct": 0.0005743792396373237,
+        "bridge_mom_pct": 0.21431727321080274,
+        "pce_weight_pct": 0.5,
+        "pce_contribution_bps": 0.10715863660540137,
+        "treatment": "NSA to STL-SA",
+        "prior_model_mom_pct": 0.04875631364702204,
+        "prior_contribution_bps": 0.02437815682351102,
+        "revision_bps": 0.08278047978189035
+      },
+      {
+        "component": "Nursing",
+        "series_id": "PCU6231106231101",
+        "data_month": "2026-11",
+        "raw_mom_pct": 0.00677229184513628,
+        "bridge_mom_pct": 0.11633692533454458,
+        "pce_weight_pct": 1.0,
+        "pce_contribution_bps": 0.11633692533454458,
+        "treatment": "NSA to STL-SA",
+        "prior_model_mom_pct": 0.17843831649775443,
+        "prior_contribution_bps": 0.17843831649775443,
+        "revision_bps": -0.062101391163209854
+      },
+      {
+        "component": "Portfolio Mgmt",
+        "series_id": "CES5552390003",
+        "data_month": "2026-10",
+        "raw_mom_pct": 0.18566056101842696,
+        "bridge_mom_pct": 0.18566056101842696,
+        "pce_weight_pct": 1.96,
+        "pce_contribution_bps": 0.3638946995961168,
+        "treatment": "CES AHE proxy",
+        "prior_model_mom_pct": 0.18566056101842696,
+        "prior_contribution_bps": 0.3638946995961168,
+        "revision_bps": 0.0
+      }
+    ],
+    "residual_revision_bps": -6.076653176541708,
+    "cpi_weight_metadata": {
+      "method": "release_relative_importance_normalized_to_core",
+      "release_month": "2026-11",
+      "relative_importance_month": "2026-10",
+      "core_all_items_weight_pct": 78.919,
+      "source_path": "C:\\Users\\chira\\PycharmProjects\\BloombergFlyProject\\macro_forecasting\\output\\kalshi_accuracy\\cpi_nov2026_weights.json"
+    },
+    "mapping_audit": "WPU39 is not validated for the full banking weight. BEA uses checking-account CPI for explicit financial service charges and fees; implicit services require separate treatment.",
+    "residual_audit": "Release-vintage normalized CPI weights now used. Remaining PCE contribution 12.833902160223623 bp; still an inferred basket, not a direct PCE observation."
+  }
+}

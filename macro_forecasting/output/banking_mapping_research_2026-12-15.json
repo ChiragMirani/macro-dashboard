@@ -1,0 +1,175 @@
+{
+  "captured_at_et": "2026-12-15T08:49:51.900501-05:00",
+  "target_month": "2026-11",
+  "bea_vintage": "C:\\Users\\chira\\PycharmProjects\\BloombergFlyProject\\macro_forecasting\\vintages\\BEA_FlatFiles_2026-11-25.zip",
+  "bls_inputs": [
+    {
+      "series_id": "CUUR0000SS68021",
+      "november_level": 195.351,
+      "october_level": 195.351,
+      "november_nsa_mom_pct": 0.0
+    },
+    {
+      "series_id": "WPU39",
+      "november_level": 111.809,
+      "october_level": 107.849,
+      "november_nsa_mom_pct": 3.6718003875789273
+    },
+    {
+      "series_id": "WPU3911",
+      "november_level": 286.867,
+      "october_level": 260.799,
+      "november_nsa_mom_pct": 9.99543709906865
+    },
+    {
+      "series_id": "WPU3912",
+      "november_level": 125.086,
+      "october_level": 119.956,
+      "november_nsa_mom_pct": 4.276568074960818
+    },
+    {
+      "series_id": "WPU392",
+      "november_level": 85.026,
+      "october_level": 86.537,
+      "november_nsa_mom_pct": -1.7460739336931153
+    },
+    {
+      "series_id": "WPU3931",
+      "november_level": 113.334,
+      "october_level": 111.687,
+      "november_nsa_mom_pct": 1.4746568535281668
+    },
+    {
+      "series_id": "PCU5221105221103",
+      "november_level": 131.992,
+      "october_level": 130.875,
+      "november_nsa_mom_pct": 0.8534861509073455
+    }
+  ],
+  "bea_spending_weights": [
+    {
+      "code": "DIMCRC",
+      "component": "Commercial banks",
+      "2026M05_saar_millions": 278135.0,
+      "2026M05_core_share_pct": 1.421081526144533,
+      "2026M10_saar_millions": 282427.0,
+      "2026M10_core_share_pct": 1.4079643280673988,
+      "october_bea_price_mom_pct": 0.7007033541865493
+    },
+    {
+      "code": "DIMNRC",
+      "component": "Other depository institutions and regulated investment companies",
+      "2026M05_saar_millions": 257373.0,
+      "2026M05_core_share_pct": 1.3150017639937328,
+      "2026M10_saar_millions": 264237.0,
+      "2026M10_core_share_pct": 1.317282944461915,
+      "october_bea_price_mom_pct": -0.27342053359726837
+    },
+    {
+      "code": "DPENRC",
+      "component": "Pension funds",
+      "2026M05_saar_millions": 85645.0,
+      "2026M05_core_share_pct": 0.4375879601871341,
+      "2026M10_saar_millions": 86809.0,
+      "2026M10_core_share_pct": 0.4327630692363082,
+      "october_bea_price_mom_pct": -0.23314003994564514
+    },
+    {
+      "code": "DFEERC",
+      "component": "Financial service charges and fees",
+      "2026M05_saar_millions": 149753.0,
+      "2026M05_core_share_pct": 0.7651364329721979,
+      "2026M10_saar_millions": 150908.0,
+      "2026M10_core_share_pct": 0.7523115028662097,
+      "october_bea_price_mom_pct": 0.0
+    },
+    {
+      "code": "DEQTRC",
+      "component": "Securities commissions",
+      "2026M05_saar_millions": 45163.0,
+      "2026M05_core_share_pct": 0.23075235035240277,
+      "2026M10_saar_millions": 44146.0,
+      "2026M10_core_share_pct": 0.22007808469750903,
+      "october_bea_price_mom_pct": 0.3589453364240214
+    },
+    {
+      "code": "DPMIRC",
+      "component": "Portfolio management and investment advice services",
+      "2026M05_saar_millions": 366297.0,
+      "2026M05_core_share_pct": 1.8715296520832114,
+      "2026M10_saar_millions": 382382.0,
+      "2026M10_core_share_pct": 1.9062632669506387,
+      "october_bea_price_mom_pct": 0.2683681407817051
+    },
+    {
+      "code": "DTRURC",
+      "component": "Trust, fiduciary, and custody activities",
+      "2026M05_saar_millions": 27547.0,
+      "2026M05_core_share_pct": 0.14074651806030686,
+      "2026M10_saar_millions": 28366.0,
+      "2026M10_core_share_pct": 0.14141111200402168,
+      "october_bea_price_mom_pct": 0.0
+    },
+    {
+      "code": "DIMPRC",
+      "component": "Financial services furnished without payment (107)",
+      "2026M05_saar_millions": 621153.0,
+      "2026M05_core_share_pct": 3.1736712503254,
+      "2026M10_saar_millions": 633473.0,
+      "2026M10_core_share_pct": 3.158010341765622,
+      "october_bea_price_mom_pct": 0.16479374485021125
+    },
+    {
+      "code": "DFNLRC",
+      "component": "Financial services",
+      "2026M05_saar_millions": 1209913.0,
+      "2026M05_core_share_pct": 6.181836203793519,
+      "2026M10_saar_millions": 1239274.0,
+      "2026M10_core_share_pct": 6.1780693230512576,
+      "october_bea_price_mom_pct": 0.17985952024839325
+    }
+  ],
+  "note": "October shares are nominal expenditure approximations to contribution weights, not exact Fisher-chain weights. Parent and child rows overlap; do not sum them all.",
+  "historical_mapping_diagnostics": [
+    {
+      "bea_price_code": "DFEERG",
+      "proxy": "CUUR0000SS68021",
+      "n": 32,
+      "mae_monthly_percentage_points": 7.44305024294456e-05,
+      "correlation": 0.9999999812405651,
+      "qualification": "Same-month raw NSA BLS move versus BEA SA price change. Mapping diagnostic, not a release-vintage backtest or model-SA accuracy score."
+    },
+    {
+      "bea_price_code": "DFEERG",
+      "proxy": "WPU39",
+      "n": 34,
+      "mae_monthly_percentage_points": 1.573347160853591,
+      "correlation": 0.29049638140038364,
+      "qualification": "Same-month raw NSA BLS move versus BEA SA price change. Mapping diagnostic, not a release-vintage backtest or model-SA accuracy score."
+    },
+    {
+      "bea_price_code": "DIMCRG",
+      "proxy": "WPU39",
+      "n": 34,
+      "mae_monthly_percentage_points": 1.6697874882831927,
+      "correlation": 0.05070757937932096,
+      "qualification": "Same-month raw NSA BLS move versus BEA SA price change. Mapping diagnostic, not a release-vintage backtest or model-SA accuracy score."
+    },
+    {
+      "bea_price_code": "DIMPRG",
+      "proxy": "WPU39",
+      "n": 34,
+      "mae_monthly_percentage_points": 1.5656723563704706,
+      "correlation": 0.2804468637998772,
+      "qualification": "Same-month raw NSA BLS move versus BEA SA price change. Mapping diagnostic, not a release-vintage backtest or model-SA accuracy score."
+    },
+    {
+      "bea_price_code": "DTRURG",
+      "proxy": "PCU5221105221103",
+      "n": 34,
+      "mae_monthly_percentage_points": 0.0009670512172511123,
+      "correlation": 0.9999996741909233,
+      "qualification": "Same-month raw NSA BLS move versus BEA SA price change. Mapping diagnostic, not a release-vintage backtest or model-SA accuracy score."
+    }
+  ]
+}
