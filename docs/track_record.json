@@ -7,7 +7,7 @@
       "release_group": "Inflation",
       "target_period": "November 2026",
       "release_iso": "2026-12-23T08:30:00-05:00",
-      "snapshot_at_utc": "2026-12-16T08:00:15.039243+00:00",
+      "snapshot_at_utc": "2026-12-16T20:16:47.151245+00:00",
       "house_raw": "0.334% m/m | 3.44% y/y",
       "house_value": 0.334,
       "kalshi_raw": "no live Kalshi market found",
@@ -40,11 +40,11 @@
       "release_group": "Labor",
       "target_period": "Week ending December 12, 2026",
       "release_iso": "2026-12-17T08:30:00-05:00",
-      "snapshot_at_utc": "2026-12-16T08:00:15.039243+00:00",
+      "snapshot_at_utc": "2026-12-16T20:16:47.151245+00:00",
       "house_raw": "204,475",
       "house_value": 204475.0,
-      "kalshi_raw": "189,075",
-      "kalshi_value": 189075.0,
+      "kalshi_raw": "189,550",
+      "kalshi_value": 189550.0,
       "kalshi_url": "https://kalshi.com/markets/kxjoblessclaims-26dec17",
       "release_source_url": "https://www.dol.gov/ui/data.pdf",
       "fred_series": "ICSA",
@@ -59,7 +59,7 @@
       "house_direction_correct": null,
       "release_date_pretty": "Dec 17, 2026",
       "house_display": "204,475",
-      "kalshi_display": "189,075",
+      "kalshi_display": "189,550",
       "actual_display": null,
       "house_error_display": null,
       "kalshi_error_display": null,
@@ -119,7 +119,7 @@
       "house_error_abs": 0.23766066684318235,
       "kalshi_error_abs": 0.18066066684318235,
       "winner": "kalshi",
-      "settled_at_utc": "2026-12-16T08:00:15.090270+00:00",
+      "settled_at_utc": "2026-12-16T20:16:47.226330+00:00",
       "actual_consensus_side": "below",
       "house_consensus_side": "above",
       "house_direction_correct": 0,
@@ -708,5 +708,5 @@
     "house_mean_abs_error": 2279.2023810144606,
     "kalshi_mean_abs_error": 1612.7980155974697
   },
-  "last_updated_utc": "2026-12-16T08:00:35.389302+00:00"
+  "last_updated_utc": "2026-12-16T20:17:07.580782+00:00"
 }
