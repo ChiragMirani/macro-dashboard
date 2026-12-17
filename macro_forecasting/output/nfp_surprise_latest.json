@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T23:27:58.422322+00:00",
+  "generated_at_utc": "2026-12-17T23:13:03.719508+00:00",
   "target_month": "2026-12",
   "threshold_k": 75.0,
   "house_forecast_k": 62.666666666666664,
@@ -527,8 +527,8 @@
       "ma12": 78.08333333333333,
       "mean_reversion_3m": -15.416666666666664,
       "payroll_momentum_12": -5.833333333333333,
-      "claims_delta_k": -4.0,
-      "claims_accel_k": -1.0,
+      "claims_delta_k": -8.75,
+      "claims_accel_k": -5.75,
       "claims_vol_3m_k": 2.9474565306378993,
       "claims_vol_6m_k": 9.539937980231667,
       "biz_days": 22.0,
