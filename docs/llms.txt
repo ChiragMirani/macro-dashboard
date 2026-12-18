@@ -2,7 +2,7 @@
 
 > Live US macroeconomic release calendar with house model forecasts and Kalshi market consensus, maintained by Chirag Mirani.
 
-Updated: Friday, December 18, 2026 11:42 AM ET
+Updated: Friday, December 18, 2026 04:02 PM ET
 Machine-readable feed: https://chiragmirani.github.io/macro-dashboard/dashboard_data.json
 Plain-language guide (what the table is, how to read it, how it was built, track record): https://chiragmirani.github.io/macro-dashboard/how-to-use-macro-forecasts.html
 
@@ -22,7 +22,7 @@ BLS (CPI, PPI, Employment Situation/CES/CPS); BEA PCE data and methodology; DOL 
   Last release: Week ending Oct 31, 2026: 189,000.
 - **ADP** (Labor) â€” releases Wednesday, January 06, 2027 at 8:15 AM ET.
   House forecast: 87k.
-  Kalshi consensus: 27k.
+  Kalshi consensus: 28k.
   Last release: October 2026: 86k.
 - **NFP** (Labor) â€” releases Friday, January 08, 2027 at 8:30 AM ET.
   House forecast: 63k.
