@@ -1,10 +1,10 @@
 {
   "created_by": "Chirag Mirani",
-  "generated_at_et": "Thursday, December 17, 2026 04:05 PM ET",
-  "generated_at_iso": "2026-12-17T16:05:47.822448-05:00",
-  "current_day": "Thursday",
-  "current_date": "December 17, 2026",
-  "current_time": "04:05 PM ET",
+  "generated_at_et": "Friday, December 18, 2026 11:42 AM ET",
+  "generated_at_iso": "2026-12-18T11:42:26.255931-05:00",
+  "current_day": "Friday",
+  "current_date": "December 18, 2026",
+  "current_time": "11:42 AM ET",
   "next_event": {
     "key": "core_pce",
     "label": "Core PCE",
@@ -14,7 +14,7 @@
     "release_date": "December 23, 2026",
     "release_time": "8:30 AM ET",
     "release_iso": "2026-12-23T08:30:00-05:00",
-    "hours_until_release": 136,
+    "hours_until_release": 116,
     "schedule_source": "seeded_official_schedule",
     "house_forecast": "0.334% m/m | 3.44% y/y",
     "kalshi_consensus": "no live Kalshi market found",
@@ -37,7 +37,7 @@
       "release_date": "December 23, 2026",
       "release_time": "8:30 AM ET",
       "release_iso": "2026-12-23T08:30:00-05:00",
-      "hours_until_release": 136,
+      "hours_until_release": 116,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "0.334% m/m | 3.44% y/y",
       "kalshi_consensus": "no live Kalshi market found",
@@ -59,12 +59,12 @@
       "release_date": "December 24, 2026",
       "release_time": "8:30 AM ET",
       "release_iso": "2026-12-24T08:30:00-05:00",
-      "hours_until_release": 160,
+      "hours_until_release": 140,
       "schedule_source": "weekly_rule",
-      "house_forecast": "204,475",
+      "house_forecast": "200,763",
       "kalshi_consensus": "no live Kalshi market found",
       "last_release": "Week ending Oct 31, 2026: 189,000",
-      "risk": "normal surprise risk",
+      "risk": "elevated surprise risk",
       "status": "live",
       "notes": "Weekly model output with surprise-risk overlay.",
       "model_source": "macro_forecasting/output/weekly_claims_forecast_latest.json",
@@ -81,7 +81,7 @@
       "release_date": "January 06, 2027",
       "release_time": "8:15 AM ET",
       "release_iso": "2027-01-06T08:15:00-05:00",
-      "hours_until_release": 472,
+      "hours_until_release": 452,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "87k",
       "kalshi_consensus": "27k",
@@ -105,7 +105,28 @@
         "news_search_url": "https://news.google.com/search?q=December+2026+macro+data+forecast+adjustment",
         "official_guidance": [],
         "guidance_hit_count": 0,
-        "news_headlines": []
+        "news_headlines": [
+          {
+            "title": "Eurosystem staff macroeconomic projections for the euro area, December 2026 - European Central Bank",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLWo3MXJSaWxSOTdyYXg1LUxwSGxQdWZvTHh3MFJObnFxWlNZR0xBMmxnQkl6RHNGeWJIQUZRQkFPS2ZmTVdNRUFXQkxZNVZLc3dHN1ZJNlZiX1l2dHJsN1d3Umg1c0tMUGVnTmV2V2Y3V2lMRlktZU81YV9WY3BiZ2NsMjJxRGw5emR4QnpXODN1aFBmWS1VTzBPYy1saXlNVjRmdDJNVE4?oc=5",
+            "published": "Thu, 17 Dec 2026 14:48:02 GMT"
+          },
+          {
+            "title": "Provincial Economic Forecast - TD Economics",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93Mi1JV092cDdoS2ZmejhqczhCWmlhTkZMaW9GdmthRUd0ZVRqcDd1RGdzOFBsTUJocjhZcnYySmgwQ2JWU2Y4T24xeUtUNXhwT0VNQ2E0UjdFNm5vSExqemlFWQ?oc=5",
+            "published": "Mon, 14 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Farm Sector Income & Finances - Farm Sector Income Forecast - USDA Economic Research Service (.gov)",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQczdOZzVSMEZOSnBQc2twSlhzNGw2VGZkemFMVWFiYTBJQU94b3NYM2lDdTBGSTJIdDFZT3FWNWVDeU13NjRueUNnc1Vob19oWDlRNGxaZFo5OXNBclV2VkFNVW5KRkZTY3p4WmExd1lhSUxUOWlGWnVza01sTm9KMkFRQ2o1LUJPUVR4d1A3bnAyZjdsNWFrc3NXMVl0aW5J?oc=5",
+            "published": "Wed, 02 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Power Factor Correction Modules Market Growth to 2035 Supported by Semiconductor Fabs and AI Data Centers - News and Statistics - IndexBox",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNejFzYUg4RlFIaWYxN3BRcXg1S3h2NXdmUWtjVzBOU2pyV2VXNjZqZjhiaGdvTl91bWp3czlRbmFiS1EtRzQ5Qm5qY0c2LVpBMmRSQjdtMzk4b01SQVQ5amY2enBGdXVXd1otdGZQbjhDTE9EbDg3bUJhZ1VJUlZpOG0tYkszdWFrc1VCendZQTk4N1hNTUNYT2ZTUU52bHVaM0dpbXg2OGJwWTR5ZnBfMXJnQnpGZ1VSWTRlZUxwektCMTk4RWdLQlRWMzVXdm5HMzNHd1ZrREw5VDZ4NG1F?oc=5",
+            "published": "Fri, 18 Dec 2026 12:26:11 GMT"
+          }
+        ]
       }
     },
     {
@@ -117,10 +138,10 @@
       "release_date": "January 08, 2027",
       "release_time": "8:30 AM ET",
       "release_iso": "2027-01-08T08:30:00-05:00",
-      "hours_until_release": 520,
+      "hours_until_release": 500,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "63k",
-      "kalshi_consensus": "75k",
+      "kalshi_consensus": "77k",
       "last_release": "November 2026: -6k",
       "risk": "elevated surprise risk",
       "status": "live",
@@ -130,8 +151,8 @@
       "release_source_url": "https://www.bls.gov/news.release/empsit.toc.htm",
       "consensus_review": {
         "required": false,
-        "gap_value": -11.958333333333336,
-        "gap_display": "-12k",
+        "gap_value": -14.58333333333335,
+        "gap_display": "-15k",
         "threshold": 40.0,
         "threshold_display": "40k",
         "house_side": "below Kalshi"
@@ -146,7 +167,7 @@
       "release_date": "January 08, 2027",
       "release_time": "8:30 AM ET",
       "release_iso": "2027-01-08T08:30:00-05:00",
-      "hours_until_release": 520,
+      "hours_until_release": 500,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "4.00%",
       "kalshi_consensus": "no live Kalshi market found",
@@ -168,7 +189,7 @@
       "release_date": "January 13, 2027",
       "release_time": "8:30 AM ET",
       "release_iso": "2027-01-13T08:30:00-05:00",
-      "hours_until_release": 640,
+      "hours_until_release": 620,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "0.188% m/m | 2.88% y/y",
       "kalshi_consensus": "2.81% y/y",
@@ -11092,7 +11113,7 @@
     "period": "November 2026",
     "data_month": "2026-11-01",
     "generated_at": "2026-12-15T18:01:43",
-    "updated_display": "Thursday, December 17, 2026 04:05 PM ET",
+    "updated_display": "Friday, December 18, 2026 11:42 AM ET",
     "source_path": "macro_forecasting/output/core_pce_bridge_latest.json",
     "model_source": "macro_forecasting/cpi_to_pce_bridge.py",
     "core_cpi_mom": 0.2448,

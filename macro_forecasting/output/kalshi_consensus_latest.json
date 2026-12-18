@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T21:05:47.213265+00:00",
+  "generated_at_utc": "2026-12-18T16:42:25.739361+00:00",
   "events": {
     "weekly_claims": {
       "key": "weekly_claims",
@@ -36,7 +36,7 @@
       "event_ticker": "KXCPICOREYOY-26DEC",
       "kind": "threshold",
       "market_count": 15,
-      "implied_value": 2.8100000000000005,
+      "implied_value": 2.8095000000000003,
       "consensus_label": "2.81% y/y",
       "kalshi_url": "https://kalshi.com/markets/kxcpicoreyoy-26dec",
       "title": "Core CPI YoY in December"
@@ -46,8 +46,8 @@
       "event_ticker": "KXPAYROLLS-26DEC",
       "kind": "threshold",
       "market_count": 13,
-      "implied_value": 74.625,
-      "consensus_label": "75k",
+      "implied_value": 77.25000000000001,
+      "consensus_label": "77k",
       "kalshi_url": "https://kalshi.com/markets/kxpayrolls-26dec",
       "title": "Jobs numbers in Dec 2026?"
     },
