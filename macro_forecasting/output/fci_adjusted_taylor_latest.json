@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T23:23:37.732874+00:00",
+  "generated_at_utc": "2026-12-19T23:00:49.206601+00:00",
   "inputs": {
     "spot_date": "2026-10-01",
     "spot_ur": 4.0,
@@ -29,10 +29,10 @@
     "as_of": "2026-12-01",
     "level_bps_per_1z": 25.0,
     "delta_bps_per_1z": 15.0,
-    "composite_z_tighter_positive": 1.1147732511190551,
-    "level_adjustment_pp": -0.2786933127797638,
-    "delta_adjustment_pp": -0.448410558902251,
-    "total_adjustment_pp": -0.7271038716820148,
+    "composite_z_tighter_positive": 0.990654656324498,
+    "level_adjustment_pp": -0.2476636640811245,
+    "delta_adjustment_pp": -0.4111749804638838,
+    "total_adjustment_pp": -0.6588386445450083,
     "components": [
       {
         "name": "ANFCI",
@@ -40,23 +40,23 @@
         "lookback_mean": -0.45544999999999997,
         "lookback_std": 0.1753951182330911,
         "zscore_tighter_positive": -0.014538603044876273,
-        "contribution_bps": -6.967332819494095
+        "contribution_bps": -6.1915916020281125
       },
       {
         "name": "HY OAS",
-        "latest": 3.89,
-        "lookback_mean": 3.0978378378378375,
-        "lookback_std": 0.32367096351441854,
-        "zscore_tighter_positive": 2.4474304199575636,
-        "contribution_bps": -6.967332819494095
+        "latest": 3.71,
+        "lookback_mean": 3.0929729729729725,
+        "lookback_std": 0.312901546253639,
+        "zscore_tighter_positive": 1.9719526298756718,
+        "contribution_bps": -6.1915916020281125
       },
       {
         "name": "VIX",
-        "latest": 22.208333333333332,
-        "lookback_mean": 18.78567113365595,
-        "lookback_std": 6.628473361192451,
-        "zscore_tighter_positive": 0.5163575401412871,
-        "contribution_bps": -6.967332819494095
+        "latest": 22.067692307692308,
+        "lookback_mean": 18.784499125108937,
+        "lookback_std": 6.627880489282749,
+        "zscore_tighter_positive": 0.49536095104495004,
+        "contribution_bps": -6.1915916020281125
       },
       {
         "name": "Broad USD",
@@ -64,41 +64,41 @@
         "lookback_mean": 117.86114333333333,
         "lookback_std": 4.834312929771464,
         "zscore_tighter_positive": 1.5098436474222463,
-        "contribution_bps": -6.967332819494095
+        "contribution_bps": -6.1915916020281125
       }
     ],
     "checkpoint_deltas": [
       {
         "name": "since_last_fomc",
         "checkpoint_date": "2026-01-28",
-        "delta_z_tighter_positive": 1.504096318699919,
-        "adjustment_bps": -22.561444780498785
+        "delta_z_tighter_positive": 1.3799777239053617,
+        "adjustment_bps": -20.699665858580424
       },
       {
         "name": "since_last_sep",
         "checkpoint_date": "2025-12-17",
-        "delta_z_tighter_positive": 1.4853074073150876,
-        "adjustment_bps": -22.279611109726314
+        "delta_z_tighter_positive": 1.3611888125205305,
+        "adjustment_bps": -20.417832187807957
       }
     ]
   },
   "adjusted_taylor": {
-    "spot": 4.046519742890045,
+    "spot": 4.114784970027051,
     "forward": null,
     "sep_delta_only_forward": null
   },
   "quarterly_revision": {
     "macro_revision_vs_sep_pp": null,
-    "fci_impulse_since_sep_pp": -0.22279611109726313,
+    "fci_impulse_since_sep_pp": -0.20417832187807958,
     "net_revision_vs_sep_pp": null
   },
   "market_pricing": {
     "treasury": {
       "as_of": "2026-12-01",
       "rates": {
-        "6m": 4.58,
-        "1y": 4.69,
-        "2y": 4.71
+        "6m": 4.6,
+        "1y": 4.73,
+        "2y": 4.81
       },
       "implied_cuts": {
         "6m": 0.0,
@@ -110,7 +110,7 @@
   },
   "policy_gap": {
     "raw_spot_vs_ff_pp": 0.63362361457206,
-    "adjusted_spot_vs_ff_pp": -0.09348025710995511,
+    "adjusted_spot_vs_ff_pp": -0.025215029972948777,
     "raw_forward_vs_ff_pp": null,
     "adjusted_forward_vs_ff_pp": null
   }
