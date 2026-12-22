@@ -64,7 +64,7 @@
             "contentUrl": "https://chiragmirani.github.io/macro-dashboard/dashboard_data.json"
           }],
           "keywords": ["CPI", "PCE", "NFP", "ADP", "Unemployment Rate", "Jobless Claims", "Kalshi", "macro forecast"],
-          "dateModified": "2026-12-21T18:30:11.271279-05:00"
+          "dateModified": "2026-12-22T12:55:56.115397-05:00"
 ,"variableMeasured": [
 {"@type": "PropertyValue", "name": "Core PCE", "value": "0.334% m/m | 3.44% y/y", "unitText": "Inflation"},{"@type": "PropertyValue", "name": "Weekly Claims", "value": "200,763", "unitText": "Labor"},{"@type": "PropertyValue", "name": "ADP", "value": "87k", "unitText": "Labor"},{"@type": "PropertyValue", "name": "NFP", "value": "63k", "unitText": "Labor"},{"@type": "PropertyValue", "name": "Unemployment Rate", "value": "4.00%", "unitText": "Labor"},{"@type": "PropertyValue", "name": "Core CPI", "value": "0.188% m/m | 2.88% y/y", "unitText": "Inflation"}          ]        }
       ]
@@ -84,7 +84,7 @@
 
       <section class="hero">
         <div class="hero-copy">
-          <p class="eyebrow">Created by Chirag Mirani &middot; Updated Monday, December 21, 2026 06:30 PM ET</p>
+          <p class="eyebrow">Created by Chirag Mirani &middot; Updated Tuesday, December 22, 2026 12:55 PM ET</p>
           <h1>Macro Forecast Schedule</h1>
         </div>
       </section>
@@ -152,17 +152,20 @@
                 <td data-label="Releases">Thursday, December 24, 2026 &middot; 8:30 AM ET</td>
                 <td data-label="House forecast">200,763</td>
                 <td data-label="Kalshi consensus">
-                    <a href="https://kalshi.com/markets/kxjoblessclaims-26dec24" target="_blank" rel="noopener">no live Kalshi market found</a>
+                    <a href="https://kalshi.com/markets/kxjoblessclaims-26dec24" target="_blank" rel="noopener">183,300</a>
                 </td>
                 <td data-label="Latest actual">
                     <a href="https://www.dol.gov/ui/data.pdf" target="_blank" rel="noopener">Week ending Oct 31, 2026: 189,000</a>
                 </td>
                 <td data-label="Surprise risk">elevated surprise risk</td>
-                <td data-label="Status" class="col-status"><span class="status status-live">live</span></td>
+                <td data-label="Status" class="col-status"><span class="status status-review">review</span></td>
               </tr>
               <tr class="detail-row">
                 <td colspan="8">
                   <span class="detail">Weekly model output with surprise-risk overlay.</span>
+                  <span class="detail review-note">Weekly Claims house forecast is +17,463 above Kalshi; threshold is 10,000. Check official guidance and news before using the forecast.</span>
+                    <a class="detail source" href="https://www.dol.gov/ui/data.pdf" target="_blank" rel="noopener">DOL weekly claims release</a>
+                    <a class="detail source" href="https://news.google.com/search?q=Week+ending+December+19%2C+2026+jobless+claims+forecast+seasonal+adjustment" target="_blank" rel="noopener">News search: Week ending December 19, 2026 jobless claims forecast seasonal adjustment</a>
                   <span class="detail source">Source: macro_forecasting/output/weekly_claims_forecast_latest.json</span>
                   <span class="detail source">Schedule: weekly_rule</span>
                 </td>
@@ -176,7 +179,7 @@
                 <td data-label="Releases">Wednesday, January 06, 2027 &middot; 8:15 AM ET</td>
                 <td data-label="House forecast">87k</td>
                 <td data-label="Kalshi consensus">
-                    <a href="https://kalshi.com/markets/kxadp-26dec" target="_blank" rel="noopener">30k</a>
+                    <a href="https://kalshi.com/markets/kxadp-26dec" target="_blank" rel="noopener">34k</a>
                 </td>
                 <td data-label="Latest actual">
                     <a href="https://adpemploymentreport.com/" target="_blank" rel="noopener">October 2026: 86k</a>
@@ -187,7 +190,7 @@
               <tr class="detail-row">
                 <td colspan="8">
                   <span class="detail">Two-step recursive forecast for the December 2026 ADP release; cached in macro_forecasting/output/adp_forecast_latest.json. Some release-month feature inputs were imputed with training medians.</span>
-                  <span class="detail review-note">ADP house forecast is +58k above Kalshi; threshold is 35k. Check official guidance and news before using the forecast.</span>
+                  <span class="detail review-note">ADP house forecast is +54k above Kalshi; threshold is 35k. Check official guidance and news before using the forecast.</span>
                     <a class="detail source" href="https://news.google.com/search?q=December+2026+macro+data+forecast+adjustment" target="_blank" rel="noopener">News search: December 2026 macro data forecast adjustment</a>
                   <span class="detail source">Source: macro_forecasting/adp_forecast_kaggle_style.py</span>
                   <span class="detail source">Schedule: seeded_official_schedule</span>
