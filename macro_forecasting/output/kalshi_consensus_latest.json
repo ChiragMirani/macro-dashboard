@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T17:50:44.482854+00:00",
+  "generated_at_utc": "2026-12-23T21:52:54.690042+00:00",
   "events": {
     "weekly_claims": {
       "key": "weekly_claims",
@@ -16,8 +16,8 @@
       "event_ticker": "KXADP-26DEC",
       "kind": "threshold",
       "market_count": 7,
-      "implied_value": 33.50000000000001,
-      "consensus_label": "34k",
+      "implied_value": 32.5,
+      "consensus_label": "32k",
       "kalshi_url": "https://kalshi.com/markets/kxadp-26dec",
       "title": "ADP employment change in Dec 2026?"
     },
@@ -46,8 +46,8 @@
       "event_ticker": "KXPAYROLLS-26DEC",
       "kind": "threshold",
       "market_count": 13,
-      "implied_value": 76.5,
-      "consensus_label": "76k",
+      "implied_value": 73.625,
+      "consensus_label": "74k",
       "kalshi_url": "https://kalshi.com/markets/kxpayrolls-26dec",
       "title": "Jobs numbers in Dec 2026?"
     },
