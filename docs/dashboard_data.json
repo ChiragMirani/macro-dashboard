@@ -1,55 +1,33 @@
 {
   "created_by": "Chirag Mirani",
-  "generated_at_et": "Tuesday, December 22, 2026 04:51 PM ET",
-  "generated_at_iso": "2026-12-22T16:51:40.587213-05:00",
-  "current_day": "Tuesday",
-  "current_date": "December 22, 2026",
-  "current_time": "04:51 PM ET",
+  "generated_at_et": "Wednesday, December 23, 2026 12:50 PM ET",
+  "generated_at_iso": "2026-12-23T12:50:44.924086-05:00",
+  "current_day": "Wednesday",
+  "current_date": "December 23, 2026",
+  "current_time": "12:50 PM ET",
   "next_event": {
-    "key": "core_pce",
-    "label": "Core PCE",
-    "group": "Inflation",
-    "reporting_period": "November 2026",
-    "release_day": "Wednesday",
-    "release_date": "December 23, 2026",
+    "key": "weekly_claims",
+    "label": "Weekly Claims",
+    "group": "Labor",
+    "reporting_period": "Week ending December 19, 2026",
+    "release_day": "Thursday",
+    "release_date": "December 24, 2026",
     "release_time": "8:30 AM ET",
-    "release_iso": "2026-12-23T08:30:00-05:00",
-    "hours_until_release": 15,
-    "schedule_source": "seeded_official_schedule",
-    "house_forecast": "0.334% m/m | 3.44% y/y",
+    "release_iso": "2026-12-24T08:30:00-05:00",
+    "hours_until_release": 19,
+    "schedule_source": "weekly_rule",
+    "house_forecast": "200,763",
     "kalshi_consensus": "no live Kalshi market found",
-    "last_release": "October 2026: 0.293% m/m, 3.26% y/y",
-    "risk": null,
+    "last_release": "Week ending Oct 31, 2026: 189,000",
+    "risk": "elevated surprise risk",
     "status": "live",
-    "notes": "Standard estimate from CPI/PPI bridge.",
-    "model_source": "macro_forecasting/cpi_to_pce_bridge.py",
-    "kalshi_url": "https://kalshi.com/markets/kxpcecore-27jan",
-    "release_source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
+    "notes": "Weekly model output with surprise-risk overlay.",
+    "model_source": "macro_forecasting/output/weekly_claims_forecast_latest.json",
+    "kalshi_url": "https://kalshi.com/markets/kxjoblessclaims-26dec24",
+    "release_source_url": "https://www.dol.gov/ui/data.pdf",
     "consensus_review": null
   },
   "events": [
-    {
-      "key": "core_pce",
-      "label": "Core PCE",
-      "group": "Inflation",
-      "reporting_period": "November 2026",
-      "release_day": "Wednesday",
-      "release_date": "December 23, 2026",
-      "release_time": "8:30 AM ET",
-      "release_iso": "2026-12-23T08:30:00-05:00",
-      "hours_until_release": 15,
-      "schedule_source": "seeded_official_schedule",
-      "house_forecast": "0.334% m/m | 3.44% y/y",
-      "kalshi_consensus": "no live Kalshi market found",
-      "last_release": "October 2026: 0.293% m/m, 3.26% y/y",
-      "risk": null,
-      "status": "live",
-      "notes": "Standard estimate from CPI/PPI bridge.",
-      "model_source": "macro_forecasting/cpi_to_pce_bridge.py",
-      "kalshi_url": "https://kalshi.com/markets/kxpcecore-27jan",
-      "release_source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
-      "consensus_review": null
-    },
     {
       "key": "weekly_claims",
       "label": "Weekly Claims",
@@ -59,60 +37,18 @@
       "release_date": "December 24, 2026",
       "release_time": "8:30 AM ET",
       "release_iso": "2026-12-24T08:30:00-05:00",
-      "hours_until_release": 39,
+      "hours_until_release": 19,
       "schedule_source": "weekly_rule",
       "house_forecast": "200,763",
-      "kalshi_consensus": "183,200",
+      "kalshi_consensus": "no live Kalshi market found",
       "last_release": "Week ending Oct 31, 2026: 189,000",
       "risk": "elevated surprise risk",
-      "status": "review",
+      "status": "live",
       "notes": "Weekly model output with surprise-risk overlay.",
       "model_source": "macro_forecasting/output/weekly_claims_forecast_latest.json",
       "kalshi_url": "https://kalshi.com/markets/kxjoblessclaims-26dec24",
       "release_source_url": "https://www.dol.gov/ui/data.pdf",
-      "consensus_review": {
-        "required": true,
-        "gap_value": 17563.42844468783,
-        "gap_display": "+17,563",
-        "threshold": 10000.0,
-        "threshold_display": "10,000",
-        "house_side": "above Kalshi",
-        "label": "Review required",
-        "message": "Weekly Claims house forecast is +17,563 above Kalshi; threshold is 10,000. Check official guidance and news before using the forecast.",
-        "news_query": "Week ending December 19, 2026 jobless claims forecast seasonal adjustment",
-        "news_search_url": "https://news.google.com/search?q=Week+ending+December+19%2C+2026+jobless+claims+forecast+seasonal+adjustment",
-        "official_guidance": [
-          {
-            "label": "DOL weekly claims release",
-            "url": "https://www.dol.gov/ui/data.pdf",
-            "status": "unavailable",
-            "hits": []
-          }
-        ],
-        "guidance_hit_count": 0,
-        "news_headlines": [
-          {
-            "title": "Initial Jobless Claims Down 14K, Lower Than Expected - Advisor Perspectives",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMW1fdlVRbFJRV1Y1bFd2RXdZZ2FueVZ3aEhkTUcxSDlJbzhKVFdOeTAzNjYyNHJ4S2NwMmpjWlJtU01vdndoRlBjVGJBRFJ6N3RKbE1TbTZWT2M4UjVlbE9na05vZUlJWWpzQlhKZ043c2sxTWdQbGphNlMyWnZKWmhrNmEwRzFFbnVSSDlmS3FXR0lKaFZzcmxHX1hRYkRkWmg0eks0NDJia080SmF6X2NoOA?oc=5",
-            "published": "Thu, 17 Dec 2026 23:10:03 GMT"
-          },
-          {
-            "title": "US weekly jobless claims lowest in more than 57 years - Biloxi Sun Herald",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NekhPOVFlZ3JpRnNONXhmN2JkTjVnYVFwaXUzY3NRR09wU3dCdnRCY1JZMFE0c2liZy1sLUt1X0twNVFHblFCQUZES2Z2a0lvTE9GTzNOTGJNV1Z6M1NFMjJBV1FqTnVWZXJFZVpB?oc=5",
-            "published": "Thu, 17 Dec 2026 14:19:00 GMT"
-          },
-          {
-            "title": "US initial jobless claims fall by 14,000 to 181,000 in week ended December 12 - ANI News",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQnQ5VHdEQl9HbkpxNkZreEktaDhLTVR0N3U5MU1Ta3BheGt2VWJuRlM3UUYtano3MVUyZkZEbWdSVmF3Z3g4clg4MlgtZy1TZlNfSTBUVkhGSjF3YUlOZ1dubnBGQm16OElqNjFKTVctS25tQ1V1UU9CU05MeFczaVFDVWlkYURXWlhubjlZUF9PRXlncEVra1ZTb3ZSSV9QbW9raFFsUHhJeHJLVkZDbE4xNnlvci1vZHZTNnFMcTVTWXBCS1E?oc=5",
-            "published": "Thu, 17 Dec 2026 13:46:00 GMT"
-          },
-          {
-            "title": "US weekly jobless claims near 57-year lows; price reductions boost new home sales - Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbkFjbktqV0kzSmJtNEZPU2p1MWRCWTdKLWVySDEtTnJMbUdVR1p4VGZ1YnVlM0tkcEsxSFlsdTY4b1RodjlqVDQ5V0hoT3FubnE1N1c5U0RZOTgyZ0JsQnFWQmJQTGx2QUNTZmJROHN4dmN3VnNXNXRnTVBsQlFIZzVqb0JjMzl1MlVEeDFUNUFJQm53RVU5WkFGd3VhNjhXbHlGVUFnYWZ0VGM?oc=5",
-            "published": "Thu, 24 Sep 2026 07:00:00 GMT"
-          }
-        ]
-      }
+      "consensus_review": null
     },
     {
       "key": "adp",
@@ -123,7 +59,7 @@
       "release_date": "January 06, 2027",
       "release_time": "8:15 AM ET",
       "release_iso": "2027-01-06T08:15:00-05:00",
-      "hours_until_release": 351,
+      "hours_until_release": 331,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "87k",
       "kalshi_consensus": "34k",
@@ -149,6 +85,11 @@
         "guidance_hit_count": 0,
         "news_headlines": [
           {
+            "title": "GlobalData Automotive Forecast December 2026 - JD Power",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNVI4ZmNDeTRpLWl3WjVzYV9jU3AxdmJOa3B5Wk5JVjc3SlRCWlk1QmNZWDlOZnNxS214bXdqOU9xb3pBVG9aSkV5ckQzMVV3SWV2ZHkwZ2NvSXFWc1dyOTZVSkxIdEZyMUFfd19aa2drZ1RBdy1wZ3lucXhxcnVubVNvelc4UE44Qm1nTS1ETTFwQ2Vwd0U2aFNyNy1QMWZJSHhVNA?oc=5",
+            "published": "Tue, 22 Dec 2026 14:00:00 GMT"
+          },
+          {
             "title": "Eurosystem staff macroeconomic projections for the euro area, December 2026 - European Central Bank",
             "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLWo3MXJSaWxSOTdyYXg1LUxwSGxQdWZvTHh3MFJObnFxWlNZR0xBMmxnQkl6RHNGeWJIQUZRQkFPS2ZmTVdNRUFXQkxZNVZLc3dHN1ZJNlZiX1l2dHJsN1d3Umg1c0tMUGVnTmV2V2Y3V2lMRlktZU81YV9WY3BiZ2NsMjJxRGw5emR4QnpXODN1aFBmWS1VTzBPYy1saXlNVjRmdDJNVE4?oc=5",
             "published": "Thu, 17 Dec 2026 14:48:02 GMT"
@@ -162,11 +103,6 @@
             "title": "Provincial Economic Forecast - TD Economics",
             "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93Mi1JV092cDdoS2ZmejhqczhCWmlhTkZMaW9GdmthRUd0ZVRqcDd1RGdzOFBsTUJocjhZcnYySmgwQ2JWU2Y4T24xeUtUNXhwT0VNQ2E0UjdFNm5vSExqemlFWQ?oc=5",
             "published": "Mon, 14 Dec 2026 08:00:00 GMT"
-          },
-          {
-            "title": "Mineral Adjustment Cartridges Market Advances Toward 2035 as Semiconductor Water Quality Needs Lift Demand - IndexBox",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR3RjXzZIZl81aDdZRGdiSWRTY210SnZXbG1BRjNxWXBidkxlMjJZQzlsRGtyTFhvUUViTzV5YnFyLXNhLVNwVWtkYXRhSC12MmlMQW5SS3I2eFFWNnlqeVJ2MHhjWUhvTkN2Nk1ibXVFYVQzVHVnNGZQemR2d3lvcFQ2Z1h4WGh1aVgtbUZ4V3VWN0VsOG9MZVFwZnY0eDhEb2Q3UzNSOTBRQXdvUm1pajVrQTdaUjJWOExmM0s4aWJhVmVwUXMzQU1MVkdxV0Q2bEE?oc=5",
-            "published": "Mon, 21 Dec 2026 23:42:33 GMT"
           }
         ]
       }
@@ -180,10 +116,10 @@
       "release_date": "January 08, 2027",
       "release_time": "8:30 AM ET",
       "release_iso": "2027-01-08T08:30:00-05:00",
-      "hours_until_release": 399,
+      "hours_until_release": 379,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "63k",
-      "kalshi_consensus": "74k",
+      "kalshi_consensus": "76k",
       "last_release": "November 2026: -6k",
       "risk": "elevated surprise risk",
       "status": "live",
@@ -193,8 +129,8 @@
       "release_source_url": "https://www.bls.gov/news.release/empsit.toc.htm",
       "consensus_review": {
         "required": false,
-        "gap_value": -10.958333333333336,
-        "gap_display": "-11k",
+        "gap_value": -13.833333333333336,
+        "gap_display": "-14k",
         "threshold": 40.0,
         "threshold_display": "40k",
         "house_side": "below Kalshi"
@@ -209,7 +145,7 @@
       "release_date": "January 08, 2027",
       "release_time": "8:30 AM ET",
       "release_iso": "2027-01-08T08:30:00-05:00",
-      "hours_until_release": 399,
+      "hours_until_release": 379,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "4.00%",
       "kalshi_consensus": "no live Kalshi market found",
@@ -231,7 +167,7 @@
       "release_date": "January 13, 2027",
       "release_time": "8:30 AM ET",
       "release_iso": "2027-01-13T08:30:00-05:00",
-      "hours_until_release": 519,
+      "hours_until_release": 499,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "0.188% m/m | 2.88% y/y",
       "kalshi_consensus": "2.82% y/y",
@@ -242,6 +178,28 @@
       "model_source": "macro_forecasting/output/core_cpi_forecast_latest.json",
       "kalshi_url": "https://kalshi.com/markets/kxeconstatcpicore-26dec",
       "release_source_url": "https://www.bls.gov/news.release/cpi.toc.htm",
+      "consensus_review": null
+    },
+    {
+      "key": "core_pce",
+      "label": "Core PCE",
+      "group": "Inflation",
+      "reporting_period": "December 2026",
+      "release_day": "Thursday",
+      "release_date": "January 28, 2027",
+      "release_time": "8:30 AM ET",
+      "release_iso": "2027-01-28T08:30:00-05:00",
+      "hours_until_release": 859,
+      "schedule_source": "seeded_official_schedule",
+      "house_forecast": "0.334% m/m | 3.44% y/y",
+      "kalshi_consensus": "no live Kalshi market found",
+      "last_release": "November 2026: 0.246% m/m, 3.41% y/y",
+      "risk": null,
+      "status": "live",
+      "notes": "Standard estimate from CPI/PPI bridge.",
+      "model_source": "macro_forecasting/cpi_to_pce_bridge.py",
+      "kalshi_url": "https://kalshi.com/markets/kxpcecore-27jan",
+      "release_source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
       "consensus_review": null
     }
   ],
@@ -11155,7 +11113,7 @@
     "period": "November 2026",
     "data_month": "2026-11-01",
     "generated_at": "2026-12-15T18:01:43",
-    "updated_display": "Tuesday, December 22, 2026 04:51 PM ET",
+    "updated_display": "Wednesday, December 23, 2026 12:50 PM ET",
     "source_path": "macro_forecasting/output/core_pce_bridge_latest.json",
     "model_source": "macro_forecasting/cpi_to_pce_bridge.py",
     "core_cpi_mom": 0.2448,
@@ -12060,8 +12018,8 @@
   },
   "summary": {
     "event_count": 6,
-    "live_count": 4,
+    "live_count": 5,
     "partial_count": 0,
-    "review_count": 2
+    "review_count": 1
   }
 }
