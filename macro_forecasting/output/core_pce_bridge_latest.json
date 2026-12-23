@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T18:01:43",
-  "runtime_seconds": 10.56,
+  "generated_at": "2026-12-23T18:00:39",
+  "runtime_seconds": 10.469,
   "date": "November 2026",
   "reporting_month": "November 2026",
   "data_month": "2026-11-01",
@@ -68,11 +68,11 @@
     "annualized_pct": 4.0
   },
   "expected_core_pce": {
-    "yoy_pct": 3.44,
+    "yoy_pct": 3.5,
     "index_source": "FRED API",
-    "previous_month_index": 131.312,
+    "previous_month_index": 131.387,
     "year_ago_index": 127.363,
-    "projected_index": 131.75
+    "projected_index": 131.825
   },
   "wedge_decomposition_bps": {
     "total": 8.9,
@@ -679,10 +679,10 @@
   ],
   "kalshi_snapshot": {
     "mom_event": "KXPCECORE-26NOV",
-    "mom_expected_value": 0.234,
-    "mom_modal_value": 0.2,
-    "mom_modal_probability": 0.6,
-    "mom_coinflip_range": "0.2%-0.3%",
+    "mom_expected_value": 0.25,
+    "mom_modal_value": 0.0,
+    "mom_modal_probability": 0.5,
+    "mom_coinflip_range": "0.0%-0.1%",
     "yoy_event": null,
     "yoy_expected_value": null,
     "yoy_coinflip_range": null
