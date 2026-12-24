@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-19T23:00:49.206601+00:00",
+  "generated_at_utc": "2026-12-24T23:18:04.749818+00:00",
   "inputs": {
-    "spot_date": "2026-10-01",
+    "spot_date": "2026-11-01",
     "spot_ur": 4.0,
     "spot_nairu": 4.16389489162988,
-    "spot_core_pce_yoy": 3.26111744583808,
+    "spot_core_pce_yoy": 3.4130791517159587,
     "current_fed_funds": 4.14,
     "forecast_ur": null,
     "forecast_core_pce_yoy": null,
@@ -22,83 +22,83 @@
   },
   "raw_taylor": {
     "sep_baseline": 4.108960993444325,
-    "spot": 4.77362361457206,
+    "spot": 5.001566173388878,
     "forward": null
   },
   "fci_overlay": {
     "as_of": "2026-12-01",
     "level_bps_per_1z": 25.0,
     "delta_bps_per_1z": 15.0,
-    "composite_z_tighter_positive": 0.990654656324498,
-    "level_adjustment_pp": -0.2476636640811245,
-    "delta_adjustment_pp": -0.4111749804638838,
-    "total_adjustment_pp": -0.6588386445450083,
+    "composite_z_tighter_positive": 0.8793409517209301,
+    "level_adjustment_pp": -0.21983523793023252,
+    "delta_adjustment_pp": -0.37754376081625496,
+    "total_adjustment_pp": -0.5973789987464875,
     "components": [
       {
         "name": "ANFCI",
-        "latest": -0.458,
-        "lookback_mean": -0.45544999999999997,
-        "lookback_std": 0.1753951182330911,
-        "zscore_tighter_positive": -0.014538603044876273,
-        "contribution_bps": -6.1915916020281125
+        "latest": -0.443,
+        "lookback_mean": -0.45015000000000005,
+        "lookback_std": 0.1776750146569104,
+        "zscore_tighter_positive": 0.04024201159519621,
+        "contribution_bps": -5.495880948255813
       },
       {
         "name": "HY OAS",
-        "latest": 3.71,
-        "lookback_mean": 3.0929729729729725,
-        "lookback_std": 0.312901546253639,
-        "zscore_tighter_positive": 1.9719526298756718,
-        "contribution_bps": -6.1915916020281125
+        "latest": 3.55,
+        "lookback_mean": 3.088648648648648,
+        "lookback_std": 0.3053590014973705,
+        "zscore_tighter_positive": 1.510849030449572,
+        "contribution_bps": -5.495880948255813
       },
       {
         "name": "VIX",
-        "latest": 22.067692307692308,
-        "lookback_mean": 18.784499125108937,
-        "lookback_std": 6.627880489282749,
-        "zscore_tighter_positive": 0.49536095104495004,
-        "contribution_bps": -6.1915916020281125
+        "latest": 20.841176470588238,
+        "lookback_mean": 18.77427815979974,
+        "lookback_std": 6.623753971930126,
+        "zscore_tighter_positive": 0.3120433397054776,
+        "contribution_bps": -5.495880948255813
       },
       {
         "name": "Broad USD",
-        "latest": 125.1602,
-        "lookback_mean": 117.86114333333333,
-        "lookback_std": 4.834312929771464,
-        "zscore_tighter_positive": 1.5098436474222463,
-        "contribution_bps": -6.1915916020281125
+        "latest": 125.8799,
+        "lookback_mean": 117.86714083333332,
+        "lookback_std": 4.843801618400156,
+        "zscore_tighter_positive": 1.6542294251334744,
+        "contribution_bps": -5.495880948255813
       }
     ],
     "checkpoint_deltas": [
       {
         "name": "since_last_fomc",
         "checkpoint_date": "2026-01-28",
-        "delta_z_tighter_positive": 1.3799777239053617,
-        "adjustment_bps": -20.699665858580424
+        "delta_z_tighter_positive": 1.2691601806779307,
+        "adjustment_bps": -19.037402710168962
       },
       {
         "name": "since_last_sep",
         "checkpoint_date": "2025-12-17",
-        "delta_z_tighter_positive": 1.3611888125205305,
-        "adjustment_bps": -20.417832187807957
+        "delta_z_tighter_positive": 1.2477982247637687,
+        "adjustment_bps": -18.71697337145653
       }
     ]
   },
   "adjusted_taylor": {
-    "spot": 4.114784970027051,
+    "spot": 4.404187174642391,
     "forward": null,
     "sep_delta_only_forward": null
   },
   "quarterly_revision": {
     "macro_revision_vs_sep_pp": null,
-    "fci_impulse_since_sep_pp": -0.20417832187807958,
+    "fci_impulse_since_sep_pp": -0.1871697337145653,
     "net_revision_vs_sep_pp": null
   },
   "market_pricing": {
     "treasury": {
       "as_of": "2026-12-01",
       "rates": {
-        "6m": 4.6,
-        "1y": 4.73,
-        "2y": 4.81
+        "6m": 4.65,
+        "1y": 4.74,
+        "2y": 4.85
       },
       "implied_cuts": {
         "6m": 0.0,
@@ -109,8 +109,8 @@
     "kalshi": null
   },
   "policy_gap": {
-    "raw_spot_vs_ff_pp": 0.63362361457206,
-    "adjusted_spot_vs_ff_pp": -0.025215029972948777,
+    "raw_spot_vs_ff_pp": 0.8615661733888782,
+    "adjusted_spot_vs_ff_pp": 0.26418717464239094,
     "raw_forward_vs_ff_pp": null,
     "adjusted_forward_vs_ff_pp": null
   }

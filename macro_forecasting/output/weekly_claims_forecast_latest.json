@@ -1,33 +1,33 @@
 {
-  "generated_at_utc": "2026-12-17T23:02:37+00:00",
+  "generated_at_utc": "2026-12-24T23:01:02+00:00",
   "training_cache_generated_at_utc": "2026-03-11T16:13:33+00:00",
   "best_model_name": "calendar_factor_hgb",
-  "latest_actual_week": "2026-12-12",
-  "target_week": "2026-12-19",
-  "forecast": 200763.42844468783,
+  "latest_actual_week": "2026-12-19",
+  "target_week": "2026-12-26",
+  "forecast": 195147.5991514468,
   "lag1": 181000.0,
-  "ma4": 187000.0,
+  "ma4": 184500.0,
   "context": {
-    "holiday_week": 0,
+    "holiday_week": 1,
     "post_holiday_week": 0,
     "pre_holiday_week": 1,
     "month_end_window": 0,
     "month_start_window": 0,
-    "quarter_end_window": 0,
+    "quarter_end_window": 1,
     "state_outlier_count_prev": 0,
     "ny_delta_prev": NaN,
-    "seasonal_ratio_lag1": 1.1523812154696134,
-    "seasonal_ratio_yoy": 1.230539534883721
+    "seasonal_ratio_lag1": 1.209707182320442,
+    "seasonal_ratio_yoy": 1.336679802955665
   },
   "surprise": {
-    "expected_abs_gap_vs_ma4": 9505.970500922493,
-    "implied_range_low": 177494.0294990775,
-    "implied_range_high": 196505.9705009225,
-    "risk_label": "elevated",
-    "baseline_abs_gap_4wavg": 8562.5
+    "expected_abs_gap_vs_ma4": 6369.706902521234,
+    "implied_range_low": 178130.29309747877,
+    "implied_range_high": 190869.70690252123,
+    "risk_label": "normal",
+    "baseline_abs_gap_4wavg": 8437.5
   },
   "kalshi": {
-    "event_ticker": "KXJOBLESSCLAIMS-26DEC24",
+    "event_ticker": "KXJOBLESSCLAIMS-26DEC31",
     "markets": [],
     "consensus_floor": null,
     "consensus_range": null,

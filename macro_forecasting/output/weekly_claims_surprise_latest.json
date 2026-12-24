@@ -3,53 +3,53 @@
   "metrics": {
     "regression": {
       "baseline_abs_gap_4wavg": {
-        "mae": 5259.708737864078,
-        "rmse": 6924.326576909073,
-        "bias": -59.46601941747573,
-        "n": 206
+        "mae": 5246.678743961353,
+        "rmse": 6909.8766763501035,
+        "bias": -46.79951690821256,
+        "n": 207
       },
       "model_abs_gap_hgb": {
-        "mae": 5975.174836544288,
-        "rmse": 9138.154369185611,
-        "bias": 341.558430910231,
-        "n": 206
+        "mae": 5946.690284091807,
+        "rmse": 9116.05645827152,
+        "bias": 339.5273637131735,
+        "n": 207
       }
     },
     "classification_10k": {
       "baseline_base_rate": {
-        "accuracy": 0.45145631067961167,
+        "accuracy": 0.45410628019323673,
         "precision": 0.30578512396694213,
         "recall": 0.5606060606060606,
-        "brier": 0.2468894697535474,
-        "base_rate": 0.32038834951456313,
-        "n": 206
+        "brier": 0.24616563759540344,
+        "base_rate": 0.3188405797101449,
+        "n": 207
       },
       "model_prob_hgb": {
-        "accuracy": 0.6019417475728155,
+        "accuracy": 0.6038647342995169,
         "precision": 0.3620689655172414,
         "recall": 0.3181818181818182,
-        "brier": 0.2732067394517083,
-        "base_rate": 0.32038834951456313,
-        "n": 206
+        "brier": 0.2719140072485029,
+        "base_rate": 0.3188405797101449,
+        "n": 207
       }
     }
   },
   "forecast": {
-    "generated_at_utc": "2026-12-17T23:04:25+00:00",
-    "latest_actual_week": "2026-12-12",
-    "target_week": "2026-12-19",
+    "generated_at_utc": "2026-12-24T23:03:21+00:00",
+    "latest_actual_week": "2026-12-19",
+    "target_week": "2026-12-26",
     "surprise_threshold": 10000.0,
-    "expected_abs_gap_vs_ma4": 6159.678490047308,
+    "expected_abs_gap_vs_ma4": 8116.802499812177,
     "expected_range_vs_ma4": [
-      180840.3215099527,
-      193159.6784900473
+      176383.19750018782,
+      192616.80249981218
     ],
-    "surprise_prob_10k": 0.08746900022076522,
-    "baseline_abs_gap_4wavg": 8562.5,
+    "surprise_prob_10k": 0.2282998945836026,
+    "baseline_abs_gap_4wavg": 8437.5,
     "baseline_prob_10k": 0.31153846153846154,
-    "ma4_reference": 187000.0,
+    "ma4_reference": 184500.0,
     "context": {
-      "holiday_week": 0,
+      "holiday_week": 1,
       "post_holiday_week": 0,
       "pre_holiday_week": 1,
       "state_outlier_count_prev": 0,
