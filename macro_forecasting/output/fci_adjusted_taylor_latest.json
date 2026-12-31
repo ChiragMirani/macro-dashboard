@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T23:01:23.494700+00:00",
+  "generated_at_utc": "2026-12-31T23:10:26.155468+00:00",
   "inputs": {
     "spot_date": "2026-11-01",
     "spot_ur": 4.0,
@@ -29,34 +29,34 @@
     "as_of": "2026-12-01",
     "level_bps_per_1z": 25.0,
     "delta_bps_per_1z": 15.0,
-    "composite_z_tighter_positive": 0.8090053906293633,
-    "level_adjustment_pp": -0.20225134765734082,
-    "delta_adjustment_pp": -0.35644309248878486,
-    "total_adjustment_pp": -0.5586944401461257,
+    "composite_z_tighter_positive": 0.7836603185661519,
+    "level_adjustment_pp": -0.19591507964153798,
+    "delta_adjustment_pp": -0.3450804722254628,
+    "total_adjustment_pp": -0.5409955518670008,
     "components": [
       {
         "name": "ANFCI",
-        "latest": -0.443,
-        "lookback_mean": -0.45015000000000005,
-        "lookback_std": 0.1776750146569104,
-        "zscore_tighter_positive": 0.04024201159519621,
-        "contribution_bps": -5.056283691433521
+        "latest": -0.477,
+        "lookback_mean": -0.4502,
+        "lookback_std": 0.17813349862766784,
+        "zscore_tighter_positive": -0.1504489621910867,
+        "contribution_bps": -4.89787699103845
       },
       {
         "name": "HY OAS",
-        "latest": 3.52,
-        "lookback_mean": 3.0878378378378373,
-        "lookback_std": 0.3041704281798427,
-        "zscore_tighter_positive": 1.420789538115928,
-        "contribution_bps": -5.056283691433521
+        "latest": 3.56,
+        "lookback_mean": 3.0805555555555553,
+        "lookback_std": 0.30578627652918017,
+        "zscore_tighter_positive": 1.5679070031734827,
+        "contribution_bps": -4.89787699103845
       },
       {
         "name": "VIX",
-        "latest": 20.239473684210527,
-        "lookback_mean": 18.769263969913254,
-        "lookback_std": 6.6224150390453,
-        "zscore_tighter_positive": 0.22200506999773015,
-        "contribution_bps": -5.056283691433521
+        "latest": 19.853333333333335,
+        "lookback_mean": 18.766046133655944,
+        "lookback_std": 6.621793665093741,
+        "zscore_tighter_positive": 0.16419829047361276,
+        "contribution_bps": -4.89787699103845
       },
       {
         "name": "Broad USD",
@@ -64,41 +64,41 @@
         "lookback_mean": 117.86293166666668,
         "lookback_std": 4.8370516199261875,
         "zscore_tighter_positive": 1.552984942808599,
-        "contribution_bps": -5.056283691433521
+        "contribution_bps": -4.89787699103845
       }
     ],
     "checkpoint_deltas": [
       {
         "name": "since_last_fomc",
         "checkpoint_date": "2026-01-28",
-        "delta_z_tighter_positive": 1.1988246195863639,
-        "adjustment_bps": -17.982369293795458
+        "delta_z_tighter_positive": 1.1603668938436535,
+        "adjustment_bps": -17.405503407654802
       },
       {
         "name": "since_last_sep",
         "checkpoint_date": "2025-12-17",
-        "delta_z_tighter_positive": 1.1774626636722019,
-        "adjustment_bps": -17.661939955083028
+        "delta_z_tighter_positive": 1.1401695876594322,
+        "adjustment_bps": -17.102543814891483
       }
     ]
   },
   "adjusted_taylor": {
-    "spot": 4.442871733242752,
+    "spot": 4.460570621521877,
     "forward": null,
     "sep_delta_only_forward": null
   },
   "quarterly_revision": {
     "macro_revision_vs_sep_pp": null,
-    "fci_impulse_since_sep_pp": -0.17661939955083028,
+    "fci_impulse_since_sep_pp": -0.17102543814891483,
     "net_revision_vs_sep_pp": null
   },
   "market_pricing": {
     "treasury": {
       "as_of": "2026-12-01",
       "rates": {
-        "6m": 4.64,
-        "1y": 4.75,
-        "2y": 4.85
+        "6m": 4.62,
+        "1y": 4.74,
+        "2y": 4.83
       },
       "implied_cuts": {
         "6m": 0.0,
@@ -110,7 +110,7 @@
   },
   "policy_gap": {
     "raw_spot_vs_ff_pp": 0.8615661733888782,
-    "adjusted_spot_vs_ff_pp": 0.3028717332427524,
+    "adjusted_spot_vs_ff_pp": 0.32057062152187754,
     "raw_forward_vs_ff_pp": null,
     "adjusted_forward_vs_ff_pp": null
   }
