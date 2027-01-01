@@ -1,10 +1,10 @@
 {
   "created_by": "Chirag Mirani",
-  "generated_at_et": "Friday, January 01, 2027 01:48 PM ET",
-  "generated_at_iso": "2027-01-01T13:48:33.012392-05:00",
+  "generated_at_et": "Friday, January 01, 2027 05:38 PM ET",
+  "generated_at_iso": "2027-01-01T17:38:48.391825-05:00",
   "current_day": "Friday",
   "current_date": "January 01, 2027",
-  "current_time": "01:48 PM ET",
+  "current_time": "05:38 PM ET",
   "next_event": {
     "key": "adp",
     "label": "ADP",
@@ -14,7 +14,7 @@
     "release_date": "January 06, 2027",
     "release_time": "8:15 AM ET",
     "release_iso": "2027-01-06T08:15:00-05:00",
-    "hours_until_release": 114,
+    "hours_until_release": 110,
     "schedule_source": "seeded_official_schedule",
     "house_forecast": "87k",
     "kalshi_consensus": "no live Kalshi market found",
@@ -37,7 +37,7 @@
       "release_date": "January 06, 2027",
       "release_time": "8:15 AM ET",
       "release_iso": "2027-01-06T08:15:00-05:00",
-      "hours_until_release": 114,
+      "hours_until_release": 110,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "87k",
       "kalshi_consensus": "no live Kalshi market found",
@@ -59,10 +59,10 @@
       "release_date": "January 07, 2027",
       "release_time": "8:30 AM ET",
       "release_iso": "2027-01-07T08:30:00-05:00",
-      "hours_until_release": 138,
+      "hours_until_release": 134,
       "schedule_source": "weekly_rule",
       "house_forecast": "195,378",
-      "kalshi_consensus": "184,150",
+      "kalshi_consensus": "184,450",
       "last_release": "Week ending Oct 31, 2026: 189,000",
       "risk": "normal surprise risk",
       "status": "review",
@@ -72,13 +72,13 @@
       "release_source_url": "https://www.dol.gov/ui/data.pdf",
       "consensus_review": {
         "required": true,
-        "gap_value": 11228.332947862422,
-        "gap_display": "+11,228",
+        "gap_value": 10928.332947862422,
+        "gap_display": "+10,928",
         "threshold": 10000.0,
         "threshold_display": "10,000",
         "house_side": "above Kalshi",
         "label": "Review required",
-        "message": "Weekly Claims house forecast is +11,228 above Kalshi; threshold is 10,000. Check official guidance and news before using the forecast.",
+        "message": "Weekly Claims house forecast is +10,928 above Kalshi; threshold is 10,000. Check official guidance and news before using the forecast.",
         "news_query": "Week ending January 02, 2027 jobless claims forecast seasonal adjustment",
         "news_search_url": "https://news.google.com/search?q=Week+ending+January+02%2C+2027+jobless+claims+forecast+seasonal+adjustment",
         "official_guidance": [
@@ -102,14 +102,14 @@
             "published": "Wed, 23 Dec 2026 08:00:00 GMT"
           },
           {
+            "title": "US weekly jobless claims unchanged at historically low levels - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdWk2a3h6T2FfLUVOMlVrOGpqY0VRSWVQMkFINXBaZm54bFFmUzZsc0JtOVV0Qi1PNXBocVVxOERIVjVpang4NlNYRDhqMWhmdGh1N0IwWkl3eWlOdjl4Mm9mUDB4bkY1bXpKdlRLam9BVURtZHVEeWJIbGtwcHk3alQzd0dCR2d5X0NlSjR5dEFhSVRMUTUwNEhBOG9Md21YWV9MOC1R?oc=5",
+            "published": "Wed, 23 Dec 2026 08:00:00 GMT"
+          },
+          {
             "title": "US jobless claims will test the case for a January Fed rate rise - Antigua News",
             "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWThvaXlBR2d1QXlaenpkWFMzeWJzam42VVBEUWFQeVpUX2xld2xzVnRXLVpYaHkySmtJdWpaVTQ1ZXVHNVlkLWc0RTQ5RjZxQzB6NUc5eDFNMk9YUnoyUFRNMUx2bjVrRFlfOWhnSzhsR2czNVpreFlhdG9xQzJOZXQxaTNXMDRUdV9jNEFibHd0Sk43OWUwTQ?oc=5",
             "published": "Sun, 27 Dec 2026 00:03:16 GMT"
-          },
-          {
-            "title": "US labor market resilient; existing home sales hit more than 16-year low in October - Reuters",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUTZla1JsS2tMLXNSZGhQOXg4VnpnUkQxelh0RVlFQnl5b0ZGYXBwTXNVd3hWMVM1c0d5WjhPR3hGbnRPV3dDSloxV2w2Wm83a24wSUNHdTN0UmpHbzlTSHJ4VnVRNTBVdUlHTkdrZ21SdkFIZ09VMnRWZ1ZSU3ZFbk1SQnA4ZUJBVWxzSWpVTjRodDFqQlRiQzRRWHRzdzU3?oc=5",
-            "published": "Thu, 12 Nov 2026 08:00:00 GMT"
           }
         ]
       }
@@ -123,7 +123,7 @@
       "release_date": "January 08, 2027",
       "release_time": "8:30 AM ET",
       "release_iso": "2027-01-08T08:30:00-05:00",
-      "hours_until_release": 162,
+      "hours_until_release": 158,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "63k",
       "kalshi_consensus": "no live Kalshi market found",
@@ -145,7 +145,7 @@
       "release_date": "January 08, 2027",
       "release_time": "8:30 AM ET",
       "release_iso": "2027-01-08T08:30:00-05:00",
-      "hours_until_release": 162,
+      "hours_until_release": 158,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "4.00%",
       "kalshi_consensus": "no live Kalshi market found",
@@ -167,7 +167,7 @@
       "release_date": "January 13, 2027",
       "release_time": "8:30 AM ET",
       "release_iso": "2027-01-13T08:30:00-05:00",
-      "hours_until_release": 282,
+      "hours_until_release": 278,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "0.188% m/m | 2.88% y/y",
       "kalshi_consensus": "no live Kalshi market found",
@@ -189,7 +189,7 @@
       "release_date": "January 28, 2027",
       "release_time": "8:30 AM ET",
       "release_iso": "2027-01-28T08:30:00-05:00",
-      "hours_until_release": 642,
+      "hours_until_release": 638,
       "schedule_source": "seeded_official_schedule",
       "house_forecast": "0.334% m/m | 3.50% y/y",
       "kalshi_consensus": "no live Kalshi market found",
@@ -11113,7 +11113,7 @@
     "period": "November 2026",
     "data_month": "2026-11-01",
     "generated_at": "2026-12-23T18:00:39",
-    "updated_display": "Friday, January 01, 2027 01:48 PM ET",
+    "updated_display": "Friday, January 01, 2027 05:38 PM ET",
     "source_path": "macro_forecasting/output/core_pce_bridge_latest.json",
     "model_source": "macro_forecasting/cpi_to_pce_bridge.py",
     "core_cpi_mom": 0.2448,

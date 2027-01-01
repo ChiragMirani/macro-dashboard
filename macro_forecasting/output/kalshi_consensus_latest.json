@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2027-01-01T18:48:32.600649+00:00",
+  "generated_at_utc": "2027-01-01T22:38:47.960173+00:00",
   "events": {
     "weekly_claims": {
       "key": "weekly_claims",
       "event_ticker": "KXJOBLESSCLAIMS-27JAN07",
       "kind": "threshold",
       "market_count": 11,
-      "implied_value": 184150.0,
-      "consensus_label": "184,150",
+      "implied_value": 184450.0,
+      "consensus_label": "184,450",
       "kalshi_url": "https://kalshi.com/markets/kxjoblessclaims-27jan07",
       "title": "Initial jobless claims for the week ending January 2, 2027"
     },
