@@ -1,74 +1,74 @@
 {
-  "generated_at_utc": "2026-12-31T22:35:58.042774+00:00",
+  "generated_at_utc": "2027-01-01T18:48:32.600649+00:00",
   "events": {
     "weekly_claims": {
       "key": "weekly_claims",
       "event_ticker": "KXJOBLESSCLAIMS-27JAN07",
       "kind": "threshold",
       "market_count": 11,
-      "implied_value": 184350.0,
-      "consensus_label": "184,350",
+      "implied_value": 184150.0,
+      "consensus_label": "184,150",
       "kalshi_url": "https://kalshi.com/markets/kxjoblessclaims-27jan07",
       "title": "Initial jobless claims for the week ending January 2, 2027"
     },
     "adp": {
       "key": "adp",
-      "event_ticker": "KXADP-26DEC",
+      "event_ticker": "KXADP-27JAN",
       "kind": "threshold",
-      "market_count": 7,
-      "implied_value": 27.375,
-      "consensus_label": "27k",
-      "kalshi_url": "https://kalshi.com/markets/kxadp-26dec",
-      "title": "ADP employment change in Dec 2026?"
+      "market_count": 0,
+      "implied_value": null,
+      "consensus_label": null,
+      "kalshi_url": "https://kalshi.com/markets/kxadp-27jan",
+      "title": null
     },
     "core_cpi": {
       "key": "core_cpi",
-      "event_ticker": "KXECONSTATCPICORE-26DEC",
+      "event_ticker": "KXECONSTATCPICORE-27JAN",
       "kind": "bucket",
       "market_count": 0,
       "implied_value": null,
       "consensus_label": null,
-      "kalshi_url": "https://kalshi.com/markets/kxeconstatcpicore-26dec",
+      "kalshi_url": "https://kalshi.com/markets/kxeconstatcpicore-27jan",
       "title": null
     },
     "core_cpi_yoy": {
       "key": "core_cpi_yoy",
-      "event_ticker": "KXCPICOREYOY-26DEC",
+      "event_ticker": "KXCPICOREYOY-27JAN",
       "kind": "threshold",
-      "market_count": 15,
-      "implied_value": 2.8015,
-      "consensus_label": "2.80% y/y",
-      "kalshi_url": "https://kalshi.com/markets/kxcpicoreyoy-26dec",
-      "title": "Core CPI YoY in December"
+      "market_count": 0,
+      "implied_value": null,
+      "consensus_label": null,
+      "kalshi_url": "https://kalshi.com/markets/kxcpicoreyoy-27jan",
+      "title": null
     },
     "nfp": {
       "key": "nfp",
-      "event_ticker": "KXPAYROLLS-26DEC",
+      "event_ticker": "KXPAYROLLS-27JAN",
       "kind": "threshold",
-      "market_count": 13,
-      "implied_value": 79.5,
-      "consensus_label": "80k",
-      "kalshi_url": "https://kalshi.com/markets/kxpayrolls-26dec",
-      "title": "Jobs numbers in Dec 2026?"
+      "market_count": 0,
+      "implied_value": null,
+      "consensus_label": null,
+      "kalshi_url": "https://kalshi.com/markets/kxpayrolls-27jan",
+      "title": null
     },
     "ur": {
       "key": "ur",
-      "event_ticker": "KXECONSTATU3-26DEC",
+      "event_ticker": "KXECONSTATU3-27JAN",
       "kind": "bucket",
       "market_count": 0,
       "implied_value": null,
       "consensus_label": null,
-      "kalshi_url": "https://kalshi.com/markets/kxeconstatu3-26dec",
+      "kalshi_url": "https://kalshi.com/markets/kxeconstatu3-27jan",
       "title": null
     },
     "core_pce": {
       "key": "core_pce",
-      "event_ticker": "KXPCECORE-27JAN",
+      "event_ticker": "KXPCECORE-27FEB",
       "kind": "threshold",
       "market_count": 0,
       "implied_value": null,
       "consensus_label": null,
-      "kalshi_url": "https://kalshi.com/markets/kxpcecore-27jan",
+      "kalshi_url": "https://kalshi.com/markets/kxpcecore-27feb",
       "title": null
     }
   }
